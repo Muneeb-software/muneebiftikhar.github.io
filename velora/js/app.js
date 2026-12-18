@@ -292,7 +292,7 @@ const highResolutionAsset=asset
   function initCart(){promoForm('cart');on('deliveryEstimateForm','submit',e=>{e.preventDefault();const c=$('cartDeliveryCountry')?.value;db.currency=['GB','UK','GBP'].includes(c)?'GBP':'PKR';save();currency();renderCart();toast('Demo delivery estimate updated.');});on('clearCartButton','click',()=>{if(confirm('Clear your shopping bag?'))clearSavedItems('cart',db.cart.map(i=>i.sku));});['updateCartButton','refreshCart','retryCart'].forEach(id=>on(id,'click',()=>location.reload()));['proceedCheckoutButton','mobileProceedCheckout'].forEach(id=>on(id,'click',e=>{e.preventDefault();if(totals().valid)go('checkout');else toast('Check the order limits first.');}));}
   function returnPage() {
     const target=(params.get('return')||'profile.html').replace(/\.html$/i,'');
-    return [...shopping,...accounts].includes(target)&&!['login','register'].includes(target)?target:'profile';
+    return [...shopping,...accounts,...admins].includes(target)&&!['login','register'].includes(target)?target:'profile';
   }
   function bind(id,fn){const b=$(id);if(!b)return;b.disabled=false;on(id,'click',e=>{e.preventDefault();fn(e);});}
   function submit(id,fn){on(id,'submit',e=>{e.preventDefault();fn(e);});}
@@ -354,13 +354,71 @@ function form(children,label,fn){
  f.onsubmit=async e=>{e.preventDefault();b.disabled=true;try{await fn(Object.fromEntries(new FormData(f)))}finally{b.disabled=false}}
  return f
 }
+async function signOut(event){
+ const b=event.currentTarget
+ b.disabled=true;b.textContent='Signing out…'
+ let suffix='?signedout=1'
+ try{await window.veloraSignOut()}catch{suffix='?signedout=offline'}
+ location.replace(url('login',suffix))
+}
 function account(goAfter){
  const u=storeData.profile
- const f=form([field('Full name','fullName',u.fullName),field('Email address','email',u.email,'email'),field('Phone','phone',u.phone,'tel',false)],sessionCustomer?'Save profile':'Register customer',d=>update({...d,action:sessionCustomer?'update':'register'},()=>{if(goAfter)go(goAfter);else go('profile')}))
- const c=box(element('h2',sessionCustomer?'Customer details':'Create your profile'),element('p','Use sample details only. Profiles on this browser can be opened by anyone using it.'),f)
- if(sessionCustomer)c.append(button('Switch customer',()=>update({action:'switch',id:'guest'},()=>go('login'))))
- else for(const other of storeData.customers)c.append(button('Continue as '+other.fullName+' · '+other.email,()=>update({action:'switch',id:other.id},()=>go(goAfter||'profile'))))
- main.append(c)
+ if(sessionCustomer){
+  const email=field('Email address','email',u.email,'email')
+  email.lastChild.readOnly=true
+  const f=form([field('Full name','fullName',u.fullName),email,field('Phone','phone',u.phone,'tel',false)],'Save profile',d=>update({...d,action:'update'},()=>go('profile')))
+  main.append(box(element('h2','Customer details'),f,link('My Orders','orders'),button('Sign Out',signOut)))
+  return
+ }
+ const signup=route==='register',dest=goAfter||'profile',suffix='?return='+encodeURIComponent(dest+'.html')
+ const email=field('Email address','email','','email'),pw=field('Password','password','','password')
+ email.lastChild.autocomplete='username';pw.lastChild.autocomplete=signup?'new-password':'current-password'
+ const fields=[email,pw],label=signup?'Create Account':'Sign In'
+ if(signup){
+  const name=field('Full name','fullName'),phone=field('Phone (optional)','phone','','tel',false)
+  name.lastChild.autocomplete='name';phone.lastChild.autocomplete='tel';phone.lastChild.maxLength=24
+  const confirm=field('Confirm password','confirmPassword','','password')
+  confirm.lastChild.autocomplete='new-password'
+  fields.unshift(name);fields.splice(2,0,phone)
+  fields.push(element('small','Use at least 8 characters, including an uppercase letter, a lowercase letter and a number.'),confirm)
+ }
+ const toggle=field('Show password','show','','checkbox',false)
+ toggle.style.cssText='display:flex;align-items:center;gap:9px;cursor:pointer'
+ toggle.prepend(toggle.lastChild)
+ toggle.firstChild.style.cssText='width:17px;height:17px;min-height:0'
+ toggle.firstChild.onchange=()=>all('input[name=password],input[name=confirmPassword]',f).forEach(x=>x.type=toggle.firstChild.checked?'text':'password')
+ const status=element('p')
+ status.setAttribute('role','alert');status.style.cssText='color:var(--danger);margin:0'
+ status.hidden=true
+ const error=message=>{status.textContent=message;status.hidden=false}
+ const f=form([...fields,toggle,status],label,async d=>{
+  status.hidden=true
+  if(signup){
+   if(d.password!==d.confirmPassword)return error('Passwords do not match.')
+   if(d.password.length<8||!/[A-Z]/.test(d.password)||!/[a-z]/.test(d.password)||!/[0-9]/.test(d.password))return error('Please follow the password requirements above.')
+  }
+  const submit=f.querySelector('button[type=submit]')
+  submit.textContent=signup?'Creating account…':'Signing in…'
+  try{
+   await window.veloraSignIn(signup?'signup':'login',d)
+   location.replace(url(dest))
+  }catch(e){error(e instanceof TypeError||e.name==='AbortError'?'Cannot reach the store. Check your connection and try again.':e.message)}
+  finally{submit.textContent=label}
+ })
+ f.id=signup?'registerForm':'loginForm';f.method='post'
+ const note=element('p',signup?'Use sample details and a unique demo password. If you had a passwordless profile, use the same email on the original browser.':'Sign in to see your orders, saved items and shopping bag.')
+ const alternate=element('div',signup?'Already have an account? ':'New to VELORA? ')
+ const altLink=link(signup?'Sign In':'Create Account',signup?'login':'register',suffix,'')
+ altLink.style.cssText='font-weight:700;text-decoration:underline;text-underline-offset:4px'
+ alternate.append(altLink)
+ const panel=box(element('h2',signup?'Create your account':'Welcome back'),note,f,alternate)
+ const banner=element('img');banner.src=asset(signup?'register-hero.webp':'login-hero.webp');banner.alt=''
+ const layout=element('div',undefined,'account-layout')
+ layout.append(banner,panel)
+ if(params.has('signedout'))note.textContent=params.get('signedout')==='offline'?'Signed out on this device. The server could not confirm sign-out.':'You have signed out.'
+ if(params.has('expired'))note.textContent='Your session has expired. Please sign in again.'
+ if(window.localStore)note.textContent='You are offline. Reconnect and reload before signing in.'
+ main.append(layout)
 }
 function checkout(){
  if(!db.cart.length){main.append(box(element('h2','Your bag is empty'),link('Browse products','shop')));return}
@@ -413,7 +471,13 @@ function manage(stockMode){
  search.lastChild.oninput=filter;filter()
 }
 function renderWorkspace(){
- const titles={profile:'My account',register:'Register',login:'My account',orders:'My orders',checkout:'Checkout',dashboard:'Store overview','manage-products':'Products','manage-orders':'Manage orders',inventory:'Inventory'}
+ const titles={profile:'My account',register:'Create Account',login:'Sign In',orders:'My orders',checkout:'Checkout',dashboard:'Store overview','manage-products':'Products','manage-orders':'Manage orders',inventory:'Inventory'}
+ if(!sessionCustomer&&([...accounts,...admins,'checkout'].includes(route))){
+  const destination=route==='login'||route==='register'?returnPage():route
+  main.replaceChildren(element('h1',route==='register'?'Create Account':route==='checkout'?'Sign in to check out':'Sign In'))
+  account(destination);return
+ }
+ if(sessionCustomer&&['login','register'].includes(route)){location.replace(url(returnPage()));return}
  main.replaceChildren(element('h1',titles[route]))
  const nav=element('nav',undefined,'vnav')
  for(const n of ['profile','orders',...admins])nav.append(link(titles[n],n,'',n===route?'btn btn-dark':'btn btn-outline'))
@@ -456,18 +520,50 @@ function submissions(){
   submit('reviewForm',e=>{const form=e.target;update({action:'review',productId:p.id,title:$('reviewTitle')?.value||'Review',rating:Number(q('input[name=rating]:checked',form)?.value||0),comment:q('textarea',form).value},()=>{form.reset();close('writeReviewDialog');showReviews(p)})})
  }
 }
+function accountBar(){
+ const style=element('style',`
+ .vbar button.vlink{border:0;background:transparent;padding:0;cursor:pointer;font:inherit}
+ .vbar .vlink{font-weight:600}
+ .vbar .customer-name{max-width:32vw;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}
+ .workspace:has(.account-layout){max-width:960px;margin-top:32px}
+ .account-layout{display:grid;grid-template-columns:45% 55%;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--surface)}
+ .account-layout>img{width:100%;height:100%;object-fit:cover;min-height:0}
+ .account-layout .vbox{width:100%;margin:0;border:none;border-radius:0;align-self:center;padding:clamp(20px,4vw,50px)}
+ .account-layout .vform{display:flex;flex-direction:column;align-items:stretch;gap:14px}
+ .account-layout input{font-size:16px;min-width:0}
+ .account-layout .btn{margin:0}
+ .account-layout small{line-height:1.5}
+ @media(max-width:720px){.account-layout{display:block}.account-layout>img{display:none}.vbar{font-size:14px;gap:12px}.vbar span{font-size:12px}.workspace:has(.account-layout) h1{margin-bottom:16px}}
+ `)
+ document.head.append(style)
+ const bar=element('div',undefined,'vbar')
+ bar.append(element('span','Test orders only'+(window.localStore?' · Saved on this device':'')))
+ if(sessionCustomer){
+  bar.append(link(sessionCustomer.fullName,'profile','','vlink customer-name'),button('Sign Out',signOut,'vlink'))
+ }else bar.append(link('Sign In','login','','vlink'),link('Register','register','','vlink'))
+ bar.append(link('Dashboard','dashboard','','vlink'))
+ document.body.prepend(bar)
+ for(const a of all('a[href]')){
+  if(a.href.split(/[?#]/)[0]!==url('login'))continue
+  if(sessionCustomer)a.href=url('profile')
+  if(a.id==='accountButton'){a.setAttribute('aria-label',sessionCustomer?'My account':'Sign In');continue}
+  if(a.textContent.trim()==='My Account')a.textContent=sessionCustomer?'My Account':'Sign In'
+ }
+ if(sessionCustomer){
+  const nav=q('#mobileMenu nav')
+  if(nav)nav.append(button('Sign Out',signOut))
+  for(const a of all('footer a[href]'))if(a.href===url('register'))a.replaceWith(button('Sign Out',signOut))
+ }
+}
 async function start(){
  common()
  await request()
- const bar=element('div',undefined,'vbar')
- bar.append(element('span','Test orders only'+(window.localStore?' · Saved on this device':'')),link(sessionCustomer?.fullName||'Register','profile','','vlink'),link('Dashboard','dashboard','','vlink'))
- document.body.prepend(bar)
- if($('accountButton'))$('accountButton').href=url('profile')
+ accountBar()
  if(!workspace){initHome();initCatalogue();initProduct();initWishlist();initCart()}
  renderPage()
  if(!workspace){extraWishlist();extraPublic()}
  submissions()
 }
 window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()})
-start().catch(e=>{console.error(e);main.replaceChildren(box(element('h2','Unable to load the store'),element('p',e.message),button('Try again',()=>location.reload())))})
+start().catch(e=>{console.error(e);main.replaceChildren(box(element('h2','Unable to load the store'),element('p',e.message),button('Try again',()=>location.reload()),...(localStorage.getItem('velora.customer.session')?[button('Sign Out',signOut)]:[])))})
 })();

@@ -179,42 +179,57 @@ function offline(a){
  }
  })
 }
-const sessionSlot='velora.v1.access'
-const modeSlot='velora.v1.mode'
+const guestSlot='velora.v1.access',sessionSlot='velora.customer.session'
 const endpoint='https://velora-store-api-muneeb.foldedduet64.chatgpt.site/api/store'
-let token
-try{
- token=localStorage.getItem(sessionSlot)
- if(!token){
-  token=Array.from(crypto.getRandomValues(new Uint8Array(32)),b=>b.toString(16).padStart(2,'0')).join('')
-  localStorage.setItem(sessionSlot,token)
- }
- window.localStore=localStorage.getItem(modeSlot)==='device'||location.origin!=='https://muneeb-software.github.io'
-}catch{window.localStore=true}
-async function cloud(a){
- const ctrl=new AbortController()
- const expiry=setTimeout(()=>ctrl.abort(),a?16000:6000)
+let guest=localStorage.getItem(guestSlot)
+if(!guest){
+ guest=Array.from(crypto.getRandomValues(new Uint8Array(32)),b=>b.toString(16).padStart(2,'0')).join('')
+ localStorage.setItem(guestSlot,guest)
+}
+const session=localStorage.getItem(sessionSlot)
+window.addEventListener('storage',e=>{
+ if(e.key===sessionSlot||e.key===null)location.reload()
+})
+async function cloud(a,key=session||guest){
+ const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),a?16000:8000)
  try{
-  const res=await fetch(endpoint,{method:a?'POST':'GET',credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',signal:ctrl.signal,headers:{'X-Velora':token,...(a?{'Content-Type':'application/json'}:{})},body:a?JSON.stringify(a):undefined})
+  const res=await fetch(endpoint,{method:a?'POST':'GET',credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',signal:ctrl.signal,headers:{'X-Velora':key,...(a?{'Content-Type':'application/json'}:{})},body:a?JSON.stringify(a):undefined})
   if(!res.headers.get('content-type')?.includes('json'))throw Error('Store temporarily unavailable.')
-  const state=await res.json()
-  if(!res.ok)throw Error(state.message||'Could not save your changes.')
-  if(!state.products||!state.profile)throw Error('Refresh to load the store.')
-  return state
- }finally{clearTimeout(expiry)}
+  const result=await res.json()
+  if(res.status===401&&session){
+   if(localStorage.getItem(sessionSlot)===session)localStorage.removeItem(sessionSlot)
+   location.replace('./login.html?expired=1')
+  }
+  if(!res.ok)throw Error(result.message||'Please try again.')
+  return result
+ }finally{clearTimeout(timer)}
+}
+window.veloraSignIn=async(action,{email,password,fullName,phone})=>{
+ email=email.trim().toLowerCase()
+ const encode=s=>new TextEncoder().encode(s)
+ const k=await crypto.subtle.importKey('raw',encode(password),'PBKDF2',false,['deriveBits'])
+ const bytes=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:encode('velora:login:v1:'+email),iterations:600000},k,256)
+ const secret=Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,'0')).join('')
+ const result=await cloud({action,email,secret,fullName,phone},guest)
+ if(!/^s[.][a-f0-9]{64}$/.test(result.session))throw Error('Unable to sign in. Please try again.')
+ localStorage.setItem(sessionSlot,result.session)
+}
+window.veloraSignOut=async()=>{
+ try{if(session)await cloud({action:'logout'})}
+ finally{if(localStorage.getItem(sessionSlot)===session)localStorage.removeItem(sessionSlot)}
 }
 window.veloraData=async a=>{
  if(window.localStore)return offline(a)
  try{
-  const result=await cloud(a)
-  localStorage.setItem(modeSlot,'cloud')
-  return result
+  const data=await cloud(a)
+  if(!data.profile||!data.products)throw Error('Please reload the store.')
+  return data
  }catch(e){
-  if(a||localStorage.getItem(modeSlot)==='cloud')throw e
+  if(a||session)throw e
   window.localStore=true
-  localStorage.setItem(modeSlot,'device')
-  return offline(a)
+  const data=await offline(null)
+  if(data.profile.id!=='guest')return offline({action:'switch',id:'guest',revision:data.revision})
+  return data
  }
 }
-
 })();
