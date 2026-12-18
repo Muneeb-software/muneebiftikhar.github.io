@@ -1,0 +1,3028 @@
+<!DOCTYPE html>
+
+<html data-theme="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Review your VELORA shopping bag, manage product quantities, apply discounts and proceed to checkout." name="description"/>
+<meta content="#121212" name="theme-color"/>
+<title>Shopping Bag | VELORA</title>
+
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/>
+
+
+
+
+
+
+
+<script defer="" src="./js/app.js"></script><link href="./css/style.css" rel="stylesheet"/></head>
+<body class="cart-page">
+
+<a class="skip-link" href="#main-content">
+
+        Skip to main content
+
+    </a>
+
+<div class="page-loader" hidden="" id="pageLoader">
+<div class="loader-content">
+<h1>VELORA</h1>
+<div class="loader-line"></div>
+<p>Your Beautiful Selections</p>
+</div>
+</div>
+
+<div class="announcement-bar">
+<div class="announcement-left">
+<i class="fa-solid fa-truck-fast"></i>
+<span>Complimentary delivery on qualifying orders</span>
+</div>
+<div class="announcement-center">
+
+            YOUR SIGNATURE COLLECTION — BEAUTIFULLY SELECTED
+
+        </div>
+<div class="announcement-right">
+<label class="visually-hidden" for="currencySelect">
+
+                Shopping region
+
+            </label>
+<select class="currency-select" id="currencySelect">
+<option value="PKR">Pakistan — PKR</option>
+<option value="GBP">United Kingdom — GBP</option>
+</select>
+</div>
+</div>
+
+<header class="main-header" id="mainHeader">
+<div class="header-container">
+<div class="header-left">
+<button aria-controls="mobileMenu" aria-expanded="false" aria-label="Open navigation" class="icon-button mobile-menu-button" id="mobileMenuButton" type="button">
+<i class="fa-solid fa-bars"></i>
+</button>
+<button aria-label="Search products" class="icon-button" id="searchButton" type="button">
+<i class="fa-solid fa-magnifying-glass"></i>
+</button>
+<span class="header-search-text">
+
+                    Find your style
+
+                </span>
+</div>
+
+<a class="brand-logo" href="./index.html">
+<span class="brand-symbol">V</span>
+<span class="brand-name">VELORA</span>
+<span class="brand-tagline">
+
+                    Elegance in Every Step
+
+                </span>
+</a>
+
+<div class="header-right">
+<button aria-label="Switch colour theme" class="icon-button theme-toggle" id="themeToggle" type="button">
+<i class="fa-regular fa-moon" id="themeIcon"></i>
+</button>
+<a aria-label="My account" class="icon-button" href="./login.html" id="accountButton">
+<i class="fa-regular fa-user"></i>
+</a>
+<a aria-label="Wishlist" class="icon-button count-button" href="./wishlist.html">
+<i class="fa-regular fa-heart"></i>
+<span class="item-count" id="wishlistCount">0</span>
+</a>
+<a aria-current="page" aria-label="Shopping cart" class="icon-button count-button active" href="./cart.html">
+<i class="fa-solid fa-bag-shopping"></i>
+<span class="item-count" id="cartCount">0</span>
+</a>
+</div>
+</div>
+
+<nav aria-label="Main navigation" class="main-navigation">
+<a class="nav-link" href="./index.html">Home</a>
+<a class="nav-link" href="./shop.html">Shop All</a>
+
+<div class="nav-dropdown">
+<a class="nav-link" href="./shoes.html">
+
+                    Shoes
+
+                    <i class="fa-solid fa-chevron-down"></i>
+</a>
+<div class="dropdown-menu">
+<a href="./shoes.html">All Footwear</a>
+<a href="./shoes.html?category=heels">Heels</a>
+<a href="./shoes.html?category=flats">Flats</a>
+<a href="./shoes.html?category=sandals">Sandals</a>
+<a href="./shoes.html?category=sneakers">Sneakers</a>
+<a href="./shoes.html?category=boots">Boots</a>
+<a href="./shoes.html?category=bridal">Bridal Collection</a>
+</div>
+</div>
+
+<div class="nav-dropdown">
+<a class="nav-link" href="./handbags.html">
+
+                    Handbags
+
+                    <i class="fa-solid fa-chevron-down"></i>
+</a>
+<div class="dropdown-menu">
+<a href="./handbags.html">All Handbags</a>
+<a href="./handbags.html?category=tote">Tote Bags</a>
+<a href="./handbags.html?category=clutch">Clutches</a>
+<a href="./handbags.html?category=shoulder">Shoulder Bags</a>
+<a href="./handbags.html?category=crossbody">Crossbody Bags</a>
+<a href="./handbags.html?category=backpack">Backpacks</a>
+</div>
+</div>
+
+<div class="nav-dropdown">
+<a class="nav-link" href="./accessories.html">
+
+                    Accessories
+
+                    <i class="fa-solid fa-chevron-down"></i>
+</a>
+<div class="dropdown-menu">
+<a href="./accessories.html">All Accessories</a>
+<a href="./accessories.html?category=wallets">Wallets</a>
+<a href="./accessories.html?category=belts">Belts</a>
+<a href="./accessories.html?category=sunglasses">Sunglasses</a>
+<a href="./accessories.html?category=scarves">Scarves</a>
+<a href="./accessories.html?category=jewellery">Jewellery</a>
+<a href="./accessories.html?category=perfumes">Perfumes</a>
+<a href="./accessories.html?category=shoe-care">Shoe Care</a>
+</div>
+</div>
+<a class="nav-link" href="./new-arrivals.html">
+
+                New Arrivals
+
+            </a>
+<a class="nav-link sale-link" href="./sale.html">
+
+                Sale
+
+            </a>
+<a class="nav-link" href="./about.html">
+
+                Our Story
+
+            </a>
+</nav>
+</header>
+
+<aside class="mobile-menu" hidden="" id="mobileMenu">
+<div class="mobile-menu-header">
+<h2>VELORA</h2>
+<button aria-label="Close navigation" class="icon-button" id="closeMobileMenu" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<nav aria-label="Mobile navigation">
+<a href="./index.html">Home</a>
+<a href="./shop.html">Shop All</a>
+<a href="./shoes.html">Shoes</a>
+<a href="./handbags.html">Handbags</a>
+<a href="./accessories.html">Accessories</a>
+<a href="./new-arrivals.html">New Arrivals</a>
+<a href="./sale.html">Sale &amp; Offers</a>
+<a href="./wishlist.html">Wishlist</a>
+<a aria-current="page" href="./cart.html">Shopping Cart</a>
+<a href="./checkout.html">Checkout</a>
+<a href="./orders.html">My Orders</a>
+<a href="./orders.html#tracking">Track Order</a>
+<a href="./login.html">My Account</a>
+<a href="./about.html">About &amp; Contact</a>
+</nav>
+</aside>
+
+<dialog aria-labelledby="searchTitle" class="search-overlay" id="searchOverlay">
+<div class="search-overlay-content">
+<button aria-label="Close search" class="icon-button close-search" id="closeSearch" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+<span class="section-label">DISCOVER VELORA</span>
+<h2 id="searchTitle">
+
+                Find Something Beautiful.
+
+            </h2>
+<form action="shop.html" class="search-form" method="get">
+<label class="visually-hidden" for="searchInput">
+
+                    Search products
+
+                </label>
+<input id="searchInput" maxlength="100" name="q" placeholder="Search shoes, handbags, accessories..." required="" type="search"/>
+<button aria-label="Search" type="submit">
+<i class="fa-solid fa-arrow-right"></i>
+</button>
+</form>
+<div class="popular-searches">
+<p>Popular searches</p>
+<a href="./shop.html?q=heels">Heels</a>
+<a href="./shop.html?q=handbags">Handbags</a>
+<a href="./shop.html?q=sneakers">Sneakers</a>
+<a href="./shop.html?q=jewellery">Jewellery</a>
+</div>
+</div>
+</dialog>
+
+<main id="main-content">
+
+<section class="cart-hero">
+<div class="cart-hero-background">
+<img alt="Premium VELORA shopping bags, luxury footwear and elegant gift packaging" fetchpriority="high" src="./assets/images/packaging.webp"/>
+</div>
+<div class="cart-hero-overlay"></div>
+
+<div aria-hidden="true" class="cart-floating-elements">
+<div class="cart-floating-ring ring-one"></div>
+<div class="cart-floating-ring ring-two"></div>
+<div class="cart-floating-ring ring-three"></div>
+<div class="cart-floating-bag">
+<i class="fa-solid fa-bag-shopping"></i>
+</div>
+<span class="cart-floating-brand">V.</span>
+</div>
+<div class="cart-hero-content">
+<span class="hero-eyebrow">
+
+                    VELORA — YOUR SIGNATURE COLLECTION
+
+                </span>
+<div class="hero-decoration"></div>
+<div class="cart-hero-icon">
+<i class="fa-solid fa-bag-shopping"></i>
+</div>
+<h1>
+
+                    Beautiful Choices.
+                    <br/>
+<em>Beautifully Yours.</em>
+</h1>
+<p>
+
+                    Your favourite discoveries are one step closer.
+                    Review your selected footwear, handbags and
+                    accessories before completing your VELORA experience.
+
+                </p>
+<div class="hero-buttons">
+<a class="btn btn-primary" href="#cartSection">
+
+                        Review Shopping Bag
+
+                        <i class="fa-solid fa-arrow-down"></i>
+</a>
+<a class="btn btn-outline" href="./shop.html">
+
+                        Continue Shopping
+
+                    </a>
+</div>
+<div class="hero-caption">
+
+                    EVERY SELECTION TELLS YOUR STORY
+
+                </div>
+</div>
+<div class="cart-hero-side-label">
+
+                VELORA / SHOPPING EXPERIENCE 07
+
+            </div>
+</section>
+
+<nav aria-label="Breadcrumb" class="breadcrumb">
+<a href="./index.html">
+<i class="fa-solid fa-house"></i>
+
+                Home
+
+            </a>
+<i class="fa-solid fa-chevron-right"></i>
+<a href="./shop.html">Shop</a>
+<i class="fa-solid fa-chevron-right"></i>
+<span aria-current="page">Shopping Bag</span>
+</nav>
+
+<section class="checkout-progress-section">
+<ol aria-label="Shopping progress" class="checkout-progress">
+<li aria-current="step" class="checkout-step active">
+<div class="checkout-step-icon">
+<i class="fa-solid fa-bag-shopping"></i>
+</div>
+<div class="checkout-step-information">
+<span>STEP 01</span>
+<strong>Shopping Bag</strong>
+</div>
+</li>
+<li class="checkout-step">
+<div class="checkout-step-icon">
+<i class="fa-solid fa-location-dot"></i>
+</div>
+<div class="checkout-step-information">
+<span>STEP 02</span>
+<strong>Delivery</strong>
+</div>
+</li>
+<li class="checkout-step">
+<div class="checkout-step-icon">
+<i class="fa-regular fa-credit-card"></i>
+</div>
+<div class="checkout-step-information">
+<span>STEP 03</span>
+<strong>Payment</strong>
+</div>
+</li>
+<li class="checkout-step">
+<div class="checkout-step-icon">
+<i class="fa-solid fa-clipboard-check"></i>
+</div>
+<div class="checkout-step-information">
+<span>STEP 04</span>
+<strong>Review Order</strong>
+</div>
+</li>
+<li class="checkout-step">
+<div class="checkout-step-icon">
+<i class="fa-solid fa-box"></i>
+</div>
+<div class="checkout-step-information">
+<span>STEP 05</span>
+<strong>Order Placed</strong>
+</div>
+</li>
+</ol>
+</section>
+
+<section class="cart-section section-spacing" id="cartSection">
+<div class="cart-section-heading">
+<div>
+<span class="section-label">
+
+                        YOUR PERSONALLY SELECTED COLLECTION
+
+                    </span>
+<h2>My Shopping Bag.</h2>
+<p>
+
+                        Review your selections and complete your collection.
+
+                    </p>
+</div>
+<a class="continue-shopping-link" href="./shop.html">
+<i class="fa-solid fa-arrow-left"></i>
+
+                    Continue Shopping
+
+                </a>
+</div>
+
+<div class="cart-loading" id="cartLoading" role="status">
+<div class="loading-spinner"></div>
+<h2>Preparing Your Shopping Bag</h2>
+<p>
+
+                    Checking your products, current prices and
+                    available quantities.
+
+                </p>
+</div>
+
+<div class="empty-cart" hidden="" id="emptyCart">
+<div aria-hidden="true" class="empty-cart-decoration">
+<div class="empty-cart-ring ring-one"></div>
+<div class="empty-cart-ring ring-two"></div>
+<div class="empty-cart-ring ring-three"></div>
+<i class="fa-solid fa-bag-shopping"></i>
+</div>
+<span class="section-label">
+
+                    SOMETHING BEAUTIFUL AWAITS
+
+                </span>
+<h2>Your Shopping Bag Is Empty.</h2>
+<p>
+
+                    Discover our signature collections and find
+                    something you love. Your next favourite piece
+                    is waiting to be discovered.
+
+                </p>
+<div class="empty-cart-actions">
+<a class="btn btn-dark" href="./shop.html">
+
+                        Discover the Collection
+
+                        <i class="fa-solid fa-arrow-right"></i>
+</a>
+<a class="btn btn-outline" href="./wishlist.html">
+<i class="fa-regular fa-heart"></i>
+
+                        View My Wishlist
+
+                    </a>
+</div>
+<div class="empty-cart-category-links">
+<a href="./shoes.html">Explore Footwear</a>
+<a href="./handbags.html">Explore Handbags</a>
+<a href="./accessories.html">Explore Accessories</a>
+<a href="./new-arrivals.html">New Arrivals</a>
+</div>
+</div>
+
+<div class="cart-error-state" hidden="" id="cartError">
+<div class="cart-error-icon">
+<i class="fa-solid fa-circle-exclamation"></i>
+</div>
+<h2>Unable to Load Your Shopping Bag</h2>
+<p id="cartErrorMessage">
+
+                    We could not connect to the shopping cart service.
+                    Please check your connection and try again.
+
+                </p>
+<button class="btn btn-dark" id="retryCart" type="button">
+
+                    Try Again
+
+                    <i class="fa-solid fa-rotate-right"></i>
+</button>
+<a class="btn btn-outline" href="./shop.html">
+
+                    Continue Shopping
+
+                </a>
+</div>
+
+<div hidden="" id="cartContent">
+
+<div class="cart-guest-notice" hidden="" id="cartGuestNotice">
+<div class="cart-notice-icon">
+<i class="fa-regular fa-user"></i>
+</div>
+<div class="cart-notice-content">
+<h3>Shopping as a Guest?</h3>
+<p>
+
+                            You can continue adding products to your bag.
+                            Sign in or create an account before checkout.
+
+                            Your guest cart will be merged with your
+                            account cart after successful sign-in.
+
+                        </p>
+</div>
+<div class="cart-notice-actions">
+<a class="btn btn-dark" href="./login.html?return=cart.html">
+
+                            My Account
+
+                        </a>
+<a class="btn btn-outline" href="./register.html?return=cart.html">
+
+                            Create Account
+
+                        </a>
+</div>
+</div>
+
+<div class="cart-customer-notice" hidden="" id="cartCustomerNotice">
+<div class="cart-notice-icon">
+<i class="fa-regular fa-user"></i>
+</div>
+<div class="cart-notice-content">
+<span class="section-label">
+
+                            YOUR VELORA ACCOUNT
+
+                        </span>
+<h3>
+
+                            Welcome,
+
+                            <span id="cartCustomerName">Customer</span>.
+
+                        </h3>
+<p>
+
+                            Your shopping bag is associated with
+                            your VELORA account.
+
+                        </p>
+</div>
+<a class="btn btn-outline" href="./profile.html">
+
+                        My Account
+
+                        <i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+
+<div class="cart-cache-notice" hidden="" id="cartCacheNotice" role="status">
+<i class="fa-solid fa-wifi"></i>
+<div>
+<h3>Viewing Previously Saved Cart Information</h3>
+<p>
+
+                            Live prices and stock cannot currently
+                            be verified. Checkout and cart updates
+                            are disabled until the connection is restored.
+
+                        </p>
+</div>
+<button class="btn btn-outline" id="refreshCachedCart" type="button">
+
+                        Refresh Cart
+
+                        <i class="fa-solid fa-rotate-right"></i>
+</button>
+</div>
+
+<div class="cart-merge-notice" hidden="" id="cartMergeNotice" role="status">
+<i class="fa-solid fa-code-merge"></i>
+<div>
+<h3>Your Shopping Bags Have Been Combined</h3>
+<p>
+
+                            Your guest and account shopping bags
+                            have been merged.
+
+                        </p>
+<ul id="cartMergeMessages"></ul>
+</div>
+<button aria-label="Dismiss cart merge message" class="icon-button" id="dismissCartMergeNotice" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+
+<div class="cart-price-change-notice" hidden="" id="cartPriceChangeNotice" role="alert">
+<div class="cart-notice-icon">
+<i class="fa-solid fa-arrows-rotate"></i>
+</div>
+<div class="cart-notice-content">
+<h3>Product Prices Have Changed</h3>
+<p>
+
+                            One or more products have updated prices.
+                            Please review the changes before checkout.
+
+                        </p>
+<ul id="cartPriceChangeList"></ul>
+<button class="btn btn-dark" id="acceptCartPriceChanges" type="button">
+
+                            Accept Updated Prices
+
+                        </button>
+</div>
+</div>
+
+<div class="cart-stock-notice" hidden="" id="cartStockNotice" role="alert">
+<div class="cart-notice-icon">
+<i class="fa-solid fa-boxes-stacked"></i>
+</div>
+<div class="cart-notice-content">
+<h3>Product Availability Has Changed</h3>
+<p>
+
+                            Some requested quantities are no longer
+                            available. Your shopping bag has been
+                            adjusted to reflect current stock.
+
+                        </p>
+<ul id="cartStockChangeList"></ul>
+<button class="btn btn-dark" id="acceptCartStockChanges" type="button">
+
+                            Review &amp; Accept Changes
+
+                        </button>
+</div>
+</div>
+
+<div class="cart-currency-notice" hidden="" id="cartCurrencyNotice" role="status">
+<i class="fa-solid fa-money-bill-transfer"></i>
+<div>
+<h3>Regional Pricing Information</h3>
+<p id="cartCurrencyNoticeText">
+
+                            Prices have been updated according
+                            to your selected shopping region.
+
+                        </p>
+<p>
+
+                            Your delivery country determines
+                            the final checkout currency.
+
+                        </p>
+</div>
+</div>
+
+<div class="cart-layout">
+
+<div class="cart-main-column">
+
+<div class="cart-toolbar">
+<div class="cart-toolbar-left">
+<h3>Your Selected Products</h3>
+<span aria-live="polite" id="cartProductCount">
+
+                                    0 Products
+
+                                </span>
+</div>
+<div class="cart-toolbar-right">
+<button class="cart-text-button" id="refreshCart" type="button">
+<i class="fa-solid fa-rotate-right"></i>
+
+                                    Refresh Bag
+
+                                </button>
+<button class="cart-text-button danger-text" id="clearCartButton" type="button">
+<i class="fa-regular fa-trash-can"></i>
+
+                                    Clear Bag
+
+                                </button>
+</div>
+</div>
+
+<div class="cart-free-delivery" id="cartFreeDelivery">
+<div class="free-delivery-heading">
+<div class="free-delivery-icon">
+<i class="fa-solid fa-truck-fast"></i>
+</div>
+<div>
+<h3 id="cartFreeDeliveryTitle">
+
+                                        Complimentary Delivery
+
+                                    </h3>
+<p id="cartFreeDeliveryMessage">
+
+                                        Delivery eligibility is calculated
+                                        using your discounted goods total.
+
+                                    </p>
+</div>
+</div>
+<progress aria-label="Progress towards free delivery" id="cartFreeDeliveryProgress" max="100" value="0">
+</progress>
+<div class="free-delivery-progress-labels">
+<span id="freeDeliveryCurrentAmount">—</span>
+<span id="freeDeliveryTargetAmount">—</span>
+</div>
+<p id="cartFreeDeliveryRemaining"></p>
+</div>
+
+<div class="cart-table-header">
+<span>Product</span>
+<span>Unit Price</span>
+<span>Quantity</span>
+<span>Total</span>
+<span>Remove</span>
+</div>
+
+
+<div aria-live="polite" class="cart-product-list" id="cartProductList">
+</div>
+
+<template id="cartItemTemplate">
+<article class="cart-item-card">
+
+<div class="cart-item-product">
+<div class="cart-item-image-wrapper">
+<a class="cart-item-image-link">
+<img alt="" class="cart-item-image" loading="lazy"/>
+</a>
+<span class="product-badge cart-item-badge" hidden="">
+</span>
+</div>
+<div class="cart-item-information">
+<span class="cart-item-category"></span>
+<a class="cart-item-title-link">
+<h3 class="cart-item-name"></h3>
+</a>
+<p class="cart-item-description"></p>
+<div class="cart-item-variants">
+<div class="cart-variant-row">
+<span>Colour:</span>
+<span class="cart-item-colour"></span>
+</div>
+<div class="cart-variant-row cart-size-row" hidden="">
+<span>Size:</span>
+<span class="cart-item-size"></span>
+</div>
+<div class="cart-variant-row cart-material-row" hidden="">
+<span>Material:</span>
+<span class="cart-item-material"></span>
+</div>
+<div class="cart-variant-row">
+<span>SKU:</span>
+<span class="cart-item-sku"></span>
+</div>
+</div>
+<div class="cart-item-stock" role="status">
+<i class="fa-solid fa-circle-info"></i>
+<span class="cart-item-stock-text">
+
+                                                Checking availability...
+
+                                            </span>
+</div>
+<p class="cart-item-return-note" hidden="">
+</p>
+<div class="cart-item-small-actions">
+<button class="cart-edit-variant" disabled="" type="button">
+<i class="fa-solid fa-pen"></i>
+
+                                                Edit Options
+
+                                            </button>
+<button class="cart-move-to-wishlist" disabled="" type="button">
+<i class="fa-regular fa-heart"></i>
+
+                                                Move to Wishlist
+
+                                            </button>
+</div>
+</div>
+</div>
+
+<div class="cart-item-unit-price">
+<span class="mobile-cart-label">
+
+                                        Unit Price
+
+                                    </span>
+<strong class="cart-item-current-price">
+
+                                        —
+
+                                    </strong>
+<del class="cart-item-original-price" hidden="">
+</del>
+<span class="cart-item-discount" hidden="">
+</span>
+</div>
+
+<div class="cart-item-quantity">
+<span class="mobile-cart-label">
+
+                                        Quantity
+
+                                    </span>
+<div class="quantity-selector">
+<button aria-label="Decrease product quantity" class="quantity-button cart-decrease-quantity" disabled="" type="button">
+<i class="fa-solid fa-minus"></i>
+</button>
+<input aria-label="Product quantity" class="cart-quantity-input" disabled="" inputmode="numeric" max="5" min="1" step="1" type="number" value="1"/>
+<button aria-label="Increase product quantity" class="quantity-button cart-increase-quantity" disabled="" type="button">
+<i class="fa-solid fa-plus"></i>
+</button>
+</div>
+<small class="cart-quantity-limit">
+
+                                        Max. 5 per variant
+
+                                    </small>
+<p class="cart-quantity-error" hidden="" role="alert">
+</p>
+</div>
+
+<div class="cart-item-total">
+<span class="mobile-cart-label">
+
+                                        Item Total
+
+                                    </span>
+<strong class="cart-item-line-total">
+
+                                        —
+
+                                    </strong>
+<del class="cart-item-original-total" hidden="">
+</del>
+<span class="cart-item-saving" hidden="">
+</span>
+</div>
+
+<div class="cart-item-remove">
+<button aria-label="Remove product from shopping bag" class="remove-cart-item icon-button" disabled="" type="button">
+<i class="fa-regular fa-trash-can"></i>
+</button>
+</div>
+
+<div class="cart-item-price-warning" hidden="">
+<i class="fa-solid fa-circle-info"></i>
+<span class="cart-item-price-warning-text"></span>
+</div>
+
+<div class="cart-item-stock-warning" hidden="">
+<i class="fa-solid fa-circle-exclamation"></i>
+<span class="cart-item-stock-warning-text"></span>
+</div>
+
+<p class="cart-item-message" hidden="" role="status">
+</p>
+
+<div class="cart-item-updating" hidden="">
+<div class="loading-spinner"></div>
+<span>Updating product...</span>
+</div>
+</article>
+</template>
+
+<div class="cart-bottom-actions">
+<a class="btn btn-outline" href="./shop.html">
+<i class="fa-solid fa-arrow-left"></i>
+
+                                Continue Shopping
+
+                            </a>
+<button class="btn btn-dark" disabled="" id="updateCartButton" type="button">
+<i class="fa-solid fa-rotate-right"></i>
+
+                                Update Shopping Bag
+
+                            </button>
+</div>
+<p class="cart-update-message" id="cartUpdateMessage" role="status">
+</p>
+
+<div class="cart-reservation-information">
+<i class="fa-solid fa-circle-info"></i>
+<div>
+<h3>Important Stock Information</h3>
+<p>
+
+                                    Adding products to your shopping bag
+                                    does not reserve inventory.
+
+                                    Stock is checked again during checkout
+                                    and reserved only when your order is
+                                    successfully placed.
+
+                                </p>
+</div>
+</div>
+
+<div class="cart-expiry-information" hidden="" id="cartExpiryInformation">
+<i class="fa-regular fa-clock"></i>
+<div>
+<h3>Your Saved Shopping Bag</h3>
+<p id="cartExpiryMessage">
+
+                                    Registered customer shopping bags
+                                    are maintained for 30 days.
+
+                                </p>
+<p>
+
+                                    Saved until:
+
+                                    <time id="cartExpiryDate">—</time>
+</p>
+</div>
+</div>
+
+<div class="cart-bundle-card" hidden="" id="cartBundleOffer">
+<div class="cart-bundle-image">
+<img alt="Coordinated premium footwear and handbag" loading="lazy" src="./assets/images/bundle-collection.webp"/>
+<span class="cart-bundle-badge">
+
+                                    10% OFF
+
+                                </span>
+</div>
+<div class="cart-bundle-content">
+<span class="section-label">
+
+                                    THE PERFECT PAIRING
+
+                                </span>
+<h3>Beautifully Combined.</h3>
+<p id="cartBundleMessage">
+
+                                    Combine full-price footwear with a
+                                    full-price handbag to receive a 10%
+                                    discount on the cheapest qualifying handbag.
+
+                                </p>
+<a class="btn btn-dark" href="./handbags.html" id="cartBundleLink">
+
+                                    Discover Matching Handbags
+
+                                    <i class="fa-solid fa-arrow-right"></i>
+</a>
+<small>
+
+                                    One bundle per order.
+                                    Sale products are excluded.
+
+                                </small>
+</div>
+</div>
+
+<div class="cart-bundle-applied" hidden="" id="cartBundleApplied" role="status">
+<i class="fa-solid fa-gift"></i>
+<div>
+<h3>Your Bundle Saving Has Been Applied</h3>
+<p>
+
+                                    Your shopping bag contains qualifying
+                                    full-price footwear and a handbag.
+
+                                </p>
+<strong id="cartBundleSavingAmount">—</strong>
+</div>
+</div>
+
+<section class="cart-delivery-estimator">
+<div class="cart-card-heading">
+<div class="cart-card-icon">
+<i class="fa-solid fa-truck-fast"></i>
+</div>
+<div>
+<span class="section-label">
+
+                                        FROM VELORA TO YOUR DOOR
+
+                                    </span>
+<h3>Estimate Your Delivery</h3>
+</div>
+</div>
+<p>
+
+                                Select your delivery country to view
+                                estimated delivery charges and regional pricing.
+
+                            </p>
+<form id="deliveryEstimateForm">
+<div class="form-grid">
+<div class="form-group">
+<label for="cartDeliveryCountry">
+
+                                            Delivery Country
+
+                                        </label>
+<select id="cartDeliveryCountry" name="deliveryCountry" required="">
+<option value="PK">Pakistan</option>
+<option value="GB">United Kingdom</option>
+</select>
+</div>
+<div class="form-group">
+<label for="cartDeliveryCity">
+
+                                            City (Optional)
+
+                                        </label>
+<input autocomplete="address-level2" id="cartDeliveryCity" maxlength="100" name="city" placeholder="Enter your city" type="text"/>
+</div>
+<div class="form-group" hidden="" id="cartPostalCodeGroup">
+<label for="cartPostalCode">
+
+                                            UK Postcode
+
+                                        </label>
+<input autocomplete="postal-code" disabled="" id="cartPostalCode" maxlength="10" name="postalCode" placeholder="Enter postcode" type="text"/>
+</div>
+</div>
+<button class="btn btn-dark" disabled="" id="calculateDeliveryButton" type="submit">
+
+                                    Calculate Delivery
+
+                                    <i class="fa-solid fa-arrow-right"></i>
+</button>
+</form>
+<div class="delivery-estimate-result" hidden="" id="deliveryEstimateResult">
+<i class="fa-solid fa-circle-check"></i>
+<div>
+<h4>Standard Delivery</h4>
+<p id="deliveryEstimateDescription"></p>
+</div>
+<strong id="estimatedDeliveryCharge">—</strong>
+</div>
+<p hidden="" id="deliveryEstimateError" role="alert">
+</p>
+<p class="delivery-estimate-disclaimer">
+
+                                This is an estimated delivery charge.
+                                Final delivery details are confirmed
+                                during checkout.
+
+                            </p>
+</section>
+
+<section class="cart-saved-section" hidden="" id="cartSavedSection">
+<div class="cart-card-heading">
+<div class="cart-card-icon">
+<i class="fa-regular fa-heart"></i>
+</div>
+<div>
+<span class="section-label">
+
+                                        YOUR PERSONAL COLLECTION
+
+                                    </span>
+<h3>Saved for Later</h3>
+</div>
+</div>
+<p>
+
+                                Rediscover products saved in your wishlist.
+
+                            </p>
+<div class="product-grid cart-saved-product-grid" id="cartSavedProductGrid">
+</div>
+<a class="btn btn-outline" href="./wishlist.html">
+
+                                View Entire Wishlist
+
+                                <i class="fa-solid fa-arrow-right"></i>
+</a>
+</section>
+</div>
+
+<aside aria-label="Shopping bag summary" class="cart-summary-column">
+<div class="cart-summary-card" id="cartSummary">
+<div class="cart-summary-heading">
+<span class="section-label">
+
+                                    YOUR SIGNATURE SELECTIONS
+
+                                </span>
+<h2>Order Summary</h2>
+<div class="summary-item-count">
+<i class="fa-solid fa-bag-shopping"></i>
+<span id="summaryCartItemCount">
+
+                                        0 Items
+
+                                    </span>
+</div>
+</div>
+
+<div class="cart-promo-section">
+<h3>
+<i class="fa-solid fa-ticket"></i>
+
+                                    Promotional Code
+
+                                </h3>
+<p>
+
+                                    Enter your valid VELORA promotional code.
+
+                                </p>
+<form id="cartPromoForm">
+<label class="visually-hidden" for="cartPromoCode">
+
+                                        Promotional code
+
+                                    </label>
+<div class="promo-code-input-group">
+<input autocomplete="off" id="cartPromoCode" maxlength="30" name="promoCode" placeholder="Enter promo code" required="" type="text"/>
+<button disabled="" id="applyCartPromo" type="submit">
+
+                                            Apply
+
+                                        </button>
+</div>
+</form>
+
+<div class="promo-applied-card" hidden="" id="cartPromoApplied">
+<i class="fa-solid fa-circle-check"></i>
+<div>
+<strong id="cartAppliedPromoCode"></strong>
+<p id="cartAppliedPromoDescription"></p>
+</div>
+<button aria-label="Remove promotional code" id="removeCartPromo" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<p class="promo-message" id="cartPromoMessage" role="status">
+</p>
+<p class="promo-terms-note">
+
+                                    One promotional code per order.
+                                    Sale products are excluded.
+                                    Eligibility and usage limits apply.
+
+                                </p>
+<a class="cart-promo-link" href="./sale.html#promoCodes">
+
+                                    Discover Available Offers
+
+                                    <i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+<div class="cart-summary-divider"></div>
+
+<div class="cart-loyalty-card">
+<div class="cart-loyalty-icon">
+<i class="fa-solid fa-crown"></i>
+</div>
+<div class="cart-loyalty-information">
+<span>THE VELORA PRIVILEGE</span>
+<h3 id="cartLoyaltyTier">
+
+                                        Membership Benefits
+
+                                    </h3>
+<p id="cartLoyaltyDescription">
+
+                                        Sign in to view your eligible
+                                        membership discounts.
+
+                                    </p>
+</div>
+<strong id="cartLoyaltyPercentage">—</strong>
+</div>
+<a class="cart-membership-link" href="./profile.html" id="cartMembershipLink">
+
+                                View Membership Benefits
+
+                                <i class="fa-solid fa-arrow-right"></i>
+</a>
+<div class="cart-summary-divider"></div>
+
+<div class="cart-price-breakdown">
+<div class="cart-price-row">
+<span>Original Goods Total</span>
+<strong id="cartOriginalGoodsTotal">—</strong>
+</div>
+<div class="cart-price-row discount-row" hidden="" id="cartSaleSavingsRow">
+<span>Sale Savings</span>
+<strong id="cartSaleSavings">—</strong>
+</div>
+<div class="cart-price-row">
+<span>Goods Subtotal</span>
+<strong id="cartSubtotal">—</strong>
+</div>
+
+<div class="cart-price-row discount-row" hidden="" id="cartBundleDiscountRow">
+<span>
+
+                                        Bundle Discount
+
+                                        <small>10% qualifying handbag</small>
+</span>
+<strong id="cartBundleDiscount">—</strong>
+</div>
+
+<div class="cart-price-row discount-row" hidden="" id="cartLoyaltyDiscountRow">
+<span>
+
+                                        Loyalty Discount
+
+                                        <small id="cartLoyaltyDiscountLabel"></small>
+</span>
+<strong id="cartLoyaltyDiscount">—</strong>
+</div>
+
+<div class="cart-price-row discount-row" hidden="" id="cartPromoDiscountRow">
+<span>Promotional Discount</span>
+<strong id="cartPromoDiscount">—</strong>
+</div>
+
+<div class="discount-cap-notice" hidden="" id="cartDiscountCapNotice" role="status">
+<i class="fa-solid fa-circle-info"></i>
+
+                                    Additional discounts have been limited
+                                    to 30% of the original full-price goods total.
+
+                                </div>
+<div class="cart-summary-divider"></div>
+<div class="cart-price-row">
+<span>Discounted Goods Total</span>
+<strong id="cartDiscountedGoodsTotal">—</strong>
+</div>
+
+<div class="cart-price-row">
+<span>Estimated Delivery</span>
+<strong id="cartDeliveryCharge">—</strong>
+</div>
+
+<div class="cart-price-row tax-row">
+<span>
+
+                                        Estimated Included Tax
+
+                                        <small id="cartTaxRate">—</small>
+</span>
+<strong id="cartIncludedTax">—</strong>
+</div>
+<p class="tax-information-note">
+
+                                    Applicable tax is already included
+                                    and is not added to the total again.
+
+                                </p>
+<p class="cart-payment-fee-note">
+
+                                    Payment-related charges, including
+                                    the Rs 100 COD fee for eligible orders,
+                                    are confirmed at checkout.
+
+                                </p>
+</div>
+
+<div class="cart-grand-total">
+<div>
+<span>ESTIMATED AMOUNT</span>
+<h3>Order Total</h3>
+</div>
+<div>
+<strong id="cartGrandTotal">—</strong>
+<span id="cartCurrencyLabel">PKR</span>
+</div>
+</div>
+
+<div class="cart-total-savings" hidden="" id="cartTotalSavingsSection">
+<i class="fa-solid fa-tags"></i>
+<span>
+
+                                    Total Savings:
+
+                                    <strong id="cartTotalSavings">—</strong>
+</span>
+</div>
+
+<div class="cart-order-limit" hidden="" id="cartMinimumOrderNotice" role="alert">
+<i class="fa-solid fa-circle-exclamation"></i>
+<h4>Minimum Order Value Required</h4>
+<p id="cartMinimumOrderMessage"></p>
+<a href="./shop.html">
+
+                                    Continue Shopping
+
+                                </a>
+</div>
+
+<div class="cart-order-limit" hidden="" id="cartMaximumOrderNotice" role="alert">
+<i class="fa-solid fa-circle-exclamation"></i>
+<h4>Maximum Order Value Exceeded</h4>
+<p id="cartMaximumOrderMessage"></p>
+<p>
+
+                                    Reduce product quantities before checkout.
+
+                                </p>
+</div>
+
+<div class="cart-exchange-rate" hidden="" id="cartExchangeRateSection">
+<i class="fa-solid fa-money-bill-transfer"></i>
+<div>
+<h4>GBP Exchange Rate</h4>
+<p>
+
+                                        £1 =
+
+                                        <strong id="cartExchangeRate">—</strong>
+
+                                        PKR
+
+                                    </p>
+<p>
+
+                                        Converted product prices include
+                                        the required 2% adjustment.
+
+                                    </p>
+<span>
+
+                                        Last updated:
+
+                                        <time id="cartExchangeRateUpdated">—</time>
+</span>
+</div>
+</div>
+
+<div class="cart-exchange-error" hidden="" id="cartExchangeRateUnavailable" role="alert">
+<i class="fa-solid fa-circle-exclamation"></i>
+<p>
+
+                                    A sufficiently recent GBP exchange
+                                    rate is unavailable. UK checkout
+                                    cannot continue at this time.
+
+                                </p>
+<button class="btn btn-outline" id="retryCartExchangeRate" type="button">
+
+                                    Refresh Exchange Rate
+
+                                </button>
+</div>
+
+<div class="cart-checkout-actions">
+<button class="btn btn-dark proceed-checkout-button" disabled="" id="proceedCheckoutButton" type="button">
+<i class="fa-solid fa-lock"></i>
+
+                                    Proceed to Checkout
+
+                                    <i class="fa-solid fa-arrow-right"></i>
+</button>
+<p id="cartCheckoutStatus" role="status">
+
+                                    Waiting for shopping bag validation.
+
+                                </p>
+<a class="btn btn-outline" href="./shop.html">
+
+                                    Continue Shopping
+
+                                </a>
+</div>
+<div class="cart-summary-security">
+<i class="fa-solid fa-shield-halved"></i>
+
+                                Protected Checkout
+
+                            </div>
+
+<div class="cart-payment-methods">
+<span>AVAILABLE PAYMENT METHODS</span>
+<div class="cart-payment-icons">
+<i class="fa-brands fa-cc-visa" title="Visa"></i>
+<i class="fa-brands fa-cc-mastercard" title="Mastercard"></i>
+<span id="cartCodPayment">
+<i class="fa-solid fa-money-bill-wave"></i>
+
+                                        COD
+
+                                    </span>
+<span id="cartBankPayment">
+<i class="fa-solid fa-building-columns"></i>
+
+                                        Bank Transfer
+
+                                    </span>
+</div>
+<small>
+
+                                    Payment availability depends on
+                                    the delivery country and order total.
+                                    Academic demonstration payments only.
+
+                                </small>
+</div>
+</div>
+
+<div class="cart-support-card">
+<div class="cart-support-icon">
+<i class="fa-solid fa-headset"></i>
+</div>
+<span class="section-label">
+
+                                WE ARE HERE TO HELP
+
+                            </span>
+<h3>Need Assistance?</h3>
+<p>
+
+                                Contact our customer support team
+                                for help with products, orders,
+                                delivery or payment information.
+
+                            </p>
+<a class="btn btn-outline" href="./about.html#contact">
+
+                                Contact Customer Support
+
+                                <i class="fa-solid fa-arrow-right"></i>
+</a>
+<a href="#cartFaq">
+
+                                Frequently Asked Questions
+
+                            </a>
+</div>
+
+<div class="cart-trust-card">
+<div class="cart-trust-item">
+<i class="fa-solid fa-shield-halved"></i>
+<div>
+<h4>Protected Payments</h4>
+<p>Sandbox payment gateway</p>
+</div>
+</div>
+<div class="cart-trust-item">
+<i class="fa-solid fa-truck-fast"></i>
+<div>
+<h4>Regional Delivery</h4>
+<p>Pakistan &amp; United Kingdom</p>
+</div>
+</div>
+<div class="cart-trust-item">
+<i class="fa-solid fa-box-open"></i>
+<div>
+<h4>14-Day Returns</h4>
+<p>Eligibility and exclusions apply</p>
+</div>
+</div>
+<div class="cart-trust-item">
+<i class="fa-solid fa-boxes-stacked"></i>
+<div>
+<h4>Stock Verification</h4>
+<p>Variant availability checked at checkout</p>
+</div>
+</div>
+</div>
+</aside>
+</div>
+
+<div class="mobile-cart-checkout" hidden="" id="mobileCartCheckout">
+<div>
+<span>Estimated Total</span>
+<strong id="mobileCartTotal">—</strong>
+</div>
+<button class="btn btn-dark" disabled="" id="mobileProceedCheckout" type="button">
+
+                        Checkout
+
+                        <i class="fa-solid fa-arrow-right"></i>
+</button>
+</div>
+</div>
+</section>
+
+
+<section class="cart-recommendations section-spacing" hidden="" id="cartRecommendations">
+<div class="section-heading">
+<span class="section-label">
+
+                    THOUGHTFULLY COORDINATED
+
+                </span>
+<h2>Complete Your Collection.</h2>
+<p>
+
+                    Discover complementary pieces selected
+                    to accompany your shopping bag.
+
+                </p>
+</div>
+<div class="product-grid recommended-product-grid" id="cartRecommendationGrid">
+</div>
+<div class="section-bottom">
+<a class="btn btn-dark" href="./shop.html">
+
+                    Explore More Products
+
+                    <i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+</section>
+
+<template id="productCardTemplate">
+<article class="product-card tilt-card">
+<div class="product-image-wrapper">
+<span class="product-badge" hidden=""></span>
+<a class="product-image-link">
+<img alt="" class="product-image" loading="lazy"/>
+</a>
+<button aria-label="Save product to wishlist" aria-pressed="false" class="wishlist-button" type="button">
+<i class="fa-regular fa-heart"></i>
+</button>
+<a class="quick-view-button">
+
+                        View Product
+
+                    </a>
+</div>
+<div class="product-information">
+<span class="product-category"></span>
+<a class="product-title-link">
+<h3 class="product-name"></h3>
+</a>
+<p class="product-description"></p>
+<div class="product-price">
+<span class="currency-price"></span>
+<del class="currency-price original-price" hidden="">
+</del>
+</div>
+<div class="product-colours"></div>
+<span class="stock-status"></span>
+<a class="product-action">
+
+                        Select Options
+
+                        <i class="fa-solid fa-plus"></i>
+</a>
+</div>
+</article>
+</template>
+
+<section class="cart-featured-section section-spacing">
+<div class="section-heading">
+<span class="section-label">
+
+                    THE VELORA SIGNATURE EDIT
+
+                </span>
+<h2>Discover Something More.</h2>
+<p>
+
+                    Explore selected pieces from our signature collections.
+                    Prices shown below are initial catalogue examples.
+
+                </p>
+</div>
+<div class="product-grid cart-featured-grid">
+
+<article class="product-card tilt-card" data-category="shoes" data-price="8500" data-product-id="VL-001">
+<div class="product-image-wrapper">
+<span class="product-badge">NEW</span>
+<a href="./product.html?id=VL-001">
+<img alt="Aurelia premium black pointed-toe heels" class="product-image" loading="lazy" src="./assets/images/product-01.webp"/>
+</a>
+<button aria-label="Save Aurelia Heels" aria-pressed="false" class="wishlist-button" data-product-id="VL-001" type="button">
+<i class="fa-regular fa-heart"></i>
+</button>
+<a class="quick-view-button" href="./product.html?id=VL-001">
+
+                            View Product
+
+                        </a>
+</div>
+<div class="product-information">
+<span class="product-category">
+
+                            SIGNATURE FOOTWEAR
+
+                        </span>
+<a href="./product.html?id=VL-001">
+<h3>Aurelia Heels</h3>
+</a>
+<p class="product-description">
+
+                            Classic pointed-toe elegance
+
+                        </p>
+<div class="product-price">
+<span class="currency-price" data-price="8500">
+
+                                Rs 8,500.00
+
+                            </span>
+</div>
+<div class="product-colours">
+<span class="colour-swatch colour-black" title="Black"></span>
+</div>
+<span class="stock-status" data-stock-product="VL-001">
+
+                            Check variant availability
+
+                        </span>
+<a class="product-action" href="./product.html?id=VL-001">
+
+                            Select Options
+
+                            <i class="fa-solid fa-plus"></i>
+</a>
+</div>
+</article>
+
+<article class="product-card tilt-card" data-category="handbags" data-price="12000" data-product-id="VL-002">
+<div class="product-image-wrapper">
+<span class="product-badge">SIGNATURE</span>
+<a href="./product.html?id=VL-002">
+<img alt="Sienna premium brown leather tote handbag" class="product-image" loading="lazy" src="./assets/images/product-02.webp"/>
+</a>
+<button aria-label="Save Sienna Leather Tote" aria-pressed="false" class="wishlist-button" data-product-id="VL-002" type="button">
+<i class="fa-regular fa-heart"></i>
+</button>
+<a class="quick-view-button" href="./product.html?id=VL-002">
+
+                            View Product
+
+                        </a>
+</div>
+<div class="product-information">
+<span class="product-category">
+
+                            PREMIUM HANDBAGS
+
+                        </span>
+<a href="./product.html?id=VL-002">
+<h3>Sienna Leather Tote</h3>
+</a>
+<p class="product-description">
+
+                            Structured everyday sophistication
+
+                        </p>
+<div class="product-price">
+<span class="currency-price" data-price="12000">
+
+                                Rs 12,000.00
+
+                            </span>
+</div>
+<div class="product-colours">
+<span class="colour-swatch colour-brown" title="Brown"></span>
+</div>
+<span class="stock-status" data-stock-product="VL-002">
+
+                            Check variant availability
+
+                        </span>
+<a class="product-action" href="./product.html?id=VL-002">
+
+                            Select Options
+
+                            <i class="fa-solid fa-plus"></i>
+</a>
+</div>
+</article>
+
+<article class="product-card tilt-card" data-category="accessories" data-price="3200" data-product-id="VL-004">
+<div class="product-image-wrapper">
+<span class="product-badge">SIGNATURE</span>
+<a href="./product.html?id=VL-004">
+<img alt="Noir premium black fashion sunglasses" class="product-image" loading="lazy" src="./assets/images/product-04.webp"/>
+</a>
+<button aria-label="Save Noir Sunglasses" aria-pressed="false" class="wishlist-button" data-product-id="VL-004" type="button">
+<i class="fa-regular fa-heart"></i>
+</button>
+<a class="quick-view-button" href="./product.html?id=VL-004">
+
+                            View Product
+
+                        </a>
+</div>
+<div class="product-information">
+<span class="product-category">
+
+                            SIGNATURE ACCESSORIES
+
+                        </span>
+<a href="./product.html?id=VL-004">
+<h3>Noir Sunglasses</h3>
+</a>
+<p class="product-description">
+
+                            A timeless finishing touch
+
+                        </p>
+<div class="product-price">
+<span class="currency-price" data-price="3200">
+
+                                Rs 3,200.00
+
+                            </span>
+</div>
+<div class="product-colours">
+<span class="colour-swatch colour-black" title="Black"></span>
+</div>
+<span class="stock-status" data-stock-product="VL-004">
+
+                            Check variant availability
+
+                        </span>
+<a class="product-action" href="./product.html?id=VL-004">
+
+                            Select Options
+
+                            <i class="fa-solid fa-plus"></i>
+</a>
+</div>
+</article>
+
+<article class="product-card tilt-card" data-category="accessories" data-price="1200" data-product-id="VL-007" data-sale="true">
+<div class="product-image-wrapper">
+<span class="product-badge sale-badge">
+
+                            40% OFF
+
+                        </span>
+<a href="./product.html?id=VL-007">
+<img alt="Florence premium printed fashion scarf" class="product-image" loading="lazy" src="./assets/images/product-07.webp"/>
+</a>
+<button aria-label="Save Florence Scarf" aria-pressed="false" class="wishlist-button" data-product-id="VL-007" type="button">
+<i class="fa-regular fa-heart"></i>
+</button>
+<a class="quick-view-button" href="./product.html?id=VL-007">
+
+                            View Product
+
+                        </a>
+</div>
+<div class="product-information">
+<span class="product-category">
+
+                            PREMIUM SCARVES
+
+                        </span>
+<a href="./product.html?id=VL-007">
+<h3>Florence Scarf</h3>
+</a>
+<p class="product-description">
+
+                            Elegant patterns and delicate textures
+
+                        </p>
+<div class="product-price">
+<span class="currency-price sale-price" data-price="1200">
+
+                                Rs 1,200.00
+
+                            </span>
+<del class="currency-price original-price" data-price="2000">
+
+                                Rs 2,000.00
+
+                            </del>
+</div>
+<div class="product-colours">
+<span class="colour-swatch colour-beige" title="Beige"></span>
+</div>
+<span class="stock-status" data-stock-product="VL-007">
+
+                            Check variant availability
+
+                        </span>
+<a class="product-action" href="./product.html?id=VL-007">
+
+                            Select Options
+
+                            <i class="fa-solid fa-plus"></i>
+</a>
+</div>
+</article>
+</div>
+<div class="section-bottom">
+<a class="btn btn-dark" href="./shop.html">
+
+                    Discover the Complete Collection
+
+                    <i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+</section>
+
+<section class="recently-viewed-section section-spacing" hidden="" id="recentlyViewedSection">
+<div class="section-heading">
+<span class="section-label">
+
+                    REDISCOVER YOUR FAVOURITES
+
+                </span>
+<h2>Recently Viewed.</h2>
+<p>
+
+                    Return to pieces you have previously explored.
+
+                </p>
+</div>
+<div class="product-grid recently-viewed-grid" id="recentlyViewedGrid">
+</div>
+<div class="section-bottom">
+<button class="clear-recently-viewed" id="clearRecentlyViewed" type="button">
+<i class="fa-regular fa-trash-can"></i>
+
+                    Clear Viewing History
+
+                </button>
+</div>
+</section>
+
+<section class="cart-delivery-information section-spacing" id="cartDeliveryInformation">
+<div class="section-heading">
+<span class="section-label">
+
+                    FROM VELORA TO YOUR DOOR
+
+                </span>
+<h2>Beautifully Delivered.</h2>
+<p>
+
+                    Transparent delivery charges for both shopping regions.
+
+                </p>
+</div>
+<div class="delivery-country-grid">
+
+<article class="delivery-country-card">
+<div class="delivery-country-heading">
+<i class="fa-solid fa-location-dot"></i>
+<div>
+<h3>Pakistan</h3>
+<span>PKR Shopping Region</span>
+</div>
+</div>
+<div class="delivery-rate-table">
+<table>
+<thead>
+<tr>
+<th scope="col">Goods Total</th>
+<th scope="col">Delivery</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Below Rs 5,000.00</td>
+<td>Rs 250.00</td>
+</tr>
+<tr>
+<td>Rs 5,000.00 – Rs 9,999.99</td>
+<td>Rs 150.00</td>
+</tr>
+<tr>
+<td>Rs 10,000.00 and above</td>
+<td class="free-delivery">Free</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="delivery-information-note">
+<i class="fa-solid fa-circle-info"></i>
+<p>
+
+                            Cash on delivery is available for qualifying
+                            orders up to Rs 50,000, with an additional
+                            Rs 100 COD charge.
+
+                            Card and bank transfer payments are also supported.
+
+                        </p>
+</div>
+</article>
+
+<article class="delivery-country-card">
+<div class="delivery-country-heading">
+<i class="fa-solid fa-earth-europe"></i>
+<div>
+<h3>United Kingdom</h3>
+<span>GBP Shopping Region</span>
+</div>
+</div>
+<div class="delivery-rate-table">
+<table>
+<thead>
+<tr>
+<th scope="col">Goods Total</th>
+<th scope="col">Delivery</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Below £50.00</td>
+<td>£4.99</td>
+</tr>
+<tr>
+<td>£50.00 – £99.99</td>
+<td>£2.99</td>
+</tr>
+<tr>
+<td>£100.00 and above</td>
+<td class="free-delivery">Free</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="delivery-information-note">
+<i class="fa-solid fa-circle-info"></i>
+<p>
+
+                            UK orders use card payments.
+                            GBP product prices are calculated using
+                            the applicable exchange rate and
+                            the required conversion adjustment.
+
+                        </p>
+</div>
+</article>
+</div>
+<p class="delivery-disclaimer">
+
+                Delivery thresholds are calculated using the goods total
+                after applicable discounts.
+
+            </p>
+</section>
+
+<section class="order-requirements-section section-spacing">
+<div class="section-heading">
+<span class="section-label">
+
+                    IMPORTANT SHOPPING INFORMATION
+
+                </span>
+<h2>Your Order Requirements.</h2>
+</div>
+<div class="order-requirements-grid">
+<article class="order-requirement-card">
+<i class="fa-solid fa-cart-shopping"></i>
+<h3>Minimum Order Value</h3>
+<div class="order-value">
+<strong>Rs 1,500.00</strong>
+<span>Pakistan</span>
+</div>
+<div class="order-value">
+<strong>£10.00</strong>
+<span>United Kingdom</span>
+</div>
+<p>
+
+                        Minimum goods value after applicable discounts.
+
+                    </p>
+</article>
+<article class="order-requirement-card">
+<i class="fa-solid fa-wallet"></i>
+<h3>Maximum Order Value</h3>
+<div class="order-value">
+<strong>Rs 500,000.00</strong>
+<span>Pakistan</span>
+</div>
+<div class="order-value">
+<strong>£2,000.00</strong>
+<span>United Kingdom</span>
+</div>
+<p>
+
+                        Maximum permitted discounted goods value.
+
+                    </p>
+</article>
+<article class="order-requirement-card">
+<i class="fa-solid fa-box-open"></i>
+<h3>Product Quantity Limit</h3>
+<div class="order-value">
+<strong>05</strong>
+<span>Units per variant</span>
+</div>
+<p>
+
+                        Maximum five units of the same product
+                        variant, subject to availability.
+
+                    </p>
+</article>
+</div>
+</section>
+
+<section class="loyalty-section section-spacing">
+<div class="section-heading">
+<span class="section-label">
+
+                    THE VELORA PRIVILEGE
+
+                </span>
+<h2>Beautiful Choices. Beautiful Rewards.</h2>
+<p>
+
+                    Discover membership benefits based on qualifying
+                    purchases over the previous 12 months.
+
+                </p>
+</div>
+<div class="loyalty-grid">
+
+<article class="loyalty-card bronze-card">
+<i class="fa-solid fa-medal"></i>
+<span class="membership-label">MEMBERSHIP 01</span>
+<h3>Bronze</h3>
+<div class="loyalty-percentage">0%</div>
+<p>Loyalty discount</p>
+<div class="loyalty-divider"></div>
+<span>Qualifying spend below Rs 50,000</span>
+<a class="loyalty-link" href="./register.html">
+
+                        Join VELORA
+
+                        <i class="fa-solid fa-arrow-right"></i>
+</a>
+</article>
+
+<article class="loyalty-card silver-card">
+<i class="fa-solid fa-gem"></i>
+<span class="membership-label">MEMBERSHIP 02</span>
+<h3>Silver</h3>
+<div class="loyalty-percentage">5%</div>
+<p>Loyalty discount</p>
+<div class="loyalty-divider"></div>
+<span>
+
+                        Qualifying spend from Rs 50,000
+                        to below Rs 150,000
+
+                    </span>
+<a class="loyalty-link" href="./profile.html">
+
+                        View Membership
+
+                        <i class="fa-solid fa-arrow-right"></i>
+</a>
+</article>
+
+<article class="loyalty-card gold-card">
+<i class="fa-solid fa-crown"></i>
+<span class="membership-label">MEMBERSHIP 03</span>
+<h3>Gold</h3>
+<div class="loyalty-percentage">10%</div>
+<p>Loyalty discount</p>
+<div class="loyalty-divider"></div>
+<span>
+
+                        Qualifying spend of Rs 150,000 or above
+
+                    </span>
+<a class="loyalty-link" href="./profile.html">
+
+                        View Membership
+
+                        <i class="fa-solid fa-arrow-right"></i>
+</a>
+</article>
+</div>
+<p class="loyalty-terms">
+
+                Membership is calculated using completed, non-returned
+                purchases from the previous 12 months.
+
+                Loyalty discounts apply to eligible remaining
+                full-price goods. Combined additional discounts
+                cannot exceed 30% of the original full-price goods total.
+
+            </p>
+</section>
+
+<section aria-label="Shopping benefits" class="service-strip">
+<div class="service-item">
+<i class="fa-solid fa-truck-fast"></i>
+<div>
+<h3>Premium Delivery</h3>
+<p>Pakistan &amp; United Kingdom</p>
+</div>
+</div>
+<div class="service-item">
+<i class="fa-solid fa-shield-halved"></i>
+<div>
+<h3>Protected Checkout</h3>
+<p>Sandbox payment process</p>
+</div>
+</div>
+<div class="service-item">
+<i class="fa-solid fa-box-open"></i>
+<div>
+<h3>14-Day Returns</h3>
+<p>Subject to eligibility and exclusions</p>
+</div>
+</div>
+<div class="service-item">
+<i class="fa-solid fa-location-dot"></i>
+<div>
+<h3>Order Tracking</h3>
+<p>Follow your delivery journey</p>
+</div>
+</div>
+</section>
+
+<section class="cart-faq section-spacing" id="cartFaq">
+<div class="section-heading">
+<span class="section-label">
+
+                    WE ARE HERE TO HELP
+
+                </span>
+<h2>Frequently Asked Questions</h2>
+<p>
+
+                    Everything you need to know about your shopping bag.
+
+                </p>
+</div>
+<div class="faq-container">
+<details class="faq-item">
+<summary>
+
+                        Can I add products without creating an account?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        Yes. Guests can browse the catalogue and
+                        add available product variants to their
+                        shopping bags.
+
+                        An account is required before checkout.
+
+                    </p>
+</details>
+<details class="faq-item">
+<summary>
+
+                        Does adding a product to my cart reserve stock?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        No. Adding products to your cart does not
+                        reserve stock.
+
+                        Inventory is reserved only after an order
+                        is successfully placed.
+
+                    </p>
+</details>
+<details class="faq-item">
+<summary>
+
+                        How many units of a product can I purchase?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        You can purchase a maximum of five units
+                        of the same product variant, subject to
+                        current stock availability.
+
+                    </p>
+</details>
+<details class="faq-item">
+<summary>
+
+                        What happens if a product becomes unavailable?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        The shopping cart checks product availability.
+                        Unavailable products may be removed and
+                        excessive quantities reduced.
+
+                        You will receive a message explaining
+                        the changes.
+
+                    </p>
+</details>
+<details class="faq-item">
+<summary>
+
+                        How long will my shopping bag be saved?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        Registered customer shopping bags are
+                        maintained for 30 days.
+
+                        Guest shopping bags are maintained during
+                        the current guest session.
+
+                    </p>
+</details>
+<details class="faq-item">
+<summary>
+
+                        What happens to my guest cart when I sign in?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        Your guest shopping bag will be combined
+                        with your existing account shopping bag.
+
+                        Available stock and the maximum quantity
+                        limit are checked during the merge.
+
+                    </p>
+</details>
+<details class="faq-item">
+<summary>
+
+                        Can I apply multiple promotional codes?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        No. Only one valid promotional code
+                        can be applied per order.
+
+                        Minimum spend, expiry dates and
+                        redemption limits must be satisfied.
+
+                    </p>
+</details>
+<details class="faq-item">
+<summary>
+
+                        Can I receive additional discounts on sale products?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        No. Sale products already have reduced prices
+                        and cannot receive additional bundle,
+                        loyalty or promotional discounts.
+
+                    </p>
+</details>
+<details class="faq-item">
+<summary>
+
+                        How does the bundle discount work?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        Purchase qualifying full-price footwear
+                        and a full-price handbag together to
+                        receive 10% off the cheapest qualifying handbag.
+
+                        Only one bundle discount applies per order.
+
+                    </p>
+</details>
+<details class="faq-item">
+<summary>
+
+                        Why has my shopping bag total changed?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        Product prices, available quantities,
+                        promotions and exchange rates can change.
+
+                        Your shopping bag is checked again
+                        before checkout.
+
+                    </p>
+</details>
+<details class="faq-item">
+<summary>
+
+                        Is tax already included in my shopping bag?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        Yes. Applicable tax is included in the price.
+
+                        The estimated included tax is displayed
+                        separately for transparency and is not
+                        added to your total again.
+
+                    </p>
+</details>
+<details class="faq-item">
+<summary>
+
+                        Can I change the currency of my shopping bag?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        You can switch between PKR and GBP using
+                        the shopping region selector.
+
+                        Your final checkout currency is determined
+                        by your delivery country.
+
+                    </p>
+</details>
+<details class="faq-item">
+<summary>
+
+                        Can I move cart products to my wishlist?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        Registered customers can save products
+                        to their personal wishlist.
+
+                        The product is removed from the shopping bag
+                        only after it has been successfully saved.
+
+                    </p>
+</details>
+</div>
+</section>
+
+<section class="cart-editorial editorial-section">
+<div class="editorial-image">
+<img alt="Premium VELORA fashion products arranged in a contemporary luxury studio" loading="lazy" src="./assets/images/editorial-collection.webp"/>
+<span class="editorial-image-label">
+
+                    VELORA — THE SIGNATURE EXPERIENCE
+
+                </span>
+</div>
+<div class="editorial-content">
+<span class="section-label">
+
+                    EVERY DETAIL MATTERS
+
+                </span>
+<span class="editorial-decoration">V.</span>
+<h2>
+
+                    Beautifully Chosen.
+                    <br/>
+<em>Distinctively Yours.</em>
+</h2>
+<p>
+
+                    Discover thoughtfully selected footwear,
+                    sophisticated handbags and distinctive
+                    accessories within the VELORA collection.
+
+                </p>
+<p>
+
+                    Contemporary design meets everyday functionality
+                    through carefully considered textures,
+                    colours and individual details.
+
+                </p>
+<a class="btn btn-dark" href="./new-arrivals.html">
+
+                    Discover New Arrivals
+
+                    <i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+</section>
+
+<section class="newsletter-section cart-newsletter">
+<div class="newsletter-content">
+<span class="section-label">
+
+                    YOUR INVITATION TO VELORA
+
+                </span>
+<h2>Stay Beautifully Connected.</h2>
+<p>
+
+                    Receive collection updates, exclusive offers
+                    and the latest VELORA news.
+
+                </p>
+<form action="/api/newsletter" class="newsletter-form" id="newsletterForm" method="post">
+<label class="visually-hidden" for="newsletterEmail">
+
+                        Email address
+
+                    </label>
+<div class="newsletter-input-group">
+<input autocomplete="email" id="newsletterEmail" maxlength="254" name="email" placeholder="Enter your email address" required="" type="email"/>
+<button type="submit">
+
+                            Subscribe
+
+                            <i class="fa-solid fa-arrow-right"></i>
+</button>
+</div>
+<label class="newsletter-consent">
+<input name="consent" required="" type="checkbox" value="yes"/>
+
+                        I agree to receive promotional emails from VELORA.
+
+                    </label>
+</form>
+<p class="newsletter-message" id="newsletterMessage" role="status">
+</p>
+</div>
+</section>
+</main>
+
+<dialog aria-labelledby="removeCartItemTitle" class="cart-confirmation-dialog" id="removeCartItemDialog">
+<div class="dialog-header">
+<span class="section-label">
+
+                MANAGE YOUR COLLECTION
+
+            </span>
+<button aria-label="Close product removal confirmation" class="icon-button" id="closeRemoveCartItem" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<div class="cart-confirmation-content">
+<div class="confirmation-dialog-icon">
+<i class="fa-regular fa-trash-can"></i>
+</div>
+<h2 id="removeCartItemTitle">
+
+                Remove This Product?
+
+            </h2>
+<div class="remove-cart-product">
+<img alt="Product selected for removal" hidden="" id="removeCartProductImage"/>
+<div>
+<h3 id="removeCartProductName"></h3>
+<p id="removeCartProductVariant"></p>
+<strong id="removeCartProductPrice"></strong>
+</div>
+</div>
+<p>
+
+                This product will be removed from your shopping bag.
+
+                You can add it again from the catalogue,
+                subject to current availability.
+
+            </p>
+<p hidden="" id="removeCartItemError" role="alert">
+</p>
+<div class="confirmation-dialog-actions">
+<button class="btn btn-danger" id="confirmRemoveCartItem" type="button">
+<i class="fa-regular fa-trash-can"></i>
+
+                    Remove Product
+
+                </button>
+<button class="btn btn-outline" id="cancelRemoveCartItem" type="button">
+
+                    Keep Product
+
+                </button>
+</div>
+</div>
+</dialog>
+
+<dialog aria-labelledby="clearCartTitle" class="cart-confirmation-dialog" id="clearCartDialog">
+<div class="dialog-header">
+<span class="section-label">
+
+                MANAGE YOUR SHOPPING BAG
+
+            </span>
+<button aria-label="Close clear cart confirmation" class="icon-button" id="closeClearCart" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<div class="cart-confirmation-content">
+<div class="confirmation-dialog-icon">
+<i class="fa-solid fa-bag-shopping"></i>
+</div>
+<h2 id="clearCartTitle">
+
+                Clear Your Entire Shopping Bag?
+
+            </h2>
+<p>
+
+                All
+
+                <strong id="clearCartItemCount">0</strong>
+
+                items will be removed from your shopping bag.
+
+            </p>
+<p>
+
+                Applied promotions will also be removed.
+                Your wishlist and existing orders will not be affected.
+
+            </p>
+<p hidden="" id="clearCartError" role="alert">
+</p>
+<div class="confirmation-dialog-actions">
+<button class="btn btn-danger" id="confirmClearCart" type="button">
+
+                    Clear Shopping Bag
+
+                </button>
+<button class="btn btn-outline" id="cancelClearCart" type="button">
+
+                    Keep Shopping Bag
+
+                </button>
+</div>
+</div>
+</dialog>
+
+<dialog aria-labelledby="editCartVariantTitle" class="cart-variant-dialog" id="editCartVariantDialog">
+<div class="dialog-header">
+<div>
+<span class="section-label">
+
+                    MAKE EVERY DETAIL YOURS
+
+                </span>
+<h2 id="editCartVariantTitle">
+
+                    Edit Product Options
+
+                </h2>
+</div>
+<button aria-label="Close product options" class="icon-button" id="closeEditCartVariant" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<div class="cart-variant-layout">
+<div class="cart-variant-image-wrapper">
+<img alt="Selected cart product" id="editCartProductImage"/>
+<span class="product-badge" hidden="" id="editCartProductBadge">
+</span>
+</div>
+<div class="cart-variant-information">
+<span class="section-label" id="editCartProductCategory">
+
+                    VELORA COLLECTION
+
+                </span>
+<h3 id="editCartProductName"></h3>
+<div class="product-price">
+<strong id="editCartProductPrice">—</strong>
+<del hidden="" id="editCartOriginalPrice">
+</del>
+</div>
+<form id="editCartVariantForm">
+<input id="editCartItemId" name="cartItemId" type="hidden"/>
+<input id="editCartProductId" name="productId" type="hidden"/>
+<input id="editCartSelectedSku" name="variantSku" type="hidden"/>
+
+<fieldset class="product-option-group" hidden="" id="editCartColourGroup">
+<legend>Select Colour</legend>
+<div class="product-colour-options" id="editCartColourOptions">
+</div>
+</fieldset>
+
+<fieldset class="product-option-group" hidden="" id="editCartShoeSizeGroup">
+<legend>Select Shoe Size</legend>
+<div class="size-standard-options">
+<label class="size-standard-button">
+<input checked="" name="shoeSizeStandard" type="radio" value="UK"/>
+<span>UK</span>
+</label>
+<label class="size-standard-button">
+<input name="shoeSizeStandard" type="radio" value="EU"/>
+<span>EU</span>
+</label>
+</div>
+<div class="product-size-options size-grid" id="editCartShoeSizes">
+</div>
+<a class="size-guide-link" href="./shoes.html#size-guide">
+
+                            View Footwear Size Guide
+
+                        </a>
+</fieldset>
+
+<fieldset class="product-option-group" hidden="" id="editCartMaterialGroup">
+<legend>Select Material</legend>
+<div class="product-material-options" id="editCartMaterialOptions">
+</div>
+</fieldset>
+
+<fieldset class="product-option-group" hidden="" id="editCartBeltSizeGroup">
+<legend>Select Belt Size</legend>
+<div class="product-size-options size-grid" id="editCartBeltSizes">
+</div>
+<a class="size-guide-link" href="./accessories.html#belt-size-guide">
+
+                            View Belt Size Guide
+
+                        </a>
+</fieldset>
+
+<div class="selected-variant-information" hidden="" id="editCartSkuInformation">
+<span>
+
+                            Variant SKU:
+
+                            <strong id="editCartSkuDisplay">—</strong>
+</span>
+</div>
+
+<div aria-live="polite" class="product-stock-panel" id="editCartStockPanel">
+<i class="fa-solid fa-circle-info"></i>
+<span id="editCartStockMessage">
+
+                            Select an available product variant.
+
+                        </span>
+</div>
+
+<div class="quantity-section">
+<div class="quantity-label">
+<label for="editCartQuantity">
+
+                                Quantity
+
+                            </label>
+<span>Maximum 5 units per variant</span>
+</div>
+<div class="quantity-selector">
+<button aria-label="Decrease quantity" class="quantity-button" disabled="" id="editCartDecreaseQuantity" type="button">
+<i class="fa-solid fa-minus"></i>
+</button>
+<input disabled="" id="editCartQuantity" inputmode="numeric" max="5" min="1" name="quantity" required="" step="1" type="number" value="1"/>
+<button aria-label="Increase quantity" class="quantity-button" disabled="" id="editCartIncreaseQuantity" type="button">
+<i class="fa-solid fa-plus"></i>
+</button>
+</div>
+</div>
+
+<div class="product-line-total">
+<span>Updated Item Total</span>
+<strong id="editCartLineTotal">—</strong>
+</div>
+<p class="field-error" hidden="" id="editCartVariantError" role="alert">
+</p>
+<button class="btn btn-dark" disabled="" id="confirmEditCartVariant" type="submit">
+
+                        Save Product Changes
+
+                        <i class="fa-solid fa-arrow-right"></i>
+</button>
+<p class="cart-reservation-note">
+<i class="fa-solid fa-circle-info"></i>
+
+                        Availability must be verified before
+                        product options can be updated.
+
+                    </p>
+</form>
+</div>
+</div>
+</dialog>
+
+<template id="cartColourOptionTemplate">
+<label class="product-colour-option">
+<input name="colour" required="" type="radio"/>
+<span class="colour-option-visual"></span>
+<span class="colour-option-name"></span>
+</label>
+</template>
+<template id="cartSizeOptionTemplate">
+<label class="size-option product-size-option">
+<input required="" type="radio"/>
+<span class="size-option-label"></span>
+</label>
+</template>
+<template id="cartMaterialOptionTemplate">
+<label class="product-material-option">
+<input name="material" required="" type="radio"/>
+<span class="material-option-label"></span>
+</label>
+</template>
+
+<dialog aria-labelledby="moveToWishlistTitle" class="cart-confirmation-dialog" id="moveToWishlistDialog">
+<div class="dialog-header">
+<span class="section-label">
+
+                SAVE SOMETHING BEAUTIFUL
+
+            </span>
+<button aria-label="Close wishlist confirmation" class="icon-button" id="closeMoveToWishlist" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<div class="cart-confirmation-content">
+<div class="confirmation-dialog-icon">
+<i class="fa-regular fa-heart"></i>
+</div>
+<h2 id="moveToWishlistTitle">
+
+                Save This Product for Later?
+
+            </h2>
+<p>
+<strong id="moveWishlistProductName"></strong>
+
+                will be saved to your personal wishlist
+                and removed from your shopping bag.
+
+            </p>
+<p>
+
+                Saving a product does not reserve stock
+                or guarantee its current price.
+
+            </p>
+<p hidden="" id="moveToWishlistError" role="alert">
+</p>
+<div class="confirmation-dialog-actions">
+<button class="btn btn-dark" id="confirmMoveToWishlist" type="button">
+<i class="fa-regular fa-heart"></i>
+
+                    Move to Wishlist
+
+                </button>
+<button class="btn btn-outline" id="cancelMoveToWishlist" type="button">
+
+                    Keep in Shopping Bag
+
+                </button>
+</div>
+</div>
+</dialog>
+
+<dialog aria-labelledby="cartLoginTitle" class="cart-login-dialog" id="cartLoginDialog">
+<div class="dialog-header">
+<span class="section-label">
+
+                YOUR PERSONAL VELORA EXPERIENCE
+
+            </span>
+<button aria-label="Close sign-in dialog" class="icon-button" id="closeCartLogin" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<div class="cart-login-content">
+<div class="cart-login-icon">
+<i class="fa-regular fa-user"></i>
+</div>
+<h2 id="cartLoginTitle">
+
+                Your Collection Awaits.
+
+            </h2>
+<p id="cartLoginMessage">
+
+                Sign in to your VELORA account before
+                proceeding to checkout.
+
+            </p>
+<p>
+
+                Your current guest shopping bag will be
+                merged with your account shopping bag.
+
+            </p>
+<a class="btn btn-dark" href="./login.html?return=checkout.html" id="cartSignInLink">
+
+                My Account
+
+                <i class="fa-solid fa-arrow-right"></i>
+</a>
+<a class="btn btn-outline" href="./register.html?return=checkout.html" id="cartRegisterLink">
+
+                Create an Account
+
+            </a>
+<button class="cart-text-button" id="continueGuestShopping" type="button">
+
+                Continue Shopping as Guest
+
+            </button>
+</div>
+</dialog>
+
+<dialog aria-labelledby="cartValidationTitle" class="cart-validation-dialog" id="cartValidationDialog">
+<div class="dialog-header">
+<span class="section-label">
+
+                REVIEW YOUR SHOPPING BAG
+
+            </span>
+<button aria-label="Close cart validation" class="icon-button" id="closeCartValidation" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<div class="cart-validation-content">
+<div class="cart-validation-icon">
+<i class="fa-solid fa-circle-exclamation"></i>
+</div>
+<h2 id="cartValidationTitle">
+
+                Your Shopping Bag Needs Attention
+
+            </h2>
+<p>
+
+                Please review the following issues
+                before continuing to checkout.
+
+            </p>
+<ul id="cartValidationIssues"></ul>
+<button class="btn btn-dark" id="reviewCartValidation" type="button">
+
+                Review Shopping Bag
+
+                <i class="fa-solid fa-arrow-right"></i>
+</button>
+</div>
+</dialog>
+
+<dialog aria-labelledby="cartProcessingTitle" class="cart-processing-dialog" id="cartProcessingDialog">
+<div class="cart-processing-content">
+<div class="cart-processing-animation">
+<div class="processing-ring ring-one"></div>
+<div class="processing-ring ring-two"></div>
+<div class="processing-ring ring-three"></div>
+<i class="fa-solid fa-bag-shopping"></i>
+</div>
+<span class="section-label">
+
+                PREPARING YOUR VELORA EXPERIENCE
+
+            </span>
+<h2 id="cartProcessingTitle">
+
+                Verifying Your Shopping Bag
+
+            </h2>
+<p id="cartProcessingMessage">
+
+                Checking current prices, available stock,
+                discounts and order requirements.
+
+            </p>
+<progress aria-label="Cart verification in progress">
+</progress>
+<button class="btn btn-outline" id="cancelCartProcessing" type="button">
+
+                Return to Shopping Bag
+
+            </button>
+</div>
+</dialog>
+
+<footer class="main-footer">
+<div class="footer-container">
+
+<div class="footer-column footer-brand">
+<a class="footer-logo" href="./index.html">
+
+                    VELORA
+
+                </a>
+<span class="footer-tagline">
+
+                    Elegance in Every Step
+
+                </span>
+<p>
+
+                    A contemporary fashion destination bringing
+                    together timeless footwear, sophisticated
+                    handbags and distinctive accessories.
+
+                </p>
+<span class="footer-region">
+<i class="fa-solid fa-globe"></i>
+
+                    Pakistan &amp; United Kingdom
+
+                </span>
+</div>
+
+<div class="footer-column">
+<h3>Discover</h3>
+<a href="./shop.html">Shop All</a>
+<a href="./shoes.html">Footwear</a>
+<a href="./handbags.html">Handbags</a>
+<a href="./accessories.html">Accessories</a>
+<a href="./new-arrivals.html">New Arrivals</a>
+<a href="./sale.html">Sale &amp; Offers</a>
+</div>
+
+<div class="footer-column">
+<h3>Customer Care</h3>
+<a href="./about.html#contact">Contact Us</a>
+<a href="./orders.html#tracking">Track Order</a>
+<a href="./orders.html#returns">Returns &amp; Refunds</a>
+<a href="#cartDeliveryInformation">Delivery Information</a>
+<a href="./shoes.html#size-guide">Size Guide</a>
+<a href="#cartFaq">FAQs</a>
+</div>
+
+<div class="footer-column">
+<h3>My Account</h3>
+<a href="./login.html">My Account</a>
+<a href="./register.html">Create Account</a>
+<a href="./profile.html">My Profile</a>
+<a href="./orders.html">Order History</a>
+<a href="./wishlist.html">My Wishlist</a>
+<a href="./profile.html#addresses">Saved Addresses</a>
+</div>
+
+<div class="footer-column">
+<h3>Information</h3>
+<a href="./about.html">Our Story</a>
+<a href="./about.html#privacy">Privacy Policy</a>
+<a href="./about.html#terms">Terms &amp; Conditions</a>
+<a href="./about.html#payment">Payment Information</a>
+<a class="staff-portal-link" href="./dashboard.html">
+<i class="fa-solid fa-lock"></i>
+
+                    Staff Portal
+
+                </a>
+</div>
+</div>
+
+<div class="footer-payment-section">
+<div class="footer-payment-text">
+<i class="fa-solid fa-shield-halved"></i>
+
+                Payment Options
+
+            </div>
+<div class="payment-icons">
+<i class="fa-brands fa-cc-visa" title="Visa"></i>
+<i class="fa-brands fa-cc-mastercard" title="Mastercard"></i>
+<span class="payment-method">
+<i class="fa-solid fa-money-bill-wave"></i>
+
+                    COD — Pakistan
+
+                </span>
+<span class="payment-method">
+<i class="fa-solid fa-building-columns"></i>
+
+                    Bank Transfer — Pakistan
+
+                </span>
+</div>
+</div>
+
+<div class="footer-bottom">
+<p>
+
+                © <span id="currentYear">2026</span>
+
+                VELORA. All Rights Reserved.
+
+            </p>
+<span>
+
+                Designed with purpose. Inspired by elegance.
+
+            </span>
+<div class="footer-currency" id="footerCurrency">
+
+                Pakistan | PKR
+
+            </div>
+</div>
+</footer>
+
+<div aria-live="polite" class="toast-notification" hidden="" id="toastNotification" role="status">
+<div class="toast-icon">
+<i class="fa-solid fa-circle-info"></i>
+</div>
+<div class="toast-content">
+<strong id="toastTitle">VELORA</strong>
+<p id="toastMessage"></p>
+</div>
+<button aria-label="Dismiss notification" class="icon-button" id="closeToast" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+
+<button aria-label="Back to top" class="back-to-top" hidden="" id="backToTop" type="button">
+<i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<div class="offline-banner" hidden="" id="offlineBanner" role="alert">
+<i class="fa-solid fa-wifi"></i>
+<span>
+
+            Your connection is unavailable.
+
+            Live stock verification, price updates,
+            promotional validation and checkout
+            require an internet connection.
+
+        </span>
+</div>
+
+<noscript>
+<div class="noscript-message">
+
+            Please enable JavaScript to load your shopping bag,
+            update quantities, select product variants,
+            calculate discounts, convert currency and
+            proceed to checkout.
+
+            <a href="./shop.html">
+
+                Return to the Catalogue
+
+            </a>
+</div>
+</noscript>
+</body>
+</html>

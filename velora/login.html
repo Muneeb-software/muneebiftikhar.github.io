@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+
+<html data-theme="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Discover VELORA's premium collection of footwear, handbags and fashion accessories." name="description"/>
+<meta content="#121212" name="theme-color"/>
+<title>Login | VELORA</title>
+
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/>
+
+
+
+
+
+<script src="./js/data.js?v=6" defer></script><script src="./js/app.js?v=6" defer></script><link href="./css/style.css" rel="stylesheet"/></head>
+<body class="portal-page">
+
+<a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+<div class="page-loader" hidden="" id="pageLoader">
+<div class="loader-content">
+<h1>VELORA</h1>
+<div class="loader-line"></div>
+<p>Elegance in Every Step</p>
+</div>
+</div>
+
+<div class="announcement-bar">
+<div class="announcement-left">
+<i class="fa-solid fa-truck-fast"></i>
+<span>Complimentary delivery on qualifying orders</span>
+</div>
+<div class="announcement-center">
+            Discover the Signature Collection
+        </div>
+<div class="announcement-right">
+<label class="visually-hidden" for="currencySelect">
+                Shopping region
+            </label>
+<select class="currency-select" id="currencySelect">
+<option value="PKR">Pakistan — PKR</option>
+<option value="GBP">United Kingdom — GBP</option>
+</select>
+</div>
+</div>
+
+<header class="main-header" id="mainHeader">
+<div class="header-container">
+<div class="header-left">
+<button aria-controls="mobileMenu" aria-expanded="false" aria-label="Open navigation" class="icon-button mobile-menu-button" id="mobileMenuButton" type="button">
+<i class="fa-solid fa-bars"></i>
+</button>
+<button aria-label="Search products" class="icon-button" id="searchButton" type="button">
+<i class="fa-solid fa-magnifying-glass"></i>
+</button>
+<span class="header-search-text">
+                    Find your style
+                </span>
+</div>
+
+<a class="brand-logo" href="./index.html">
+<span class="brand-symbol">V</span>
+<span class="brand-name">VELORA</span>
+<span class="brand-tagline">
+                    Elegance in Every Step
+                </span>
+</a>
+
+<div class="header-right">
+<button aria-label="Switch colour theme" class="icon-button theme-toggle" id="themeToggle" type="button">
+<i class="fa-regular fa-moon" id="themeIcon"></i>
+</button>
+<a aria-label="My account" class="icon-button" href="./login.html" id="accountButton">
+<i class="fa-regular fa-user"></i>
+</a>
+<a aria-label="Wishlist" class="icon-button count-button" href="./wishlist.html">
+<i class="fa-regular fa-heart"></i>
+<span class="item-count" id="wishlistCount">0</span>
+</a>
+<a aria-label="Shopping cart" class="icon-button count-button" href="./cart.html">
+<i class="fa-solid fa-bag-shopping"></i>
+<span class="item-count" id="cartCount">0</span>
+</a>
+</div>
+</div>
+
+<nav aria-label="Main navigation" class="main-navigation">
+<a aria-current="page" class="nav-link active" href="./index.html">
+                Home
+            </a>
+<a class="nav-link" href="./shop.html">
+                Shop All
+            </a>
+
+<div class="nav-dropdown">
+<a class="nav-link" href="./shoes.html">
+                    Shoes
+                    <i class="fa-solid fa-chevron-down"></i>
+</a>
+<div class="dropdown-menu">
+<a href="./shoes.html">All Footwear</a>
+<a href="./shoes.html?category=heels">Heels</a>
+<a href="./shoes.html?category=flats">Flats</a>
+<a href="./shoes.html?category=sandals">Sandals</a>
+<a href="./shoes.html?category=sneakers">Sneakers</a>
+<a href="./shoes.html?category=boots">Boots</a>
+<a href="./shoes.html?category=bridal">Bridal Collection</a>
+</div>
+</div>
+
+<div class="nav-dropdown">
+<a class="nav-link" href="./handbags.html">
+                    Handbags
+                    <i class="fa-solid fa-chevron-down"></i>
+</a>
+<div class="dropdown-menu">
+<a href="./handbags.html">All Handbags</a>
+<a href="./handbags.html?category=tote">Tote Bags</a>
+<a href="./handbags.html?category=clutch">Clutches</a>
+<a href="./handbags.html?category=shoulder">Shoulder Bags</a>
+<a href="./handbags.html?category=crossbody">Crossbody Bags</a>
+<a href="./handbags.html?category=backpack">Backpacks</a>
+</div>
+</div>
+
+<div class="nav-dropdown">
+<a class="nav-link" href="./accessories.html">
+                    Accessories
+                    <i class="fa-solid fa-chevron-down"></i>
+</a>
+<div class="dropdown-menu">
+<a href="./accessories.html">All Accessories</a>
+<a href="./accessories.html?category=wallets">Wallets</a>
+<a href="./accessories.html?category=belts">Belts</a>
+<a href="./accessories.html?category=sunglasses">
+                        Sunglasses
+                    </a>
+<a href="./accessories.html?category=scarves">Scarves</a>
+<a href="./accessories.html?category=jewellery">Jewellery</a>
+<a href="./accessories.html?category=perfumes">Perfumes</a>
+<a href="./accessories.html?category=shoe-care">Shoe Care</a>
+</div>
+</div>
+<a class="nav-link" href="./new-arrivals.html">
+                New Arrivals
+            </a>
+<a class="nav-link sale-link" href="./sale.html">
+                Sale
+            </a>
+<a class="nav-link" href="./about.html">
+                Our Story
+            </a>
+</nav>
+</header>
+
+<aside class="mobile-menu" hidden="" id="mobileMenu">
+<div class="mobile-menu-header">
+<h2>VELORA</h2>
+<button aria-label="Close navigation" class="icon-button" id="closeMobileMenu" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<nav aria-label="Mobile navigation">
+<a href="./index.html">Home</a>
+<a href="./shop.html">Shop All</a>
+<a href="./shoes.html">Shoes</a>
+<a href="./handbags.html">Handbags</a>
+<a href="./accessories.html">Accessories</a>
+<a href="./new-arrivals.html">New Arrivals</a>
+<a href="./sale.html">Sale &amp; Offers</a>
+<a href="./wishlist.html">Wishlist</a>
+<a href="./orders.html">My Orders</a>
+<a href="./orders.html#tracking">Track Order</a>
+<a href="./login.html">My Account</a>
+<a href="./about.html">About &amp; Contact</a>
+</nav>
+</aside>
+
+<dialog class="search-overlay" id="searchOverlay">
+<div class="search-overlay-content">
+<button aria-label="Close search" class="icon-button close-search" id="closeSearch" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+<span class="section-label">DISCOVER VELORA</span>
+<h2>What are you looking for?</h2>
+<form action="shop.html" class="search-form" method="get">
+<label class="visually-hidden" for="searchInput">
+                    Search products
+                </label>
+<input id="searchInput" maxlength="100" name="q" placeholder="Search shoes, handbags, accessories..." required="" type="search"/>
+<button aria-label="Submit search" type="submit">
+<i class="fa-solid fa-arrow-right"></i>
+</button>
+</form>
+<div class="popular-searches">
+<p>Popular searches</p>
+<a href="./shop.html?q=heels">Heels</a>
+<a href="./shop.html?q=leather%20bags">Leather Bags</a>
+<a href="./shop.html?q=sneakers">Sneakers</a>
+<a href="./shop.html?q=sunglasses">Sunglasses</a>
+</div>
+</div>
+</dialog>
+
+<main class="workspace" id="main-content"><p>Opening VELORA…</p></main><footer class="main-footer">
+<div class="footer-container">
+
+<div class="footer-column footer-brand">
+<a class="footer-logo" href="./index.html">
+                    VELORA
+                </a>
+<span class="footer-tagline">
+                    Elegance in Every Step
+                </span>
+<p>
+                    A contemporary fashion destination bringing together
+                    timeless footwear, sophisticated handbags and
+                    distinctive accessories.
+                </p>
+<span class="footer-region">
+<i class="fa-solid fa-globe"></i>
+                    Pakistan &amp; United Kingdom
+                </span>
+</div>
+
+<div class="footer-column">
+<h3>Discover</h3>
+<a href="./shop.html">Shop All</a>
+<a href="./shoes.html">Footwear</a>
+<a href="./handbags.html">Handbags</a>
+<a href="./accessories.html">Accessories</a>
+<a href="./new-arrivals.html">New Arrivals</a>
+<a href="./sale.html">Sale &amp; Offers</a>
+</div>
+
+<div class="footer-column">
+<h3>Customer Care</h3>
+<a href="./about.html#contact">Contact Us</a>
+<a href="./orders.html#tracking">Track Order</a>
+<a href="./orders.html#returns">Returns &amp; Refunds</a>
+<a href="./about.html#delivery">Delivery Information</a>
+<a href="./shoes.html#size-guide">Size Guide</a>
+<a href="./about.html#faq">FAQs</a>
+</div>
+
+<div class="footer-column">
+<h3>My Account</h3>
+<a href="./login.html">My Account</a>
+<a href="./register.html">Create Account</a>
+<a href="./profile.html">My Profile</a>
+<a href="./orders.html">Order History</a>
+<a href="./wishlist.html">My Wishlist</a>
+<a href="./profile.html#addresses">Saved Addresses</a>
+</div>
+
+<div class="footer-column">
+<h3>Information</h3>
+<a href="./about.html">Our Story</a>
+<a href="./about.html#privacy">Privacy Policy</a>
+<a href="./about.html#terms">Terms &amp; Conditions</a>
+<a href="./about.html#payment">Payment Information</a>
+<a class="staff-portal-link" href="./dashboard.html">
+<i class="fa-solid fa-lock"></i>
+                    Staff Portal
+
+                </a>
+</div>
+</div>
+
+<div class="footer-payment-section">
+<div class="footer-payment-text">
+<i class="fa-solid fa-shield-halved"></i>
+                Payment Options
+
+            </div>
+<div class="payment-icons">
+<i class="fa-brands fa-cc-visa" title="Visa"></i>
+<i class="fa-brands fa-cc-mastercard" title="Mastercard"></i>
+<span class="payment-method">
+<i class="fa-solid fa-money-bill-wave"></i>
+                    COD — Pakistan
+                </span>
+<span class="payment-method">
+<i class="fa-solid fa-building-columns"></i>
+                    Bank Transfer — Pakistan
+                </span>
+</div>
+</div>
+
+<div class="footer-bottom">
+<p>
+                © <span id="currentYear">2026</span>
+                VELORA. All Rights Reserved.
+            </p>
+<span>
+                Designed with purpose. Inspired by elegance.
+            </span>
+<div class="footer-currency" id="footerCurrency">
+                Pakistan | PKR
+            </div>
+</div>
+</footer>
+
+<div aria-live="polite" class="toast-notification" hidden="" id="toastNotification" role="status">
+<div class="toast-icon">
+<i class="fa-solid fa-circle-info"></i>
+</div>
+<div class="toast-content">
+<strong id="toastTitle">VELORA</strong>
+<p id="toastMessage"></p>
+</div>
+<button aria-label="Dismiss notification" class="icon-button" id="closeToast" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+
+<button aria-label="Back to top" class="back-to-top" hidden="" id="backToTop" type="button">
+<i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<div class="offline-banner" hidden="" id="offlineBanner" role="status">
+<i class="fa-solid fa-wifi"></i>
+<span>
+            Your connection is unavailable.
+            Live prices, stock and checkout require an internet connection.
+        </span>
+</div>
+
+<noscript>
+<div class="noscript-message">
+
+            JavaScript is required for currency conversion, live stock,
+            shopping cart and other interactive VELORA features.
+
+        </div>
+</noscript>
+</body>
+</html>

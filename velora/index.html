@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+
+<html data-theme="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Discover VELORA's premium collection of footwear, handbags and fashion accessories." name="description"/>
+<meta content="#121212" name="theme-color"/>
+<title>VELORA | Elegance in Every Step</title>
+
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/>
+
+
+
+
+
+<script src="./js/data.js?v=6" defer></script><script src="./js/app.js?v=6" defer></script><link href="./css/style.css" rel="stylesheet"/></head>
+<body class="home-page">
+
+<a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+<div class="page-loader" hidden="" id="pageLoader">
+<div class="loader-content">
+<h1>VELORA</h1>
+<div class="loader-line"></div>
+<p>Elegance in Every Step</p>
+</div>
+</div>
+
+<div class="announcement-bar">
+<div class="announcement-left">
+<i class="fa-solid fa-truck-fast"></i>
+<span>Complimentary delivery on qualifying orders</span>
+</div>
+<div class="announcement-center">
+            Discover the Signature Collection
+        </div>
+<div class="announcement-right">
+<label class="visually-hidden" for="currencySelect">
+                Shopping region
+            </label>
+<select class="currency-select" id="currencySelect">
+<option value="PKR">Pakistan — PKR</option>
+<option value="GBP">United Kingdom — GBP</option>
+</select>
+</div>
+</div>
+
+<header class="main-header" id="mainHeader">
+<div class="header-container">
+<div class="header-left">
+<button aria-controls="mobileMenu" aria-expanded="false" aria-label="Open navigation" class="icon-button mobile-menu-button" id="mobileMenuButton" type="button">
+<i class="fa-solid fa-bars"></i>
+</button>
+<button aria-label="Search products" class="icon-button" id="searchButton" type="button">
+<i class="fa-solid fa-magnifying-glass"></i>
+</button>
+<span class="header-search-text">
+                    Find your style
+                </span>
+</div>
+
+<a class="brand-logo" href="./index.html">
+<span class="brand-symbol">V</span>
+<span class="brand-name">VELORA</span>
+<span class="brand-tagline">
+                    Elegance in Every Step
+                </span>
+</a>
+
+<div class="header-right">
+<button aria-label="Switch colour theme" class="icon-button theme-toggle" id="themeToggle" type="button">
+<i class="fa-regular fa-moon" id="themeIcon"></i>
+</button>
+<a aria-label="My account" class="icon-button" href="./login.html" id="accountButton">
+<i class="fa-regular fa-user"></i>
+</a>
+<a aria-label="Wishlist" class="icon-button count-button" href="./wishlist.html">
+<i class="fa-regular fa-heart"></i>
+<span class="item-count" id="wishlistCount">0</span>
+</a>
+<a aria-label="Shopping cart" class="icon-button count-button" href="./cart.html">
+<i class="fa-solid fa-bag-shopping"></i>
+<span class="item-count" id="cartCount">0</span>
+</a>
+</div>
+</div>
+
+<nav aria-label="Main navigation" class="main-navigation">
+<a aria-current="page" class="nav-link active" href="./index.html">
+                Home
+            </a>
+<a class="nav-link" href="./shop.html">
+                Shop All
+            </a>
+
+<div class="nav-dropdown">
+<a class="nav-link" href="./shoes.html">
+                    Shoes
+                    <i class="fa-solid fa-chevron-down"></i>
+</a>
+<div class="dropdown-menu">
+<a href="./shoes.html">All Footwear</a>
+<a href="./shoes.html?category=heels">Heels</a>
+<a href="./shoes.html?category=flats">Flats</a>
+<a href="./shoes.html?category=sandals">Sandals</a>
+<a href="./shoes.html?category=sneakers">Sneakers</a>
+<a href="./shoes.html?category=boots">Boots</a>
+<a href="./shoes.html?category=bridal">Bridal Collection</a>
+</div>
+</div>
+
+<div class="nav-dropdown">
+<a class="nav-link" href="./handbags.html">
+                    Handbags
+                    <i class="fa-solid fa-chevron-down"></i>
+</a>
+<div class="dropdown-menu">
+<a href="./handbags.html">All Handbags</a>
+<a href="./handbags.html?category=tote">Tote Bags</a>
+<a href="./handbags.html?category=clutch">Clutches</a>
+<a href="./handbags.html?category=shoulder">Shoulder Bags</a>
+<a href="./handbags.html?category=crossbody">Crossbody Bags</a>
+<a href="./handbags.html?category=backpack">Backpacks</a>
+</div>
+</div>
+
+<div class="nav-dropdown">
+<a class="nav-link" href="./accessories.html">
+                    Accessories
+                    <i class="fa-solid fa-chevron-down"></i>
+</a>
+<div class="dropdown-menu">
+<a href="./accessories.html">All Accessories</a>
+<a href="./accessories.html?category=wallets">Wallets</a>
+<a href="./accessories.html?category=belts">Belts</a>
+<a href="./accessories.html?category=sunglasses">
+                        Sunglasses
+                    </a>
+<a href="./accessories.html?category=scarves">Scarves</a>
+<a href="./accessories.html?category=jewellery">Jewellery</a>
+<a href="./accessories.html?category=perfumes">Perfumes</a>
+<a href="./accessories.html?category=shoe-care">Shoe Care</a>
+</div>
+</div>
+<a class="nav-link" href="./new-arrivals.html">
+                New Arrivals
+            </a>
+<a class="nav-link sale-link" href="./sale.html">
+                Sale
+            </a>
+<a class="nav-link" href="./about.html">
+                Our Story
+            </a>
+</nav>
+</header>
+
+<aside class="mobile-menu" hidden="" id="mobileMenu">
+<div class="mobile-menu-header">
+<h2>VELORA</h2>
+<button aria-label="Close navigation" class="icon-button" id="closeMobileMenu" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<nav aria-label="Mobile navigation">
+<a href="./index.html">Home</a>
+<a href="./shop.html">Shop All</a>
+<a href="./shoes.html">Shoes</a>
+<a href="./handbags.html">Handbags</a>
+<a href="./accessories.html">Accessories</a>
+<a href="./new-arrivals.html">New Arrivals</a>
+<a href="./sale.html">Sale &amp; Offers</a>
+<a href="./wishlist.html">Wishlist</a>
+<a href="./orders.html">My Orders</a>
+<a href="./orders.html#tracking">Track Order</a>
+<a href="./login.html">My Account</a>
+<a href="./about.html">About &amp; Contact</a>
+</nav>
+</aside>
+
+<dialog class="search-overlay" id="searchOverlay">
+<div class="search-overlay-content">
+<button aria-label="Close search" class="icon-button close-search" id="closeSearch" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+<span class="section-label">DISCOVER VELORA</span>
+<h2>What are you looking for?</h2>
+<form action="shop.html" class="search-form" method="get">
+<label class="visually-hidden" for="searchInput">
+                    Search products
+                </label>
+<input id="searchInput" maxlength="100" name="q" placeholder="Search shoes, handbags, accessories..." required="" type="search"/>
+<button aria-label="Submit search" type="submit">
+<i class="fa-solid fa-arrow-right"></i>
+</button>
+</form>
+<div class="popular-searches">
+<p>Popular searches</p>
+<a href="./shop.html?q=heels">Heels</a>
+<a href="./shop.html?q=leather%20bags">Leather Bags</a>
+<a href="./shop.html?q=sneakers">Sneakers</a>
+<a href="./shop.html?q=sunglasses">Sunglasses</a>
+</div>
+</div>
+</dialog>
+
+<main id="main-content">
+
+<section aria-label="Featured collections" class="hero-section" id="heroSection">
+
+<article class="hero-slide active" data-slide="0">
+<div class="hero-background">
+<img alt="Premium VELORA footwear displayed in a luxury fashion studio" fetchpriority="high" src="./assets/images/hero-footwear.webp"/>
+</div>
+<div class="hero-overlay"></div>
+<div class="hero-content">
+<span class="hero-eyebrow">
+                        THE SIGNATURE COLLECTION — 2026
+                    </span>
+<div class="hero-decoration"></div>
+<h1>
+                        Elegance in
+                        <br/>
+<em>Every Step.</em>
+</h1>
+<p>
+                        Discover timeless footwear, beautifully crafted
+                        handbags and refined accessories. Designed for
+                        every occasion and inspired by individuality.
+                    </p>
+<div class="hero-buttons">
+<a class="btn btn-primary" href="./shop.html">
+                            Explore Collection
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+</a>
+<a class="btn btn-outline" href="./new-arrivals.html">
+                            Discover What's New
+                        </a>
+</div>
+<div class="hero-caption">
+                        Thoughtfully Selected. Timelessly Designed.
+                    </div>
+</div>
+<div class="hero-side-label">
+                    VELORA / COLLECTION 01
+                </div>
+</article>
+
+<article class="hero-slide" data-slide="1" hidden="">
+<div class="hero-background">
+<img alt="Elegant leather handbags in a contemporary fashion studio" loading="lazy" src="./assets/images/hero-handbags.webp"/>
+</div>
+<div class="hero-overlay"></div>
+<div class="hero-content">
+<span class="hero-eyebrow">
+                        THE HANDBAG EDIT
+                    </span>
+<h2 class="hero-title">
+                        Carry Your
+                        <br/>
+<em>Signature.</em>
+</h2>
+<p>
+                        Discover sophisticated handbags that bring
+                        functionality and timeless design together.
+                    </p>
+<a class="btn btn-primary" href="./handbags.html">
+                        Explore Handbags
+                        <i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+</article>
+
+<article class="hero-slide" data-slide="2" hidden="">
+<div class="hero-background">
+<img alt="Luxury sunglasses, jewellery and fashion accessories" loading="lazy" src="./assets/images/hero-accessories.webp"/>
+</div>
+<div class="hero-overlay"></div>
+<div class="hero-content">
+<span class="hero-eyebrow">
+                        THE FINISHING TOUCH
+                    </span>
+<h2 class="hero-title">
+                        Details Make
+                        <br/>
+<em>the Difference.</em>
+</h2>
+<p>
+                        Complete your look with carefully selected
+                        accessories for every occasion.
+                    </p>
+<a class="btn btn-primary" href="./accessories.html">
+                        Explore Accessories
+                        <i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+</article>
+
+<div class="hero-controls">
+<button aria-label="Previous collection" class="slider-arrow" id="previousSlide" type="button">
+<i class="fa-solid fa-arrow-left"></i>
+</button>
+<div class="slider-indicators">
+<button aria-label="Show footwear collection" aria-pressed="true" class="slider-dot active" data-slide-target="0" type="button">
+</button>
+<button aria-label="Show handbag collection" aria-pressed="false" class="slider-dot" data-slide-target="1" type="button">
+</button>
+<button aria-label="Show accessories collection" aria-pressed="false" class="slider-dot" data-slide-target="2" type="button">
+</button>
+</div>
+<span class="slide-counter" id="slideCounter">
+                    01 / 03
+                </span>
+<button aria-label="Next collection" class="slider-arrow" id="nextSlide" type="button">
+<i class="fa-solid fa-arrow-right"></i>
+</button>
+</div>
+</section>
+
+<section aria-label="Shopping benefits" class="service-strip">
+<div class="service-item">
+<i class="fa-solid fa-truck-fast"></i>
+<div>
+<h3>Premium Delivery</h3>
+<p>Pakistan &amp; United Kingdom</p>
+</div>
+</div>
+<div class="service-item">
+<i class="fa-solid fa-shield-halved"></i>
+<div>
+<h3>Secure Checkout</h3>
+<p>Protected payment process</p>
+</div>
+</div>
+<div class="service-item">
+<i class="fa-solid fa-box-open"></i>
+<div>
+<h3>14-Day Returns</h3>
+<p>Subject to return conditions</p>
+</div>
+</div>
+<div class="service-item">
+<i class="fa-solid fa-location-dot"></i>
+<div>
+<h3>Order Tracking</h3>
+<p>Follow your delivery journey</p>
+</div>
+</div>
+</section>
+
+<section class="category-section section-spacing">
+<div class="section-heading">
+<span class="section-label">
+                    CURATED FOR EVERY OCCASION
+                </span>
+<h2>Discover Your Style</h2>
+<p>
+                    Three distinctive collections. Endless possibilities.
+                </p>
+</div>
+<div class="category-grid">
+
+<article class="category-card tilt-card">
+<a class="category-link" href="./shoes.html">
+<div class="category-image">
+<img alt="Premium women's heels and footwear collection" loading="lazy" src="./assets/images/category-shoes.webp"/>
+</div>
+<div class="category-overlay"></div>
+<div class="category-content">
+<span class="category-number">01</span>
+<span class="category-caption">
+                                THE FOOTWEAR EDIT
+                            </span>
+<h3>Footwear</h3>
+<p>
+                                From everyday essentials to statement heels.
+                            </p>
+<span class="category-action">
+                                Explore Collection
+                                <i class="fa-solid fa-arrow-right"></i>
+</span>
+</div>
+</a>
+</article>
+
+<article class="category-card tilt-card">
+<a class="category-link" href="./handbags.html">
+<div class="category-image">
+<img alt="Luxury leather handbag collection" loading="lazy" src="./assets/images/category-handbags.webp"/>
+</div>
+<div class="category-overlay"></div>
+<div class="category-content">
+<span class="category-number">02</span>
+<span class="category-caption">
+                                THE BAG COLLECTION
+                            </span>
+<h3>Handbags</h3>
+<p>
+                                Refined silhouettes and everyday versatility.
+                            </p>
+<span class="category-action">
+                                Explore Collection
+                                <i class="fa-solid fa-arrow-right"></i>
+</span>
+</div>
+</a>
+</article>
+
+<article class="category-card tilt-card">
+<a class="category-link" href="./accessories.html">
+<div class="category-image">
+<img alt="Elegant fashion accessories and jewellery" loading="lazy" src="./assets/images/category-accessories.webp"/>
+</div>
+<div class="category-overlay"></div>
+<div class="category-content">
+<span class="category-number">03</span>
+<span class="category-caption">
+                                THE FINAL DETAIL
+                            </span>
+<h3>Accessories</h3>
+<p>
+                                Small details with a distinctive presence.
+                            </p>
+<span class="category-action">
+                                Explore Collection
+                                <i class="fa-solid fa-arrow-right"></i>
+</span>
+</div>
+</a>
+</article>
+</div>
+</section>
+
+<section class="featured-section section-spacing" id="featuredProducts">
+<div class="section-heading">
+<span class="section-label">THE VELORA EDIT</span>
+<h2>Signature Favourites</h2>
+<p>
+                    Discover selected pieces from our latest collections.
+                </p>
+</div>
+
+<div aria-label="Filter featured products" class="product-filters">
+<button aria-pressed="true" class="filter-button active" data-filter="all" type="button">
+
+                    All Products
+
+                </button>
+<button aria-pressed="false" class="filter-button" data-filter="shoes" type="button">
+
+                    Footwear
+
+                </button>
+<button aria-pressed="false" class="filter-button" data-filter="handbags" type="button">
+
+                    Handbags
+
+                </button>
+<button aria-pressed="false" class="filter-button" data-filter="accessories" type="button">
+
+                    Accessories
+
+                </button>
+</div>
+
+<div class="product-grid" id="featuredProductGrid">
+
+<article class="product-card tilt-card" data-category="shoes" data-product-id="VL-001">
+<div class="product-image-wrapper">
+<span class="product-badge">NEW</span>
+<a href="./product.html?id=VL-001">
+<img alt="Aurelia black pointed-toe heels" class="product-image" loading="lazy" src="./assets/images/product-01.webp"/>
+</a>
+<button aria-label="Save Aurelia Heels to wishlist" aria-pressed="false" class="wishlist-button" data-product-id="VL-001" type="button">
+<i class="fa-regular fa-heart"></i>
+</button>
+<a class="quick-view-button" href="./product.html?id=VL-001">
+
+                            View Product
+
+                        </a>
+</div>
+<div class="product-information">
+<span class="product-category">
+                            SIGNATURE FOOTWEAR
+                        </span>
+<a href="./product.html?id=VL-001">
+<h3>Aurelia Heels</h3>
+</a>
+<p class="product-description">
+                            Classic pointed-toe elegance
+                        </p>
+<div class="product-price">
+<span class="currency-price" data-price="8500">
+                                Rs 8,500.00
+                            </span>
+</div>
+<span class="stock-status" data-stock-product="VL-001">
+
+                            Check variant availability
+
+                        </span>
+<a class="product-action" href="./product.html?id=VL-001">
+
+                            Select Options
+                            <i class="fa-solid fa-plus"></i>
+</a>
+</div>
+</article>
+
+<article class="product-card tilt-card" data-category="handbags" data-product-id="VL-002">
+<div class="product-image-wrapper">
+<span class="product-badge">SIGNATURE</span>
+<a href="./product.html?id=VL-002">
+<img alt="Sienna structured brown leather tote handbag" class="product-image" loading="lazy" src="./assets/images/product-02.webp"/>
+</a>
+<button aria-label="Save Sienna Leather Tote to wishlist" aria-pressed="false" class="wishlist-button" data-product-id="VL-002" type="button">
+<i class="fa-regular fa-heart"></i>
+</button>
+<a class="quick-view-button" href="./product.html?id=VL-002">
+
+                            View Product
+
+                        </a>
+</div>
+<div class="product-information">
+<span class="product-category">
+                            PREMIUM HANDBAGS
+                        </span>
+<a href="./product.html?id=VL-002">
+<h3>Sienna Leather Tote</h3>
+</a>
+<p class="product-description">
+                            Structured everyday sophistication
+                        </p>
+<div class="product-price">
+<span class="currency-price" data-price="12000">
+                                Rs 12,000.00
+                            </span>
+</div>
+<span class="stock-status" data-stock-product="VL-002">
+
+                            Check variant availability
+
+                        </span>
+<a class="product-action" href="./product.html?id=VL-002">
+
+                            Select Options
+                            <i class="fa-solid fa-plus"></i>
+</a>
+</div>
+</article>
+
+<article class="product-card tilt-card" data-category="shoes" data-product-id="VL-003">
+<div class="product-image-wrapper">
+<span class="product-badge sale-badge">SALE</span>
+<a href="./product.html?id=VL-003">
+<img alt="Celeste ivory premium fashion sneakers" class="product-image" loading="lazy" src="./assets/images/product-03.webp"/>
+</a>
+<button aria-label="Save Celeste Sneakers to wishlist" aria-pressed="false" class="wishlist-button" data-product-id="VL-003" type="button">
+<i class="fa-regular fa-heart"></i>
+</button>
+<a class="quick-view-button" href="./product.html?id=VL-003">
+
+                            View Product
+
+                        </a>
+</div>
+<div class="product-information">
+<span class="product-category">MODERN FOOTWEAR</span>
+<a href="./product.html?id=VL-003">
+<h3>Celeste Sneakers</h3>
+</a>
+<p class="product-description">
+                            Effortless everyday comfort
+                        </p>
+<div class="product-price">
+<span class="currency-price sale-price" data-price="6800">
+
+                                Rs 6,800.00
+
+                            </span>
+<del class="currency-price original-price" data-price="8500">
+
+                                Rs 8,500.00
+
+                            </del>
+</div>
+<span class="stock-status" data-stock-product="VL-003">
+
+                            Check variant availability
+
+                        </span>
+<a class="product-action" href="./product.html?id=VL-003">
+
+                            Select Options
+                            <i class="fa-solid fa-plus"></i>
+</a>
+</div>
+</article>
+
+<article class="product-card tilt-card" data-category="accessories" data-product-id="VL-004">
+<div class="product-image-wrapper">
+<a href="./product.html?id=VL-004">
+<img alt="Noir elegant black fashion sunglasses" class="product-image" loading="lazy" src="./assets/images/product-04.webp"/>
+</a>
+<button aria-label="Save Noir Sunglasses to wishlist" aria-pressed="false" class="wishlist-button" data-product-id="VL-004" type="button">
+<i class="fa-regular fa-heart"></i>
+</button>
+<a class="quick-view-button" href="./product.html?id=VL-004">
+
+                            View Product
+
+                        </a>
+</div>
+<div class="product-information">
+<span class="product-category">
+                            LUXURY ACCESSORIES
+                        </span>
+<a href="./product.html?id=VL-004">
+<h3>Noir Sunglasses</h3>
+</a>
+<p class="product-description">
+                            A timeless finishing touch
+                        </p>
+<div class="product-price">
+<span class="currency-price" data-price="3200">
+                                Rs 3,200.00
+                            </span>
+</div>
+<span class="stock-status" data-stock-product="VL-004">
+
+                            Check variant availability
+
+                        </span>
+<a class="product-action" href="./product.html?id=VL-004">
+
+                            Select Options
+                            <i class="fa-solid fa-plus"></i>
+</a>
+</div>
+</article>
+
+<article class="product-card tilt-card" data-category="shoes" data-product-id="VL-005">
+<div class="product-image-wrapper">
+<span class="product-badge">NEW</span>
+<a href="./product.html?id=VL-005">
+<img alt="Serena champagne gold evening sandals" class="product-image" loading="lazy" src="./assets/images/product-05.webp"/>
+</a>
+<button aria-label="Save Serena Sandals to wishlist" aria-pressed="false" class="wishlist-button" data-product-id="VL-005" type="button">
+<i class="fa-regular fa-heart"></i>
+</button>
+<a class="quick-view-button" href="./product.html?id=VL-005">
+
+                            View Product
+
+                        </a>
+</div>
+<div class="product-information">
+<span class="product-category">EVENING FOOTWEAR</span>
+<a href="./product.html?id=VL-005">
+<h3>Serena Sandals</h3>
+</a>
+<p class="product-description">
+                            Refined evening sophistication
+                        </p>
+<div class="product-price">
+<span class="currency-price" data-price="7500">
+                                Rs 7,500.00
+                            </span>
+</div>
+<span class="stock-status" data-stock-product="VL-005">
+
+                            Check variant availability
+
+                        </span>
+<a class="product-action" href="./product.html?id=VL-005">
+
+                            Select Options
+                            <i class="fa-solid fa-plus"></i>
+</a>
+</div>
+</article>
+
+<article class="product-card tilt-card" data-category="handbags" data-product-id="VL-006">
+<div class="product-image-wrapper">
+<a href="./product.html?id=VL-006">
+<img alt="Luna elegant evening clutch handbag" class="product-image" loading="lazy" src="./assets/images/product-06.webp"/>
+</a>
+<button aria-label="Save Luna Evening Clutch to wishlist" aria-pressed="false" class="wishlist-button" data-product-id="VL-006" type="button">
+<i class="fa-regular fa-heart"></i>
+</button>
+<a class="quick-view-button" href="./product.html?id=VL-006">
+
+                            View Product
+
+                        </a>
+</div>
+<div class="product-information">
+<span class="product-category">
+                            EVENING HANDBAGS
+                        </span>
+<a href="./product.html?id=VL-006">
+<h3>Luna Evening Clutch</h3>
+</a>
+<p class="product-description">
+                            Contemporary evening elegance
+                        </p>
+<div class="product-price">
+<span class="currency-price" data-price="9000">
+                                Rs 9,000.00
+                            </span>
+</div>
+<span class="stock-status" data-stock-product="VL-006">
+
+                            Check variant availability
+
+                        </span>
+<a class="product-action" href="./product.html?id=VL-006">
+
+                            Select Options
+                            <i class="fa-solid fa-plus"></i>
+</a>
+</div>
+</article>
+
+<article class="product-card tilt-card" data-category="accessories" data-product-id="VL-007">
+<div class="product-image-wrapper">
+<span class="product-badge sale-badge">SALE</span>
+<a href="./product.html?id=VL-007">
+<img alt="Printed premium silk-style fashion scarf" class="product-image" loading="lazy" src="./assets/images/product-07.webp"/>
+</a>
+<button aria-label="Save Florence Scarf to wishlist" aria-pressed="false" class="wishlist-button" data-product-id="VL-007" type="button">
+<i class="fa-regular fa-heart"></i>
+</button>
+<a class="quick-view-button" href="./product.html?id=VL-007">
+
+                            View Product
+
+                        </a>
+</div>
+<div class="product-information">
+<span class="product-category">
+                            SIGNATURE ACCESSORIES
+                        </span>
+<a href="./product.html?id=VL-007">
+<h3>Florence Scarf</h3>
+</a>
+<p class="product-description">
+                            Elegant patterns and delicate textures
+                        </p>
+<div class="product-price">
+<span class="currency-price sale-price" data-price="1200">
+
+                                Rs 1,200.00
+
+                            </span>
+<del class="currency-price original-price" data-price="2000">
+
+                                Rs 2,000.00
+
+                            </del>
+</div>
+<span class="stock-status" data-stock-product="VL-007">
+
+                            Check variant availability
+
+                        </span>
+<a class="product-action" href="./product.html?id=VL-007">
+
+                            Select Options
+                            <i class="fa-solid fa-plus"></i>
+</a>
+</div>
+</article>
+
+<article class="product-card tilt-card" data-category="shoes" data-product-id="VL-008">
+<div class="product-image-wrapper">
+<a href="./product.html?id=VL-008">
+<img alt="Vivienne premium black leather ankle boots" class="product-image" loading="lazy" src="./assets/images/product-08.webp"/>
+</a>
+<button aria-label="Save Vivienne Boots to wishlist" aria-pressed="false" class="wishlist-button" data-product-id="VL-008" type="button">
+<i class="fa-regular fa-heart"></i>
+</button>
+<a class="quick-view-button" href="./product.html?id=VL-008">
+
+                            View Product
+
+                        </a>
+</div>
+<div class="product-information">
+<span class="product-category">PREMIUM FOOTWEAR</span>
+<a href="./product.html?id=VL-008">
+<h3>Vivienne Boots</h3>
+</a>
+<p class="product-description">
+                            Modern leather ankle boots
+                        </p>
+<div class="product-price">
+<span class="currency-price" data-price="15000">
+                                Rs 15,000.00
+                            </span>
+</div>
+<span class="stock-status" data-stock-product="VL-008">
+
+                            Check variant availability
+
+                        </span>
+<a class="product-action" href="./product.html?id=VL-008">
+
+                            Select Options
+                            <i class="fa-solid fa-plus"></i>
+</a>
+</div>
+</article>
+</div>
+<div class="section-bottom">
+<a class="btn btn-dark" href="./shop.html">
+                    View Entire Collection
+                    <i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+</section>
+
+<section class="editorial-section">
+<div class="editorial-image">
+<img alt="VELORA premium footwear and handbag editorial collection" loading="lazy" src="./assets/images/editorial-collection.webp"/>
+<span class="editorial-image-label">
+                    VELORA — THE SIGNATURE EDIT
+                </span>
+</div>
+<div class="editorial-content">
+<span class="section-label">BEYOND THE ORDINARY</span>
+<span class="editorial-decoration">V.</span>
+<h2>
+                    Timeless Style.
+                    <br/>
+<em>Modern Spirit.</em>
+</h2>
+<p>
+                    At VELORA, we believe personal style is about
+                    individuality. Our collections bring together
+                    sophisticated design, everyday functionality and
+                    carefully selected details.
+                </p>
+<p>
+                    From statement footwear to elegant handbags,
+                    discover pieces that complement every occasion.
+                </p>
+<a class="btn btn-dark" href="./about.html">
+
+                    Discover Our Story
+                    <i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+</section>
+
+<section class="bundle-section section-spacing">
+<div class="bundle-container">
+<div class="bundle-content">
+<span class="section-label">BETTER TOGETHER</span>
+<h2>
+                        The Perfect
+                        <em>Pairing.</em>
+</h2>
+<p>
+                        Pair qualifying full-price footwear with a
+                        full-price handbag and enjoy 10% off the
+                        cheapest qualifying handbag.
+                    </p>
+<span class="offer-terms">
+                        One qualifying bundle per order.
+                        Sale items are excluded.
+                    </span>
+<a class="btn btn-primary" href="./shop.html">
+
+                        Create Your Combination
+                        <i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+<div class="bundle-image tilt-card">
+<img alt="Coordinated premium heels and leather handbag" loading="lazy" src="./assets/images/bundle-collection.webp"/>
+<div class="bundle-discount">
+<span>10%</span>
+<small>BUNDLE SAVING</small>
+</div>
+</div>
+</div>
+</section>
+
+<section class="loyalty-section section-spacing">
+<div class="section-heading">
+<span class="section-label">THE VELORA PRIVILEGE</span>
+<h2>Style Has Its Rewards</h2>
+<p>
+                    Unlock exclusive savings through your qualifying
+                    purchases over the previous 12 months.
+                </p>
+</div>
+<div class="loyalty-grid">
+
+<article class="loyalty-card bronze-card">
+<i class="fa-solid fa-medal"></i>
+<span class="membership-label">MEMBERSHIP 01</span>
+<h3>Bronze</h3>
+<div class="loyalty-percentage">0%</div>
+<p>Loyalty discount</p>
+<div class="loyalty-divider"></div>
+<span>Qualifying spend below Rs 50,000</span>
+<a class="loyalty-link" href="./register.html">
+                        Join VELORA
+                        <i class="fa-solid fa-arrow-right"></i>
+</a>
+</article>
+
+<article class="loyalty-card silver-card">
+<i class="fa-solid fa-gem"></i>
+<span class="membership-label">MEMBERSHIP 02</span>
+<h3>Silver</h3>
+<div class="loyalty-percentage">5%</div>
+<p>Loyalty discount</p>
+<div class="loyalty-divider"></div>
+<span>
+                        Qualifying spend from Rs 50,000
+                        to below Rs 150,000
+                    </span>
+<a class="loyalty-link" href="./profile.html">
+
+                        View Membership
+                        <i class="fa-solid fa-arrow-right"></i>
+</a>
+</article>
+
+<article class="loyalty-card gold-card">
+<i class="fa-solid fa-crown"></i>
+<span class="membership-label">MEMBERSHIP 03</span>
+<h3>Gold</h3>
+<div class="loyalty-percentage">10%</div>
+<p>Loyalty discount</p>
+<div class="loyalty-divider"></div>
+<span>Qualifying spend of Rs 150,000 or above</span>
+<a class="loyalty-link" href="./profile.html">
+
+                        View Membership
+                        <i class="fa-solid fa-arrow-right"></i>
+</a>
+</article>
+</div>
+<p class="loyalty-terms">
+                Membership is based on completed, non-returned orders.
+                Loyalty discounts apply to eligible full-price goods.
+                Combined discount limits apply.
+            </p>
+</section>
+
+<section class="new-collection-section">
+<div class="new-collection-image">
+<img alt="VELORA contemporary premium fashion collection" loading="lazy" src="./assets/images/new-collection.webp"/>
+</div>
+<div class="new-collection-overlay"></div>
+<div class="new-collection-content">
+<span class="section-label">A NEW PERSPECTIVE</span>
+<h2>
+                    The Next Chapter
+                    <br/>
+<em>of Elegance.</em>
+</h2>
+<p>
+                    Explore our newest footwear, handbags and accessories.
+                </p>
+<a class="btn btn-primary" href="./new-arrivals.html">
+
+                    Shop New Arrivals
+                    <i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+</section>
+
+<section class="tracking-section section-spacing">
+<div class="tracking-container">
+<div class="tracking-icon">
+<i class="fa-solid fa-box"></i>
+</div>
+<div class="tracking-content">
+<span class="section-label">
+                        YOUR ORDER, YOUR JOURNEY
+                    </span>
+<h2>Follow Every Step</h2>
+<p>
+                        Stay informed from order confirmation
+                        to delivery through your VELORA account.
+                    </p>
+</div>
+<a class="btn btn-dark" href="./orders.html#tracking">
+
+                    Track Your Order
+                    <i class="fa-solid fa-location-arrow"></i>
+</a>
+</div>
+</section>
+
+<section class="newsletter-section">
+<div class="newsletter-content">
+<span class="section-label">
+                    YOUR INVITATION TO VELORA
+                </span>
+<h2>Stay Beautifully Connected.</h2>
+<p>
+                    Receive collection updates, exclusive offers
+                    and the latest news from VELORA.
+                </p>
+<form action="/api/newsletter" class="newsletter-form" id="newsletterForm" method="post">
+<label class="visually-hidden" for="newsletterEmail">
+                        Email address
+                    </label>
+<div class="newsletter-input-group">
+<input autocomplete="email" id="newsletterEmail" maxlength="254" name="email" placeholder="Enter your email address" required="" type="email"/>
+<button type="submit">
+
+                            Subscribe
+                            <i class="fa-solid fa-arrow-right"></i>
+</button>
+</div>
+<label class="newsletter-consent">
+<input name="consent" required="" type="checkbox" value="yes"/>
+
+                        I agree to receive promotional emails from VELORA.
+
+                    </label>
+</form>
+<p class="newsletter-message" id="newsletterMessage" role="status">
+</p>
+</div>
+</section>
+</main>
+
+<footer class="main-footer">
+<div class="footer-container">
+
+<div class="footer-column footer-brand">
+<a class="footer-logo" href="./index.html">
+                    VELORA
+                </a>
+<span class="footer-tagline">
+                    Elegance in Every Step
+                </span>
+<p>
+                    A contemporary fashion destination bringing together
+                    timeless footwear, sophisticated handbags and
+                    distinctive accessories.
+                </p>
+<span class="footer-region">
+<i class="fa-solid fa-globe"></i>
+                    Pakistan &amp; United Kingdom
+                </span>
+</div>
+
+<div class="footer-column">
+<h3>Discover</h3>
+<a href="./shop.html">Shop All</a>
+<a href="./shoes.html">Footwear</a>
+<a href="./handbags.html">Handbags</a>
+<a href="./accessories.html">Accessories</a>
+<a href="./new-arrivals.html">New Arrivals</a>
+<a href="./sale.html">Sale &amp; Offers</a>
+</div>
+
+<div class="footer-column">
+<h3>Customer Care</h3>
+<a href="./about.html#contact">Contact Us</a>
+<a href="./orders.html#tracking">Track Order</a>
+<a href="./orders.html#returns">Returns &amp; Refunds</a>
+<a href="./about.html#delivery">Delivery Information</a>
+<a href="./shoes.html#size-guide">Size Guide</a>
+<a href="./about.html#faq">FAQs</a>
+</div>
+
+<div class="footer-column">
+<h3>My Account</h3>
+<a href="./login.html">My Account</a>
+<a href="./register.html">Create Account</a>
+<a href="./profile.html">My Profile</a>
+<a href="./orders.html">Order History</a>
+<a href="./wishlist.html">My Wishlist</a>
+<a href="./profile.html#addresses">Saved Addresses</a>
+</div>
+
+<div class="footer-column">
+<h3>Information</h3>
+<a href="./about.html">Our Story</a>
+<a href="./about.html#privacy">Privacy Policy</a>
+<a href="./about.html#terms">Terms &amp; Conditions</a>
+<a href="./about.html#payment">Payment Information</a>
+<a class="staff-portal-link" href="./dashboard.html">
+<i class="fa-solid fa-lock"></i>
+                    Staff Portal
+
+                </a>
+</div>
+</div>
+
+<div class="footer-payment-section">
+<div class="footer-payment-text">
+<i class="fa-solid fa-shield-halved"></i>
+                Payment Options
+
+            </div>
+<div class="payment-icons">
+<i class="fa-brands fa-cc-visa" title="Visa"></i>
+<i class="fa-brands fa-cc-mastercard" title="Mastercard"></i>
+<span class="payment-method">
+<i class="fa-solid fa-money-bill-wave"></i>
+                    COD — Pakistan
+                </span>
+<span class="payment-method">
+<i class="fa-solid fa-building-columns"></i>
+                    Bank Transfer — Pakistan
+                </span>
+</div>
+</div>
+
+<div class="footer-bottom">
+<p>
+                © <span id="currentYear">2026</span>
+                VELORA. All Rights Reserved.
+            </p>
+<span>
+                Designed with purpose. Inspired by elegance.
+            </span>
+<div class="footer-currency" id="footerCurrency">
+                Pakistan | PKR
+            </div>
+</div>
+</footer>
+
+<div aria-live="polite" class="toast-notification" hidden="" id="toastNotification" role="status">
+<div class="toast-icon">
+<i class="fa-solid fa-circle-info"></i>
+</div>
+<div class="toast-content">
+<strong id="toastTitle">VELORA</strong>
+<p id="toastMessage"></p>
+</div>
+<button aria-label="Dismiss notification" class="icon-button" id="closeToast" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+
+<button aria-label="Back to top" class="back-to-top" hidden="" id="backToTop" type="button">
+<i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<div class="offline-banner" hidden="" id="offlineBanner" role="status">
+<i class="fa-solid fa-wifi"></i>
+<span>
+            Your connection is unavailable.
+            Live prices, stock and checkout require an internet connection.
+        </span>
+</div>
+
+<noscript>
+<div class="noscript-message">
+
+            JavaScript is required for currency conversion, live stock,
+            shopping cart and other interactive VELORA features.
+
+        </div>
+</noscript>
+</body>
+</html>

@@ -1,0 +1,2574 @@
+<!DOCTYPE html>
+
+<html data-theme="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Save your favourite VELORA footwear, handbags and fashion accessories in your personal wishlist." name="description"/>
+<meta content="#121212" name="theme-color"/>
+<title>My Wishlist | VELORA</title>
+
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/>
+
+
+
+
+
+
+
+<script defer="" src="./js/app.js"></script><link href="./css/style.css" rel="stylesheet"/></head>
+<body class="wishlist-page">
+
+<a class="skip-link" href="#main-content">
+
+        Skip to main content
+
+    </a>
+
+<div class="page-loader" hidden="" id="pageLoader">
+<div class="loader-content">
+<h1>VELORA</h1>
+<div class="loader-line"></div>
+<p>Your Personal Collection</p>
+</div>
+</div>
+
+<div class="announcement-bar">
+<div class="announcement-left">
+<i class="fa-solid fa-truck-fast"></i>
+<span>Complimentary delivery on qualifying orders</span>
+</div>
+<div class="announcement-center">
+
+            SAVE THE PIECES YOU LOVE
+
+        </div>
+<div class="announcement-right">
+<label class="visually-hidden" for="currencySelect">
+
+                Shopping region
+
+            </label>
+<select class="currency-select" id="currencySelect">
+<option value="PKR">Pakistan — PKR</option>
+<option value="GBP">United Kingdom — GBP</option>
+</select>
+</div>
+</div>
+
+<header class="main-header" id="mainHeader">
+<div class="header-container">
+<div class="header-left">
+<button aria-controls="mobileMenu" aria-expanded="false" aria-label="Open navigation" class="icon-button mobile-menu-button" id="mobileMenuButton" type="button">
+<i class="fa-solid fa-bars"></i>
+</button>
+<button aria-label="Search products" class="icon-button" id="searchButton" type="button">
+<i class="fa-solid fa-magnifying-glass"></i>
+</button>
+<span class="header-search-text">
+
+                    Find your style
+
+                </span>
+</div>
+
+<a class="brand-logo" href="./index.html">
+<span class="brand-symbol">V</span>
+<span class="brand-name">VELORA</span>
+<span class="brand-tagline">
+
+                    Elegance in Every Step
+
+                </span>
+</a>
+
+<div class="header-right">
+<button aria-label="Switch colour theme" class="icon-button theme-toggle" id="themeToggle" type="button">
+<i class="fa-regular fa-moon" id="themeIcon"></i>
+</button>
+<a aria-label="My account" class="icon-button" href="./login.html" id="accountButton">
+<i class="fa-regular fa-user"></i>
+</a>
+<a aria-current="page" aria-label="Wishlist" class="icon-button count-button active" href="./wishlist.html">
+<i class="fa-solid fa-heart"></i>
+<span class="item-count" id="wishlistCount">0</span>
+</a>
+<a aria-label="Shopping cart" class="icon-button count-button" href="./cart.html">
+<i class="fa-solid fa-bag-shopping"></i>
+<span class="item-count" id="cartCount">0</span>
+</a>
+</div>
+</div>
+
+<nav aria-label="Main navigation" class="main-navigation">
+<a class="nav-link" href="./index.html">Home</a>
+<a class="nav-link" href="./shop.html">Shop All</a>
+
+<div class="nav-dropdown">
+<a class="nav-link" href="./shoes.html">
+
+                    Shoes
+
+                    <i class="fa-solid fa-chevron-down"></i>
+</a>
+<div class="dropdown-menu">
+<a href="./shoes.html">All Footwear</a>
+<a href="./shoes.html?category=heels">Heels</a>
+<a href="./shoes.html?category=flats">Flats</a>
+<a href="./shoes.html?category=sandals">Sandals</a>
+<a href="./shoes.html?category=sneakers">Sneakers</a>
+<a href="./shoes.html?category=boots">Boots</a>
+<a href="./shoes.html?category=bridal">Bridal Collection</a>
+</div>
+</div>
+
+<div class="nav-dropdown">
+<a class="nav-link" href="./handbags.html">
+
+                    Handbags
+
+                    <i class="fa-solid fa-chevron-down"></i>
+</a>
+<div class="dropdown-menu">
+<a href="./handbags.html">All Handbags</a>
+<a href="./handbags.html?category=tote">Tote Bags</a>
+<a href="./handbags.html?category=clutch">Clutches</a>
+<a href="./handbags.html?category=shoulder">Shoulder Bags</a>
+<a href="./handbags.html?category=crossbody">Crossbody Bags</a>
+<a href="./handbags.html?category=backpack">Backpacks</a>
+</div>
+</div>
+
+<div class="nav-dropdown">
+<a class="nav-link" href="./accessories.html">
+
+                    Accessories
+
+                    <i class="fa-solid fa-chevron-down"></i>
+</a>
+<div class="dropdown-menu">
+<a href="./accessories.html">All Accessories</a>
+<a href="./accessories.html?category=wallets">Wallets</a>
+<a href="./accessories.html?category=belts">Belts</a>
+<a href="./accessories.html?category=sunglasses">Sunglasses</a>
+<a href="./accessories.html?category=scarves">Scarves</a>
+<a href="./accessories.html?category=jewellery">Jewellery</a>
+<a href="./accessories.html?category=perfumes">Perfumes</a>
+<a href="./accessories.html?category=shoe-care">Shoe Care</a>
+</div>
+</div>
+<a class="nav-link" href="./new-arrivals.html">
+
+                New Arrivals
+
+            </a>
+<a class="nav-link sale-link" href="./sale.html">
+
+                Sale
+
+            </a>
+<a class="nav-link" href="./about.html">
+
+                Our Story
+
+            </a>
+</nav>
+</header>
+
+<aside class="mobile-menu" hidden="" id="mobileMenu">
+<div class="mobile-menu-header">
+<h2>VELORA</h2>
+<button aria-label="Close navigation" class="icon-button" id="closeMobileMenu" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<nav aria-label="Mobile navigation">
+<a href="./index.html">Home</a>
+<a href="./shop.html">Shop All</a>
+<a href="./shoes.html">Shoes</a>
+<a href="./handbags.html">Handbags</a>
+<a href="./accessories.html">Accessories</a>
+<a href="./new-arrivals.html">New Arrivals</a>
+<a href="./sale.html">Sale &amp; Offers</a>
+<a aria-current="page" href="./wishlist.html">Wishlist</a>
+<a href="./cart.html">Shopping Cart</a>
+<a href="./orders.html">My Orders</a>
+<a href="./orders.html#tracking">Track Order</a>
+<a href="./login.html">My Account</a>
+<a href="./about.html">About &amp; Contact</a>
+</nav>
+</aside>
+
+<dialog aria-labelledby="searchTitle" class="search-overlay" id="searchOverlay">
+<div class="search-overlay-content">
+<button aria-label="Close search" class="icon-button close-search" id="closeSearch" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+<span class="section-label">DISCOVER VELORA</span>
+<h2 id="searchTitle">
+
+                Find Something Beautiful.
+
+            </h2>
+<form action="shop.html" class="search-form" method="get">
+<label class="visually-hidden" for="searchInput">
+
+                    Search products
+
+                </label>
+<input id="searchInput" maxlength="100" name="q" placeholder="Search shoes, handbags, accessories..." required="" type="search"/>
+<button aria-label="Search" type="submit">
+<i class="fa-solid fa-arrow-right"></i>
+</button>
+</form>
+<div class="popular-searches">
+<p>Popular searches</p>
+<a href="./shop.html?q=heels">Heels</a>
+<a href="./shop.html?q=handbags">Handbags</a>
+<a href="./shop.html?q=sneakers">Sneakers</a>
+<a href="./shop.html?q=jewellery">Jewellery</a>
+</div>
+</div>
+</dialog>
+
+<main id="main-content">
+
+<section class="wishlist-hero">
+<div class="wishlist-hero-background">
+<img alt="Luxury footwear, handbags and jewellery displayed in a sophisticated fashion studio" fetchpriority="high" src="./assets/images/editorial-collection.webp"/>
+</div>
+<div class="wishlist-hero-overlay"></div>
+
+<div aria-hidden="true" class="wishlist-floating-elements">
+<div class="wishlist-floating-heart">
+<i class="fa-solid fa-heart"></i>
+</div>
+<div class="wishlist-floating-ring ring-one"></div>
+<div class="wishlist-floating-ring ring-two"></div>
+<div class="wishlist-floating-ring ring-three"></div>
+<span class="wishlist-floating-brand">V.</span>
+</div>
+<div class="wishlist-hero-content">
+<span class="hero-eyebrow">
+
+                    VELORA — YOUR PERSONAL COLLECTION
+
+                </span>
+<div class="hero-decoration"></div>
+<div class="wishlist-hero-icon">
+<i class="fa-regular fa-heart"></i>
+</div>
+<h1>
+
+                    Pieces You Love.
+                    <br/>
+<em>Moments You Keep.</em>
+</h1>
+<p>
+
+                    Your favourite discoveries, beautifully collected
+                    in one personal space. Save the pieces you love
+                    and return whenever you are ready.
+
+                </p>
+<div class="hero-buttons">
+<a class="btn btn-primary" href="#wishlistSection">
+
+                        Explore My Wishlist
+
+                        <i class="fa-solid fa-arrow-down"></i>
+</a>
+<a class="btn btn-outline" href="./shop.html">
+
+                        Continue Shopping
+
+                    </a>
+</div>
+<div class="hero-caption">
+
+                    YOUR STYLE. YOUR COLLECTION. YOUR VELORA.
+
+                </div>
+</div>
+<div class="wishlist-hero-side-label">
+
+                VELORA / PERSONAL EDIT 06
+
+            </div>
+</section>
+
+<nav aria-label="Breadcrumb" class="breadcrumb">
+<a href="./index.html">
+<i class="fa-solid fa-house"></i>
+
+                Home
+
+            </a>
+<i class="fa-solid fa-chevron-right"></i>
+<span aria-current="page">My Wishlist</span>
+</nav>
+
+<section class="wishlist-section section-spacing" id="wishlistSection">
+<div class="wishlist-section-heading">
+<div>
+<span class="section-label">
+
+                        YOUR PERSONALLY SELECTED FAVOURITES
+
+                    </span>
+<h2>My Wishlist.</h2>
+<p>
+
+                        A beautiful collection of everything you love.
+
+                    </p>
+</div>
+<a class="continue-shopping-link" href="./shop.html">
+<i class="fa-solid fa-arrow-left"></i>
+
+                    Continue Shopping
+
+                </a>
+</div>
+
+<div class="wishlist-loading" id="wishlistLoading" role="status">
+<div class="loading-spinner"></div>
+<h3>Discovering Your Collection...</h3>
+<p>Loading your saved products.</p>
+</div>
+
+<div class="wishlist-guest-state" hidden="" id="guestWishlist">
+<div class="wishlist-guest-layout">
+<div class="wishlist-guest-image">
+<img alt="Premium coordinated VELORA fashion accessories" loading="lazy" src="./assets/images/hero-accessories.webp"/>
+<span>VELORA / YOUR PERSONAL STYLE</span>
+</div>
+<div class="wishlist-guest-content">
+<div class="wishlist-state-icon">
+<i class="fa-regular fa-heart"></i>
+</div>
+<span class="section-label">
+
+                            YOUR PERSONAL COLLECTION AWAITS
+
+                        </span>
+<h2>
+
+                            Save Something
+                            <em>Beautiful.</em>
+</h2>
+<p>
+
+                            Sign in to your VELORA account to save
+                            your favourite footwear, handbags and
+                            accessories in one place.
+
+                        </p>
+<div class="wishlist-guest-benefits">
+<div>
+<i class="fa-solid fa-check-circle"></i>
+
+                                Save your favourite products
+
+                            </div>
+<div>
+<i class="fa-solid fa-check-circle"></i>
+
+                                Access your wishlist across devices
+
+                            </div>
+<div>
+<i class="fa-solid fa-check-circle"></i>
+
+                                Discover current prices and availability
+
+                            </div>
+<div>
+<i class="fa-solid fa-check-circle"></i>
+
+                                Easily return to your favourite pieces
+
+                            </div>
+</div>
+<div class="wishlist-guest-actions">
+<a class="btn btn-dark" href="./login.html?return=wishlist.html">
+
+                                My Account
+
+                                <i class="fa-solid fa-arrow-right"></i>
+</a>
+<a class="btn btn-outline" href="./register.html">
+
+                                Create an Account
+
+                            </a>
+</div>
+<a class="wishlist-guest-shop-link" href="./shop.html">
+
+                            Continue Browsing as Guest
+
+                            <i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+</div>
+</div>
+
+<div class="empty-wishlist" hidden="" id="emptyWishlist">
+<div aria-hidden="true" class="empty-wishlist-decoration">
+<div class="empty-heart-ring"></div>
+<div class="empty-heart-ring second-ring"></div>
+<i class="fa-regular fa-heart"></i>
+</div>
+<span class="section-label">
+
+                    SOMETHING BEAUTIFUL AWAITS
+
+                </span>
+<h2>Your Wishlist Is Empty.</h2>
+<p>
+
+                    Discover something you love. Tap the heart icon
+                    on any product to save it to your personal collection.
+
+                </p>
+<div class="empty-wishlist-actions">
+<a class="btn btn-dark" href="./shop.html">
+
+                        Discover the Collection
+
+                        <i class="fa-solid fa-arrow-right"></i>
+</a>
+<a class="btn btn-outline" href="./new-arrivals.html">
+
+                        Explore New Arrivals
+
+                    </a>
+</div>
+<div class="empty-wishlist-category-links">
+<a href="./shoes.html">
+
+                        Explore Footwear
+
+                    </a>
+<a href="./handbags.html">
+
+                        Explore Handbags
+
+                    </a>
+<a href="./accessories.html">
+
+                        Explore Accessories
+
+                    </a>
+</div>
+</div>
+
+<div class="wishlist-error" hidden="" id="wishlistError">
+<div class="wishlist-error-icon">
+<i class="fa-solid fa-circle-exclamation"></i>
+</div>
+<h2>Unable to Load Your Wishlist</h2>
+<p id="wishlistErrorMessage">
+
+                    We could not connect to your wishlist service.
+                    Please check your connection and try again.
+
+                </p>
+<button class="btn btn-dark" id="retryWishlist" type="button">
+
+                    Try Again
+
+                    <i class="fa-solid fa-rotate-right"></i>
+</button>
+<a class="btn btn-outline" href="./shop.html">
+
+                    Continue Shopping
+
+                </a>
+</div>
+
+<div class="wishlist-content" hidden="" id="wishlistContent">
+
+<div class="wishlist-welcome">
+<div class="wishlist-welcome-icon">
+<i class="fa-regular fa-user"></i>
+</div>
+<div class="wishlist-welcome-text">
+<span>YOUR VELORA ACCOUNT</span>
+<h3>
+
+                            Welcome,
+
+                            <span id="wishlistCustomerName">Customer</span>.
+
+                        </h3>
+<p>
+
+                            All your favourite discoveries, together.
+
+                        </p>
+</div>
+<a class="wishlist-profile-link" href="./profile.html">
+
+                        My Account
+
+                        <i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+
+<div class="wishlist-statistics">
+<article class="wishlist-stat-card">
+<div class="wishlist-stat-icon">
+<i class="fa-solid fa-heart"></i>
+</div>
+<div>
+<span>Saved Products</span>
+<strong id="wishlistTotalItems">0</strong>
+<small>Your personal favourites</small>
+</div>
+</article>
+<article class="wishlist-stat-card">
+<div class="wishlist-stat-icon available-icon">
+<i class="fa-solid fa-circle-check"></i>
+</div>
+<div>
+<span>Available Products</span>
+<strong id="wishlistAvailableItems">—</strong>
+<small>Based on verified variant stock</small>
+</div>
+</article>
+<article class="wishlist-stat-card">
+<div class="wishlist-stat-icon sale-icon">
+<i class="fa-solid fa-tags"></i>
+</div>
+<div>
+<span>On Sale</span>
+<strong id="wishlistSaleItems">—</strong>
+<small>Current discounted products</small>
+</div>
+</article>
+<article class="wishlist-stat-card">
+<div class="wishlist-stat-icon">
+<i class="fa-solid fa-wallet"></i>
+</div>
+<div>
+<span>Estimated Wishlist Value</span>
+<strong id="wishlistTotalValue">—</strong>
+<small>One unit of each available product</small>
+</div>
+</article>
+</div>
+
+<div class="wishlist-cache-notice" hidden="" id="wishlistCacheNotice" role="status">
+<i class="fa-solid fa-wifi"></i>
+<div>
+<strong>Viewing Saved Information</strong>
+<p>
+
+                            You are viewing previously loaded wishlist
+                            information. Prices and availability may
+                            have changed.
+
+                            Cart actions are unavailable until live
+                            stock can be verified.
+
+                        </p>
+</div>
+<button class="btn btn-outline" id="refreshWishlist" type="button">
+
+                        Refresh
+
+                        <i class="fa-solid fa-rotate-right"></i>
+</button>
+</div>
+
+<div class="wishlist-price-notice" hidden="" id="wishlistPriceNotice" role="status">
+<i class="fa-solid fa-circle-info"></i>
+<div>
+<strong>Product Prices Have Changed</strong>
+<p id="wishlistPriceNoticeText">
+
+                            Some saved products have updated prices.
+
+                        </p>
+</div>
+<button aria-label="Dismiss price notification" class="icon-button" id="dismissPriceNotice" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+
+<div aria-label="Filter wishlist by category" class="wishlist-category-filters">
+<button aria-pressed="true" class="wishlist-filter-button active" data-wishlist-category="all" type="button">
+
+                        All Favourites
+
+                        <span id="allWishlistCount">0</span>
+</button>
+<button aria-pressed="false" class="wishlist-filter-button" data-wishlist-category="shoes" type="button">
+
+                        Footwear
+
+                        <span id="shoesWishlistCount">0</span>
+</button>
+<button aria-pressed="false" class="wishlist-filter-button" data-wishlist-category="handbags" type="button">
+
+                        Handbags
+
+                        <span id="handbagsWishlistCount">0</span>
+</button>
+<button aria-pressed="false" class="wishlist-filter-button" data-wishlist-category="accessories" type="button">
+
+                        Accessories
+
+                        <span id="accessoriesWishlistCount">0</span>
+</button>
+<button aria-pressed="false" class="wishlist-filter-button" data-wishlist-category="sale" type="button">
+
+                        On Sale
+
+                        <span id="saleWishlistCount">0</span>
+</button>
+</div>
+
+<div class="wishlist-toolbar">
+<div class="wishlist-toolbar-left">
+<label class="wishlist-select-all">
+<input id="selectAllWishlist" type="checkbox"/>
+<span>Select All</span>
+</label>
+<span class="wishlist-toolbar-divider"></span>
+<p aria-live="polite" id="wishlistResultCount">
+
+                            0 Saved Products
+
+                        </p>
+</div>
+<div class="wishlist-toolbar-right">
+<div class="wishlist-sort-container">
+<label for="wishlistSort">
+
+                                Sort by:
+
+                            </label>
+<select id="wishlistSort">
+<option value="recently-added">
+
+                                    Recently Added
+
+                                </option>
+<option value="oldest-added">
+
+                                    Oldest Added
+
+                                </option>
+<option value="price-low">
+
+                                    Price: Low to High
+
+                                </option>
+<option value="price-high">
+
+                                    Price: High to Low
+
+                                </option>
+<option value="name-az">
+
+                                    Name: A to Z
+
+                                </option>
+<option value="name-za">
+
+                                    Name: Z to A
+
+                                </option>
+<option value="discount-high">
+
+                                    Biggest Discount
+
+                                </option>
+</select>
+</div>
+<div class="view-options">
+<button aria-label="Grid view" aria-pressed="true" class="view-button active" id="gridView" type="button">
+<i class="fa-solid fa-table-cells-large"></i>
+</button>
+<button aria-label="List view" aria-pressed="false" class="view-button" id="listView" type="button">
+<i class="fa-solid fa-list"></i>
+</button>
+</div>
+</div>
+</div>
+
+<form action="wishlist.html" class="wishlist-search-form" id="wishlistSearchForm" method="get">
+<i class="fa-solid fa-magnifying-glass"></i>
+<label class="visually-hidden" for="wishlistSearchInput">
+
+                        Search saved products
+
+                    </label>
+<input id="wishlistSearchInput" maxlength="100" name="q" placeholder="Search your favourite products..." type="search"/>
+<button aria-label="Clear wishlist search" hidden="" id="clearWishlistSearch" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+<button class="wishlist-search-button" type="submit">
+
+                        Search
+
+                    </button>
+</form>
+
+<div class="wishlist-additional-filters">
+<label class="filter-option">
+<input id="wishlistInStockOnly" type="checkbox"/>
+<span>Available Products Only</span>
+</label>
+<label class="filter-option">
+<input id="wishlistSaleOnly" type="checkbox"/>
+<span>Sale Products Only</span>
+</label>
+<button class="clear-filters" id="clearWishlistFilters" type="button">
+
+                        Clear Filters
+
+                    </button>
+</div>
+
+<div class="wishlist-bulk-actions" hidden="" id="wishlistBulkActions">
+<div>
+<strong id="selectedWishlistCount">0</strong>
+<span>Products Selected</span>
+</div>
+<div class="wishlist-bulk-buttons">
+<button class="btn btn-outline" disabled="" id="removeSelectedWishlist" type="button">
+<i class="fa-regular fa-trash-can"></i>
+
+                            Remove Selected
+
+                        </button>
+<button class="wishlist-text-button" id="deselectWishlistItems" type="button">
+
+                            Deselect All
+
+                        </button>
+</div>
+</div>
+
+
+<div aria-live="polite" class="product-grid wishlist-product-grid" id="wishlistProductGrid">
+</div>
+
+<div class="empty-products" hidden="" id="emptyWishlistResults">
+<div class="empty-products-icon">
+<i class="fa-solid fa-magnifying-glass"></i>
+</div>
+<h2>No Matching Products</h2>
+<p>
+
+                        None of your saved products match the
+                        selected filters.
+
+                    </p>
+<button class="btn btn-dark" id="resetWishlistFilters" type="button">
+
+                        Clear All Filters
+
+                        <i class="fa-solid fa-arrow-right"></i>
+</button>
+</div>
+
+<div class="pagination-container" hidden="" id="wishlistPagination">
+<p aria-live="polite" id="wishlistPaginationSummary">
+
+                        Showing 0 products
+
+                    </p>
+<nav aria-label="Wishlist pages" class="pagination">
+<button aria-label="Previous page" class="pagination-button" disabled="" id="previousWishlistPage" type="button">
+<i class="fa-solid fa-chevron-left"></i>
+</button>
+<div class="page-numbers" id="wishlistPageNumbers">
+</div>
+<button aria-label="Next page" class="pagination-button" disabled="" id="nextWishlistPage" type="button">
+<i class="fa-solid fa-chevron-right"></i>
+</button>
+</nav>
+</div>
+
+<div class="wishlist-summary-section">
+<div class="wishlist-summary-information">
+<span class="section-label">
+
+                            YOUR PERSONAL COLLECTION
+
+                        </span>
+<h3>Beautifully Saved.</h3>
+<p>
+
+                            Your wishlist keeps your favourite pieces
+                            together, but does not reserve stock or
+                            guarantee current prices.
+
+                        </p>
+<p>
+
+                            Choose the appropriate colour, size or
+                            material before adding a product to
+                            your shopping bag.
+
+                        </p>
+<button class="clear-wishlist-button" id="clearWishlistButton" type="button">
+<i class="fa-regular fa-trash-can"></i>
+
+                            Clear Entire Wishlist
+
+                        </button>
+</div>
+<div class="wishlist-summary-card">
+<span class="section-label">
+
+                            COLLECTION OVERVIEW
+
+                        </span>
+<h3>Wishlist Summary</h3>
+<div class="wishlist-summary-row">
+<span>Total Saved Products</span>
+<strong id="summaryWishlistItems">0</strong>
+</div>
+<div class="wishlist-summary-row">
+<span>Available Products</span>
+<strong id="summaryAvailableItems">—</strong>
+</div>
+<div class="wishlist-summary-row">
+<span>Unavailable Products</span>
+<strong id="summaryUnavailableItems">—</strong>
+</div>
+<div class="wishlist-summary-row">
+<span>Estimated Sale Savings</span>
+<strong id="summaryWishlistSavings">—</strong>
+</div>
+<div class="wishlist-summary-divider"></div>
+<div class="wishlist-summary-row wishlist-summary-total">
+<span>Estimated Product Value</span>
+<strong id="summaryWishlistTotal">—</strong>
+</div>
+<p class="wishlist-summary-disclaimer">
+
+                            Illustrative value for one unit of each
+                            available product. Final prices, discounts,
+                            delivery charges and variant availability
+                            are confirmed during checkout.
+
+                        </p>
+<a class="btn btn-dark" href="./cart.html">
+
+                            View Shopping Bag
+
+                            <i class="fa-solid fa-bag-shopping"></i>
+</a>
+<a class="btn btn-outline" href="./shop.html">
+
+                            Continue Shopping
+
+                        </a>
+</div>
+</div>
+</div>
+</section>
+
+<template id="wishlistProductTemplate">
+<article class="product-card wishlist-product-card tilt-card">
+<div class="product-image-wrapper wishlist-product-image">
+
+<label class="wishlist-item-selection">
+<input aria-label="Select saved product" class="wishlist-item-checkbox" type="checkbox"/>
+</label>
+
+<span class="product-badge wishlist-product-badge" hidden="">
+</span>
+
+<a class="product-image-link">
+<img alt="" class="product-image wishlist-item-image" loading="lazy"/>
+</a>
+
+<button aria-label="Remove product from wishlist" class="remove-wishlist-button" type="button">
+<i class="fa-solid fa-heart"></i>
+</button>
+<a class="quick-view-button">
+
+                        View Product
+
+                    </a>
+</div>
+<div class="product-information">
+<span class="product-category"></span>
+<a class="product-title-link">
+<h3 class="product-name"></h3>
+</a>
+<p class="product-description"></p>
+
+<div class="product-price">
+<span class="currency-price wishlist-current-price"></span>
+<del class="currency-price original-price" hidden="">
+</del>
+</div>
+
+<div class="wishlist-product-saving" hidden="">
+
+                        You save
+
+                        <strong class="wishlist-saving-amount"></strong>
+</div>
+
+<p class="wishlist-price-change" hidden="">
+<i class="fa-solid fa-arrows-rotate"></i>
+<span class="wishlist-price-change-text"></span>
+</p>
+
+<div class="product-colours"></div>
+
+<div class="product-size-preview" hidden="">
+</div>
+
+<div class="wishlist-product-stock">
+<span class="stock-status">
+
+                            Checking availability...
+
+                        </span>
+</div>
+
+<div class="wishlist-saved-date">
+<i class="fa-regular fa-calendar"></i>
+
+                        Saved on
+
+                        <time class="wishlist-date"></time>
+</div>
+
+<p class="product-policy-note" hidden="">
+</p>
+
+<div class="wishlist-product-actions">
+<button class="btn btn-dark wishlist-add-to-cart" disabled="" type="button">
+<i class="fa-solid fa-bag-shopping"></i>
+
+                            Select Options
+
+                            <i class="fa-solid fa-arrow-right"></i>
+</button>
+<a class="wishlist-view-product">
+
+                            View Details
+
+                        </a>
+</div>
+<p class="wishlist-item-message" hidden="" role="status">
+</p>
+</div>
+</article>
+</template>
+
+<section class="wishlist-discover-section section-spacing">
+<div class="section-heading">
+<span class="section-label">
+
+                    MAKE ROOM FOR SOMETHING BEAUTIFUL
+
+                </span>
+<h2>Discover More to Love.</h2>
+<p>
+
+                    Explore our signature collections and find
+                    new favourites for your personal wishlist.
+
+                </p>
+</div>
+<div class="category-grid wishlist-category-grid">
+
+<article class="category-card tilt-card">
+<a class="category-link" href="./shoes.html">
+<div class="category-image">
+<img alt="Luxury VELORA women's footwear" loading="lazy" src="./assets/images/category-shoes.webp"/>
+</div>
+<div class="category-overlay"></div>
+<div class="category-content">
+<span class="category-number">01</span>
+<span class="category-caption">
+
+                                THE FOOTWEAR EDIT
+
+                            </span>
+<h3>Beautiful Steps.</h3>
+<p>
+
+                                Discover timeless footwear collections.
+
+                            </p>
+<span class="category-action">
+
+                                Explore Footwear
+
+                                <i class="fa-solid fa-arrow-right"></i>
+</span>
+</div>
+</a>
+</article>
+
+<article class="category-card tilt-card">
+<a class="category-link" href="./handbags.html">
+<div class="category-image">
+<img alt="Premium VELORA leather handbags" loading="lazy" src="./assets/images/category-handbags.webp"/>
+</div>
+<div class="category-overlay"></div>
+<div class="category-content">
+<span class="category-number">02</span>
+<span class="category-caption">
+
+                                THE HANDBAG EDIT
+
+                            </span>
+<h3>Carry Elegance.</h3>
+<p>
+
+                                Refined silhouettes for everyday occasions.
+
+                            </p>
+<span class="category-action">
+
+                                Explore Handbags
+
+                                <i class="fa-solid fa-arrow-right"></i>
+</span>
+</div>
+</a>
+</article>
+
+<article class="category-card tilt-card">
+<a class="category-link" href="./accessories.html">
+<div class="category-image">
+<img alt="Luxury VELORA jewellery and fashion accessories" loading="lazy" src="./assets/images/category-accessories.webp"/>
+</div>
+<div class="category-overlay"></div>
+<div class="category-content">
+<span class="category-number">03</span>
+<span class="category-caption">
+
+                                THE ACCESSORIES EDIT
+
+                            </span>
+<h3>Beautiful Details.</h3>
+<p>
+
+                                Discover the finishing touches.
+
+                            </p>
+<span class="category-action">
+
+                                Explore Accessories
+
+                                <i class="fa-solid fa-arrow-right"></i>
+</span>
+</div>
+</a>
+</article>
+</div>
+</section>
+
+
+<section class="wishlist-recommendations section-spacing" hidden="" id="wishlistRecommendations">
+<div class="section-heading">
+<span class="section-label">
+
+                    SELECTED FOR YOUR COLLECTION
+
+                </span>
+<h2>You May Also Love.</h2>
+<p>
+
+                    Discover complementary pieces inspired
+                    by your saved favourites.
+
+                </p>
+</div>
+<div class="product-grid recommended-product-grid" id="wishlistRecommendationGrid">
+</div>
+<div class="section-bottom">
+<a class="btn btn-dark" href="./shop.html">
+
+                    Explore All Products
+
+                    <i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+</section>
+
+<section class="wishlist-featured-section section-spacing" id="wishlistFeaturedSection">
+<div class="section-heading">
+<span class="section-label">
+
+                    THE VELORA SIGNATURE EDIT
+
+                </span>
+<h2>Find Your Next Favourite.</h2>
+<p>
+
+                    Explore selected pieces from our signature collections.
+                    Displayed prices are initial catalogue examples.
+
+                </p>
+</div>
+<div class="product-grid wishlist-featured-grid">
+
+<article class="product-card tilt-card" data-category="shoes" data-price="8500" data-product-id="VL-001">
+<div class="product-image-wrapper">
+<span class="product-badge">NEW</span>
+<a href="./product.html?id=VL-001">
+<img alt="Aurelia black pointed-toe heels" class="product-image" loading="lazy" src="./assets/images/product-01.webp"/>
+</a>
+<button aria-label="Save Aurelia Heels" aria-pressed="false" class="wishlist-button" data-product-id="VL-001" type="button">
+<i class="fa-regular fa-heart"></i>
+</button>
+<a class="quick-view-button" href="./product.html?id=VL-001">
+
+                            View Product
+
+                        </a>
+</div>
+<div class="product-information">
+<span class="product-category">
+
+                            SIGNATURE FOOTWEAR
+
+                        </span>
+<a href="./product.html?id=VL-001">
+<h3>Aurelia Heels</h3>
+</a>
+<p class="product-description">
+
+                            Classic pointed-toe elegance
+
+                        </p>
+<div class="product-price">
+<span class="currency-price" data-price="8500">
+
+                                Rs 8,500.00
+
+                            </span>
+</div>
+<div class="product-colours">
+<span class="colour-swatch colour-black" title="Black">
+</span>
+</div>
+<span class="stock-status" data-stock-product="VL-001">
+
+                            Check variant availability
+
+                        </span>
+<a class="product-action" href="./product.html?id=VL-001">
+
+                            Select Options
+
+                            <i class="fa-solid fa-plus"></i>
+</a>
+</div>
+</article>
+
+<article class="product-card tilt-card" data-category="handbags" data-price="12000" data-product-id="VL-002">
+<div class="product-image-wrapper">
+<span class="product-badge">SIGNATURE</span>
+<a href="./product.html?id=VL-002">
+<img alt="Sienna structured brown leather tote handbag" class="product-image" loading="lazy" src="./assets/images/product-02.webp"/>
+</a>
+<button aria-label="Save Sienna Leather Tote" aria-pressed="false" class="wishlist-button" data-product-id="VL-002" type="button">
+<i class="fa-regular fa-heart"></i>
+</button>
+<a class="quick-view-button" href="./product.html?id=VL-002">
+
+                            View Product
+
+                        </a>
+</div>
+<div class="product-information">
+<span class="product-category">
+
+                            PREMIUM HANDBAGS
+
+                        </span>
+<a href="./product.html?id=VL-002">
+<h3>Sienna Leather Tote</h3>
+</a>
+<p class="product-description">
+
+                            Structured everyday sophistication
+
+                        </p>
+<div class="product-price">
+<span class="currency-price" data-price="12000">
+
+                                Rs 12,000.00
+
+                            </span>
+</div>
+<div class="product-colours">
+<span class="colour-swatch colour-brown" title="Brown">
+</span>
+</div>
+<span class="stock-status" data-stock-product="VL-002">
+
+                            Check variant availability
+
+                        </span>
+<a class="product-action" href="./product.html?id=VL-002">
+
+                            Select Options
+
+                            <i class="fa-solid fa-plus"></i>
+</a>
+</div>
+</article>
+
+<article class="product-card tilt-card" data-category="shoes" data-price="6800" data-product-id="VL-003" data-sale="true">
+<div class="product-image-wrapper">
+<span class="product-badge sale-badge">
+
+                            20% OFF
+
+                        </span>
+<a href="./product.html?id=VL-003">
+<img alt="Celeste ivory premium sneakers" class="product-image" loading="lazy" src="./assets/images/product-03.webp"/>
+</a>
+<button aria-label="Save Celeste Sneakers" aria-pressed="false" class="wishlist-button" data-product-id="VL-003" type="button">
+<i class="fa-regular fa-heart"></i>
+</button>
+<a class="quick-view-button" href="./product.html?id=VL-003">
+
+                            View Product
+
+                        </a>
+</div>
+<div class="product-information">
+<span class="product-category">
+
+                            CONTEMPORARY FOOTWEAR
+
+                        </span>
+<a href="./product.html?id=VL-003">
+<h3>Celeste Sneakers</h3>
+</a>
+<p class="product-description">
+
+                            Effortless everyday comfort
+
+                        </p>
+<div class="product-price">
+<span class="currency-price sale-price" data-price="6800">
+
+                                Rs 6,800.00
+
+                            </span>
+<del class="currency-price original-price" data-price="8500">
+
+                                Rs 8,500.00
+
+                            </del>
+</div>
+<div class="product-colours">
+<span class="colour-swatch colour-white" title="Ivory">
+</span>
+</div>
+<span class="stock-status" data-stock-product="VL-003">
+
+                            Check variant availability
+
+                        </span>
+<a class="product-action" href="./product.html?id=VL-003">
+
+                            Select Options
+
+                            <i class="fa-solid fa-plus"></i>
+</a>
+</div>
+</article>
+
+<article class="product-card tilt-card" data-category="accessories" data-price="6500" data-product-id="VL-027">
+<div class="product-image-wrapper">
+<span class="product-badge luxury-badge">
+
+                            LUXURY EDIT
+
+                        </span>
+<a href="./product.html?id=VL-027">
+<img alt="Celeste delicate gold-tone pendant necklace" class="product-image" loading="lazy" src="./assets/images/product-27.webp"/>
+</a>
+<button aria-label="Save Celeste Gold Necklace" aria-pressed="false" class="wishlist-button" data-product-id="VL-027" type="button">
+<i class="fa-regular fa-heart"></i>
+</button>
+<a class="quick-view-button" href="./product.html?id=VL-027">
+
+                            View Product
+
+                        </a>
+</div>
+<div class="product-information">
+<span class="product-category">
+
+                            SIGNATURE JEWELLERY
+
+                        </span>
+<a href="./product.html?id=VL-027">
+<h3>Celeste Gold Necklace</h3>
+</a>
+<p class="product-description">
+
+                            Delicate gold-tone pendant design
+
+                        </p>
+<div class="product-price">
+<span class="currency-price" data-price="6500">
+
+                                Rs 6,500.00
+
+                            </span>
+</div>
+<div class="product-colours">
+<span class="colour-swatch colour-gold" title="Gold">
+</span>
+</div>
+<span class="stock-status" data-stock-product="VL-027">
+
+                            Check variant availability
+
+                        </span>
+<a class="product-action" href="./product.html?id=VL-027">
+
+                            Select Options
+
+                            <i class="fa-solid fa-plus"></i>
+</a>
+</div>
+</article>
+</div>
+<div class="section-bottom">
+<a class="btn btn-dark" href="./shop.html">
+
+                    Discover the Complete Collection
+
+                    <i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+</section>
+
+<template id="productCardTemplate">
+<article class="product-card tilt-card">
+<div class="product-image-wrapper">
+<span class="product-badge" hidden=""></span>
+<a class="product-image-link">
+<img alt="" class="product-image" loading="lazy"/>
+</a>
+<button aria-label="Save product to wishlist" aria-pressed="false" class="wishlist-button" type="button">
+<i class="fa-regular fa-heart"></i>
+</button>
+<a class="quick-view-button">
+
+                        View Product
+
+                    </a>
+</div>
+<div class="product-information">
+<span class="product-category"></span>
+<a class="product-title-link">
+<h3 class="product-name"></h3>
+</a>
+<p class="product-description"></p>
+<div class="product-price">
+<span class="currency-price"></span>
+<del class="currency-price original-price" hidden="">
+</del>
+</div>
+<div class="product-colours"></div>
+<span class="stock-status"></span>
+<a class="product-action">
+
+                        Select Options
+
+                        <i class="fa-solid fa-plus"></i>
+</a>
+</div>
+</article>
+</template>
+
+<section class="recently-viewed-section section-spacing" hidden="" id="recentlyViewedSection">
+<div class="section-heading">
+<span class="section-label">
+
+                    REDISCOVER YOUR FAVOURITES
+
+                </span>
+<h2>Recently Viewed.</h2>
+<p>
+
+                    Return to pieces you have previously explored.
+
+                </p>
+</div>
+<div class="product-grid recently-viewed-grid" id="recentlyViewedGrid">
+</div>
+<div class="section-bottom">
+<button class="clear-recently-viewed" id="clearRecentlyViewed" type="button">
+<i class="fa-regular fa-trash-can"></i>
+
+                    Clear Viewing History
+
+                </button>
+</div>
+</section>
+
+<section class="wishlist-editorial editorial-section">
+<div class="editorial-image">
+<img alt="Luxury fashion accessories arranged on elegant architectural platforms" loading="lazy" src="./assets/images/hero-accessories.webp"/>
+<span class="editorial-image-label">
+
+                    VELORA — YOUR PERSONAL COLLECTION
+
+                </span>
+</div>
+<div class="editorial-content">
+<span class="section-label">
+
+                    INDIVIDUALITY IN EVERY DETAIL
+
+                </span>
+<span class="editorial-decoration">V.</span>
+<h2>
+
+                    Collect What
+                    <br/>
+<em>Inspires You.</em>
+</h2>
+<p>
+
+                    Your personal collection is a reflection of
+                    your individual preferences. Save timeless
+                    footwear, sophisticated handbags and distinctive
+                    accessories that speak to your style.
+
+                </p>
+<p>
+
+                    Discover new possibilities and return to your
+                    favourite pieces whenever you choose.
+
+                </p>
+<a class="btn btn-dark" href="./new-arrivals.html">
+
+                    Discover New Arrivals
+
+                    <i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+</section>
+
+<section class="wishlist-guide-section section-spacing">
+<div class="section-heading">
+<span class="section-label">
+
+                    SIMPLE. PERSONAL. BEAUTIFUL.
+
+                </span>
+<h2>How Your Wishlist Works.</h2>
+<p>
+
+                    Keep your favourite discoveries together
+                    in a few simple steps.
+
+                </p>
+</div>
+<div class="wishlist-guide-grid">
+<article class="wishlist-guide-card">
+<span class="guide-number">01</span>
+<div class="wishlist-guide-icon">
+<i class="fa-regular fa-user"></i>
+</div>
+<h3>My Account</h3>
+<p>
+
+                        Sign in or create a VELORA account to
+                        maintain your personal collection.
+
+                    </p>
+<a href="./login.html">
+
+                        Access Your Account
+
+                        <i class="fa-solid fa-arrow-right"></i>
+</a>
+</article>
+<article class="wishlist-guide-card">
+<span class="guide-number">02</span>
+<div class="wishlist-guide-icon">
+<i class="fa-solid fa-magnifying-glass"></i>
+</div>
+<h3>Discover</h3>
+<p>
+
+                        Explore our footwear, handbags and
+                        accessories using catalogue filters.
+
+                    </p>
+<a href="./shop.html">
+
+                        Discover Products
+
+                        <i class="fa-solid fa-arrow-right"></i>
+</a>
+</article>
+<article class="wishlist-guide-card">
+<span class="guide-number">03</span>
+<div class="wishlist-guide-icon">
+<i class="fa-regular fa-heart"></i>
+</div>
+<h3>Save Your Favourites</h3>
+<p>
+
+                        Select the heart icon on any product
+                        to add it to your personal wishlist.
+
+                    </p>
+<a href="#wishlistSection">
+
+                        View Your Wishlist
+
+                        <i class="fa-solid fa-arrow-right"></i>
+</a>
+</article>
+<article class="wishlist-guide-card">
+<span class="guide-number">04</span>
+<div class="wishlist-guide-icon">
+<i class="fa-solid fa-bag-shopping"></i>
+</div>
+<h3>Make It Yours</h3>
+<p>
+
+                        Select an available product variant and
+                        add it to your shopping bag when ready.
+
+                    </p>
+<a href="./cart.html">
+
+                        View Shopping Bag
+
+                        <i class="fa-solid fa-arrow-right"></i>
+</a>
+</article>
+</div>
+</section>
+
+<section class="bundle-section section-spacing">
+<div class="bundle-container">
+<div class="bundle-content">
+<span class="section-label">
+
+                        BETTER TOGETHER
+
+                    </span>
+<h2>
+
+                        Your Favourites.
+                        <em>Perfectly Paired.</em>
+</h2>
+<p>
+
+                        Combine qualifying full-price footwear
+                        with a full-price handbag and enjoy
+                        10% off the cheapest qualifying handbag.
+
+                    </p>
+<span class="offer-terms">
+
+                        One qualifying bundle per order.
+                        Sale products are excluded.
+                        Combined discount limits apply.
+
+                    </span>
+<div class="bundle-actions">
+<a class="btn btn-primary" href="./shoes.html">
+
+                            Explore Footwear
+
+                            <i class="fa-solid fa-arrow-right"></i>
+</a>
+<a class="btn btn-outline" href="./handbags.html">
+
+                            Explore Handbags
+
+                        </a>
+</div>
+</div>
+<div class="bundle-image tilt-card">
+<img alt="Coordinated luxury heels and leather handbag" loading="lazy" src="./assets/images/bundle-collection.webp"/>
+<div class="bundle-discount">
+<span>10%</span>
+<small>BUNDLE SAVING</small>
+</div>
+</div>
+</div>
+</section>
+
+<section class="wishlist-membership-section section-spacing">
+<div class="wishlist-membership-container">
+<div class="wishlist-membership-content">
+<span class="section-label">
+
+                        THE VELORA PRIVILEGE
+
+                    </span>
+<h2>
+
+                        Your Collection.
+                        <em>Your Rewards.</em>
+</h2>
+<p>
+
+                        Discover loyalty benefits based on your
+                        qualifying completed purchases over
+                        the previous 12 months.
+
+                    </p>
+<div class="wishlist-membership-benefits">
+<div>
+<i class="fa-solid fa-medal"></i>
+<strong>Bronze</strong>
+<span>0% loyalty discount</span>
+</div>
+<div>
+<i class="fa-solid fa-gem"></i>
+<strong>Silver</strong>
+<span>5% loyalty discount</span>
+</div>
+<div>
+<i class="fa-solid fa-crown"></i>
+<strong>Gold</strong>
+<span>10% loyalty discount</span>
+</div>
+</div>
+<p class="membership-disclaimer">
+
+                        Discounts apply to eligible remaining
+                        full-price goods. Membership thresholds
+                        and combined discount limits apply.
+
+                    </p>
+<a class="btn btn-dark" href="./profile.html">
+
+                        Discover Your Membership
+
+                        <i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+<div aria-hidden="true" class="wishlist-membership-visual">
+<div class="membership-card-3d tilt-card">
+<div class="membership-card-top">
+<span>VELORA</span>
+<i class="fa-solid fa-crown"></i>
+</div>
+<div class="membership-card-symbol">V.</div>
+<span class="membership-card-title">
+
+                            THE VELORA PRIVILEGE
+
+                        </span>
+<div class="membership-card-bottom">
+<span>MEMBERSHIP</span>
+<span>EST. 2026</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-label="Shopping benefits" class="service-strip">
+<div class="service-item">
+<i class="fa-solid fa-truck-fast"></i>
+<div>
+<h3>Premium Delivery</h3>
+<p>Pakistan &amp; United Kingdom</p>
+</div>
+</div>
+<div class="service-item">
+<i class="fa-solid fa-shield-halved"></i>
+<div>
+<h3>Secure Checkout</h3>
+<p>Protected payment process</p>
+</div>
+</div>
+<div class="service-item">
+<i class="fa-solid fa-box-open"></i>
+<div>
+<h3>14-Day Returns</h3>
+<p>Subject to eligibility and exclusions</p>
+</div>
+</div>
+<div class="service-item">
+<i class="fa-solid fa-location-dot"></i>
+<div>
+<h3>Order Tracking</h3>
+<p>Follow your delivery journey</p>
+</div>
+</div>
+</section>
+
+<section class="wishlist-faq section-spacing" id="wishlistFaq">
+<div class="section-heading">
+<span class="section-label">
+
+                    WE ARE HERE TO HELP
+
+                </span>
+<h2>Frequently Asked Questions</h2>
+<p>
+
+                    Everything you need to know about your wishlist.
+
+                </p>
+</div>
+<div class="faq-container">
+<details class="faq-item">
+<summary>
+
+                        How do I add a product to my wishlist?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        Sign in to your VELORA account and select
+                        the heart icon displayed on a product card
+                        or individual product page.
+
+                    </p>
+</details>
+<details class="faq-item">
+<summary>
+
+                        Can I access my wishlist on another device?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        Your wishlist is associated with your
+                        registered account. Once the account service
+                        is connected, you can access your saved products
+                        by signing in on another device.
+
+                    </p>
+</details>
+<details class="faq-item">
+<summary>
+
+                        Does saving a product reserve stock?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        No. Wishlist items do not reserve stock.
+                        Adding a product to the shopping cart also
+                        does not reserve stock. Reservation takes
+                        place when an order is successfully placed.
+
+                    </p>
+</details>
+<details class="faq-item">
+<summary>
+
+                        Can I add wishlist products directly to my cart?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        Yes, after selecting the required colour,
+                        size or material and an available quantity.
+
+                        The selected variant must be available
+                        before it can be added to your cart.
+
+                    </p>
+</details>
+<details class="faq-item">
+<summary>
+
+                        What happens if a saved product becomes unavailable?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        The wishlist will display its current
+                        availability when connected to the inventory
+                        service. Unavailable variants cannot be
+                        added to your shopping bag.
+
+                    </p>
+</details>
+<details class="faq-item">
+<summary>
+
+                        Can the price of a saved product change?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        Yes. Saving a product does not lock its price.
+                        Product prices, sale offers and GBP exchange
+                        rates can change. Current prices are verified
+                        again before completing an order.
+
+                    </p>
+</details>
+<details class="faq-item">
+<summary>
+
+                        How do I remove a saved product?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        Select the heart icon on the saved product
+                        to remove it. You can also select several
+                        products and use the Remove Selected option.
+
+                    </p>
+</details>
+<details class="faq-item">
+<summary>
+
+                        Can I save sale products?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        Yes. Both full-price and sale products
+                        can be saved. Sale prices remain subject
+                        to current promotions and availability.
+
+                    </p>
+</details>
+<details class="faq-item">
+<summary>
+
+                        Do wishlist products qualify for loyalty discounts?
+
+                        <i class="fa-solid fa-plus"></i>
+</summary>
+<p>
+
+                        Eligible full-price products may qualify for
+                        loyalty discounts when purchased. Silver members
+                        receive 5% and Gold members receive 10%.
+                        Sale items are excluded.
+
+                    </p>
+</details>
+</div>
+</section>
+
+<section class="newsletter-section wishlist-newsletter">
+<div class="newsletter-content">
+<span class="section-label">
+
+                    YOUR INVITATION TO VELORA
+
+                </span>
+<h2>Discover More to Love.</h2>
+<p>
+
+                    Receive updates about new collections,
+                    exclusive offers and the latest VELORA news.
+
+                </p>
+<form action="/api/newsletter" class="newsletter-form" id="newsletterForm" method="post">
+<label class="visually-hidden" for="newsletterEmail">
+
+                        Email address
+
+                    </label>
+<div class="newsletter-input-group">
+<input autocomplete="email" id="newsletterEmail" maxlength="254" name="email" placeholder="Enter your email address" required="" type="email"/>
+<button type="submit">
+
+                            Subscribe
+
+                            <i class="fa-solid fa-arrow-right"></i>
+</button>
+</div>
+<label class="newsletter-consent">
+<input name="consent" required="" type="checkbox" value="yes"/>
+
+                        I agree to receive promotional emails from VELORA.
+
+                    </label>
+</form>
+<p class="newsletter-message" id="newsletterMessage" role="status">
+</p>
+</div>
+</section>
+</main>
+
+<dialog aria-labelledby="wishlistVariantTitle" class="wishlist-variant-dialog" id="wishlistVariantDialog">
+<div class="dialog-header">
+<div>
+<span class="section-label">
+
+                    MAKE SOMETHING BEAUTIFUL YOURS
+
+                </span>
+<h2 id="wishlistVariantTitle">
+
+                    Select Your Options
+
+                </h2>
+</div>
+<button aria-label="Close product options" class="icon-button" id="closeWishlistVariant" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<div class="wishlist-variant-layout">
+
+<div class="wishlist-variant-image-wrapper">
+<img alt="Selected wishlist product" id="wishlistVariantImage"/>
+<span class="product-badge" hidden="" id="wishlistVariantBadge">
+</span>
+</div>
+
+<div class="wishlist-variant-information">
+<span class="section-label" id="wishlistVariantCategory">
+
+                    VELORA COLLECTION
+
+                </span>
+<h3 id="wishlistVariantName">
+
+                    Selected Product
+
+                </h3>
+<p id="wishlistVariantDescription"></p>
+<div class="product-price">
+<span class="currency-price" id="wishlistVariantPrice">
+
+                        —
+
+                    </span>
+<del class="currency-price original-price" hidden="" id="wishlistVariantOriginalPrice">
+</del>
+</div>
+<p class="wishlist-variant-tax-note">
+
+                    Prices include applicable tax.
+                    Delivery charges are calculated separately.
+
+                </p>
+<div class="wishlist-variant-loading" hidden="" id="wishlistVariantLoading" role="status">
+<div class="loading-spinner"></div>
+<p>Checking available variants...</p>
+</div>
+
+<form id="wishlistVariantForm">
+<input id="wishlistSelectedProductId" name="productId" type="hidden"/>
+<input id="wishlistSelectedSku" name="variantSku" type="hidden"/>
+
+<fieldset class="product-option-group" hidden="" id="wishlistColourGroup">
+<legend>Select Colour</legend>
+<div class="option-selected-value">
+
+                            Selected:
+
+                            <strong id="wishlistSelectedColour">
+
+                                Choose a colour
+
+                            </strong>
+</div>
+<div class="product-colour-options" id="wishlistColourOptions">
+</div>
+</fieldset>
+
+<fieldset class="product-option-group" hidden="" id="wishlistShoeSizeGroup">
+<legend>Select Shoe Size</legend>
+<div class="size-standard-options">
+<label class="size-standard-button">
+<input checked="" name="shoeSizeStandard" type="radio" value="UK"/>
+<span>UK</span>
+</label>
+<label class="size-standard-button">
+<input name="shoeSizeStandard" type="radio" value="EU"/>
+<span>EU</span>
+</label>
+</div>
+<div class="product-size-options size-grid" id="wishlistShoeSizeOptions">
+</div>
+<a class="size-guide-link" href="./shoes.html#size-guide">
+<i class="fa-solid fa-ruler"></i>
+
+                            View Footwear Size Guide
+
+                        </a>
+</fieldset>
+
+<fieldset class="product-option-group" hidden="" id="wishlistMaterialGroup">
+<legend>Select Material</legend>
+<div class="product-material-options" id="wishlistMaterialOptions">
+</div>
+</fieldset>
+
+<fieldset class="product-option-group" hidden="" id="wishlistBeltSizeGroup">
+<legend>Select Belt Size</legend>
+<div class="product-size-options size-grid" id="wishlistBeltSizeOptions">
+</div>
+<a class="size-guide-link" href="./accessories.html#belt-size-guide">
+
+                            View Belt Size Guide
+
+                        </a>
+</fieldset>
+
+<div class="selected-variant-information" hidden="" id="wishlistVariantSkuInformation">
+<span>
+
+                            Variant SKU:
+
+                            <strong id="wishlistVariantSkuDisplay">—</strong>
+</span>
+</div>
+
+<div aria-live="polite" class="product-stock-panel" id="wishlistVariantStock">
+<i class="fa-solid fa-circle-info"></i>
+<span id="wishlistVariantStockText">
+
+                            Select your options to check availability.
+
+                        </span>
+</div>
+
+<div class="quantity-section">
+<div class="quantity-label">
+<label for="wishlistVariantQuantity">
+
+                                Quantity
+
+                            </label>
+<span>
+
+                                Maximum 5 units per variant
+
+                            </span>
+</div>
+<div class="quantity-selector">
+<button aria-label="Decrease quantity" class="quantity-button" disabled="" id="wishlistDecreaseQuantity" type="button">
+<i class="fa-solid fa-minus"></i>
+</button>
+<input disabled="" id="wishlistVariantQuantity" inputmode="numeric" max="5" min="1" name="quantity" required="" step="1" type="number" value="1"/>
+<button aria-label="Increase quantity" class="quantity-button" disabled="" id="wishlistIncreaseQuantity" type="button">
+<i class="fa-solid fa-plus"></i>
+</button>
+</div>
+</div>
+
+<div class="product-line-total">
+<span>Item Total</span>
+<strong id="wishlistVariantTotal">—</strong>
+</div>
+
+<label class="wishlist-keep-product">
+<input checked="" id="keepProductInWishlist" name="keepInWishlist" type="checkbox"/>
+
+                        Keep this product in my wishlist
+
+                    </label>
+<p class="field-error" hidden="" id="wishlistVariantError" role="alert">
+</p>
+
+<button class="btn btn-dark" disabled="" id="wishlistConfirmAddToCart" type="submit">
+<i class="fa-solid fa-bag-shopping"></i>
+
+                        Add to Shopping Bag
+
+                        <i class="fa-solid fa-arrow-right"></i>
+</button>
+<p class="cart-reservation-note">
+<i class="fa-solid fa-circle-info"></i>
+
+                        Adding this product to your bag does
+                        not reserve inventory.
+
+                    </p>
+<a class="wishlist-full-product-link" href="./shop.html" id="wishlistFullProductLink">
+
+                        View Full Product Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+</a>
+</form>
+</div>
+</div>
+</dialog>
+
+<template id="wishlistColourOptionTemplate">
+<label class="product-colour-option">
+<input name="colour" required="" type="radio"/>
+<span class="colour-option-visual"></span>
+<span class="colour-option-name"></span>
+</label>
+</template>
+
+<template id="wishlistSizeOptionTemplate">
+<label class="size-option product-size-option">
+<input type="radio"/>
+<span class="size-option-label"></span>
+</label>
+</template>
+
+<template id="wishlistMaterialOptionTemplate">
+<label class="product-material-option">
+<input name="material" required="" type="radio"/>
+<span class="material-option-label"></span>
+</label>
+</template>
+
+<dialog aria-labelledby="removeWishlistTitle" class="wishlist-confirmation-dialog" id="removeWishlistDialog">
+<div class="dialog-header">
+<span class="section-label">
+
+                MANAGE YOUR COLLECTION
+
+            </span>
+<button aria-label="Close removal confirmation" class="icon-button" id="closeRemoveWishlist" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<div class="wishlist-confirmation-content">
+<div class="confirmation-dialog-icon">
+<i class="fa-regular fa-trash-can"></i>
+</div>
+<h2 id="removeWishlistTitle">
+
+                Remove This Favourite?
+
+            </h2>
+<div class="remove-wishlist-product">
+<img alt="Product selected for removal" hidden="" id="removeWishlistImage"/>
+<div>
+<h3 id="removeWishlistProductName"></h3>
+<span id="removeWishlistProductPrice"></span>
+</div>
+</div>
+<p>
+
+                This product will be removed from your personal
+                wishlist. You can always save it again later.
+
+            </p>
+<p hidden="" id="removeWishlistError" role="alert">
+</p>
+<div class="confirmation-dialog-actions">
+<button class="btn btn-danger" id="confirmRemoveWishlist" type="button">
+<i class="fa-regular fa-trash-can"></i>
+
+                    Remove Product
+
+                </button>
+<button class="btn btn-outline" id="cancelRemoveWishlist" type="button">
+
+                    Keep Product
+
+                </button>
+</div>
+</div>
+</dialog>
+
+<dialog aria-labelledby="bulkRemoveWishlistTitle" class="wishlist-confirmation-dialog" id="bulkRemoveWishlistDialog">
+<div class="dialog-header">
+<span class="section-label">
+
+                MANAGE YOUR SAVED PRODUCTS
+
+            </span>
+<button aria-label="Close confirmation" class="icon-button" id="closeBulkRemoveWishlist" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<div class="wishlist-confirmation-content">
+<div class="confirmation-dialog-icon">
+<i class="fa-regular fa-trash-can"></i>
+</div>
+<h2 id="bulkRemoveWishlistTitle">
+
+                Remove Selected Products?
+
+            </h2>
+<p>
+
+                You are about to remove
+
+                <strong id="bulkRemoveItemCount">0</strong>
+
+                products from your wishlist.
+
+            </p>
+<p>
+
+                Your shopping cart and existing orders
+                will not be affected.
+
+            </p>
+<p hidden="" id="bulkRemoveWishlistError" role="alert">
+</p>
+<div class="confirmation-dialog-actions">
+<button class="btn btn-danger" id="confirmBulkRemoveWishlist" type="button">
+
+                    Remove Selected
+
+                </button>
+<button class="btn btn-outline" id="cancelBulkRemoveWishlist" type="button">
+
+                    Cancel
+
+                </button>
+</div>
+</div>
+</dialog>
+
+<dialog aria-labelledby="clearWishlistTitle" class="wishlist-confirmation-dialog" id="clearWishlistDialog">
+<div class="dialog-header">
+<span class="section-label">
+
+                MANAGE YOUR PERSONAL COLLECTION
+
+            </span>
+<button aria-label="Close clear wishlist confirmation" class="icon-button" id="closeClearWishlist" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<div class="wishlist-confirmation-content">
+<div class="confirmation-dialog-icon">
+<i class="fa-solid fa-heart-crack"></i>
+</div>
+<h2 id="clearWishlistTitle">
+
+                Clear Your Entire Wishlist?
+
+            </h2>
+<p>
+
+                All
+
+                <strong id="clearWishlistItemCount">0</strong>
+
+                saved products will be removed from
+                your personal collection.
+
+            </p>
+<p>
+
+                This action cannot be undone, but you can
+                save products again from the catalogue.
+
+            </p>
+<p hidden="" id="clearWishlistError" role="alert">
+</p>
+<div class="confirmation-dialog-actions">
+<button class="btn btn-danger" id="confirmClearWishlist" type="button">
+
+                    Clear Entire Wishlist
+
+                </button>
+<button class="btn btn-outline" id="cancelClearWishlist" type="button">
+
+                    Keep My Wishlist
+
+                </button>
+</div>
+</div>
+</dialog>
+
+<dialog aria-labelledby="cartSuccessTitle" class="cart-success-dialog" id="cartSuccessDialog">
+<div class="dialog-header">
+<span class="section-label">
+
+                YOUR VELORA COLLECTION
+
+            </span>
+<button aria-label="Close cart confirmation" class="icon-button" id="closeCartSuccess" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<div class="cart-success-content">
+<div class="cart-success-icon">
+<i class="fa-solid fa-circle-check"></i>
+</div>
+<h2 id="cartSuccessTitle">
+
+                Beautifully Added.
+
+            </h2>
+<p>
+
+                Your selected product has been added
+                to your shopping bag.
+
+            </p>
+<div class="cart-success-product">
+<img alt="Product added to shopping bag" id="cartSuccessProductImage"/>
+<div class="cart-success-product-information">
+<h3 id="cartSuccessProductName"></h3>
+<p id="cartSuccessVariant"></p>
+<p>
+
+                        Quantity:
+
+                        <strong id="cartSuccessQuantity"></strong>
+</p>
+<strong id="cartSuccessPrice"></strong>
+</div>
+</div>
+<p id="wishlistMoveStatus" role="status">
+</p>
+<p class="cart-reservation-note">
+
+                Stock is not reserved until an order is placed.
+
+            </p>
+<div class="cart-success-actions">
+<a class="btn btn-dark" href="./cart.html">
+
+                    View Shopping Bag
+
+                    <i class="fa-solid fa-bag-shopping"></i>
+</a>
+<a class="btn btn-primary" href="./checkout.html">
+
+                    Proceed to Checkout
+
+                    <i class="fa-solid fa-arrow-right"></i>
+</a>
+<button class="btn btn-outline" id="continueShopping" type="button">
+
+                    Return to Wishlist
+
+                </button>
+</div>
+</div>
+</dialog>
+
+<dialog aria-labelledby="wishlistLoginTitle" class="wishlist-login-dialog" id="wishlistLoginDialog">
+<div class="dialog-header">
+<span class="section-label">
+
+                YOUR PERSONAL COLLECTION
+
+            </span>
+<button aria-label="Close sign-in dialog" class="icon-button" id="closeWishlistLogin" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<div class="wishlist-login-content">
+<i class="fa-regular fa-heart"></i>
+<h2 id="wishlistLoginTitle">
+
+                Save Something Beautiful.
+
+            </h2>
+<p>
+
+                Sign in to your VELORA account to save
+                products and manage your personal wishlist.
+
+            </p>
+<a class="btn btn-dark" href="./login.html?return=wishlist.html" id="wishlistSignInLink">
+
+                My Account
+
+                <i class="fa-solid fa-arrow-right"></i>
+</a>
+<a class="btn btn-outline" href="./register.html">
+
+                Create an Account
+
+            </a>
+</div>
+</dialog>
+
+<footer class="main-footer">
+<div class="footer-container">
+
+<div class="footer-column footer-brand">
+<a class="footer-logo" href="./index.html">
+
+                    VELORA
+
+                </a>
+<span class="footer-tagline">
+
+                    Elegance in Every Step
+
+                </span>
+<p>
+
+                    A contemporary fashion destination bringing
+                    together timeless footwear, sophisticated
+                    handbags and distinctive accessories.
+
+                </p>
+<span class="footer-region">
+<i class="fa-solid fa-globe"></i>
+
+                    Pakistan &amp; United Kingdom
+
+                </span>
+</div>
+
+<div class="footer-column">
+<h3>Discover</h3>
+<a href="./shop.html">Shop All</a>
+<a href="./shoes.html">Footwear</a>
+<a href="./handbags.html">Handbags</a>
+<a href="./accessories.html">Accessories</a>
+<a href="./new-arrivals.html">New Arrivals</a>
+<a href="./sale.html">Sale &amp; Offers</a>
+</div>
+
+<div class="footer-column">
+<h3>Customer Care</h3>
+<a href="./about.html#contact">Contact Us</a>
+<a href="./orders.html#tracking">Track Order</a>
+<a href="./orders.html#returns">Returns &amp; Refunds</a>
+<a href="./about.html#delivery">Delivery Information</a>
+<a href="./shoes.html#size-guide">Size Guide</a>
+<a href="#wishlistFaq">FAQs</a>
+</div>
+
+<div class="footer-column">
+<h3>My Account</h3>
+<a href="./login.html">My Account</a>
+<a href="./register.html">Create Account</a>
+<a href="./profile.html">My Profile</a>
+<a href="./orders.html">Order History</a>
+<a href="./wishlist.html">My Wishlist</a>
+<a href="./profile.html#addresses">Saved Addresses</a>
+</div>
+
+<div class="footer-column">
+<h3>Information</h3>
+<a href="./about.html">Our Story</a>
+<a href="./about.html#privacy">Privacy Policy</a>
+<a href="./about.html#terms">Terms &amp; Conditions</a>
+<a href="./about.html#payment">Payment Information</a>
+<a class="staff-portal-link" href="./dashboard.html">
+<i class="fa-solid fa-lock"></i>
+
+                    Staff Portal
+
+                </a>
+</div>
+</div>
+
+<div class="footer-payment-section">
+<div class="footer-payment-text">
+<i class="fa-solid fa-shield-halved"></i>
+
+                Payment Options
+
+            </div>
+<div class="payment-icons">
+<i class="fa-brands fa-cc-visa" title="Visa">
+</i>
+<i class="fa-brands fa-cc-mastercard" title="Mastercard">
+</i>
+<span class="payment-method">
+<i class="fa-solid fa-money-bill-wave"></i>
+
+                    COD — Pakistan
+
+                </span>
+<span class="payment-method">
+<i class="fa-solid fa-building-columns"></i>
+
+                    Bank Transfer — Pakistan
+
+                </span>
+</div>
+</div>
+
+<div class="footer-bottom">
+<p>
+
+                © <span id="currentYear">2026</span>
+
+                VELORA. All Rights Reserved.
+
+            </p>
+<span>
+
+                Designed with purpose. Inspired by elegance.
+
+            </span>
+<div class="footer-currency" id="footerCurrency">
+
+                Pakistan | PKR
+
+            </div>
+</div>
+</footer>
+
+<div aria-live="polite" class="toast-notification" hidden="" id="toastNotification" role="status">
+<div class="toast-icon">
+<i class="fa-solid fa-circle-info"></i>
+</div>
+<div class="toast-content">
+<strong id="toastTitle">VELORA</strong>
+<p id="toastMessage"></p>
+</div>
+<button aria-label="Dismiss notification" class="icon-button" id="closeToast" type="button">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+
+<button aria-label="Back to top" class="back-to-top" hidden="" id="backToTop" type="button">
+<i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<div class="offline-banner" hidden="" id="offlineBanner" role="status">
+<i class="fa-solid fa-wifi"></i>
+<span>
+
+            Your connection is unavailable.
+            Wishlist synchronisation, live stock verification,
+            current pricing and checkout require an internet connection.
+
+        </span>
+</div>
+
+<noscript>
+<div class="noscript-message">
+
+            Please enable JavaScript to load your personal wishlist,
+            manage saved products, select variants, convert currency
+            and use shopping features.
+
+            <a href="./shop.html">
+
+                Return to the Catalogue
+
+            </a>
+</div>
+</noscript>
+</body>
+</html>
